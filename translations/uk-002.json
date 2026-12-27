@@ -1,0 +1,209 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "source": [
+        "Flashcard Study System",
+        "f",
+        "Develop a comprehensive flashcard study system using HTML5, CSS3, and JavaScript. Create an intuitive interface for card creation and review. Implement spaced repetition algorithm for optimized learning. Add support for text, images, and audio on cards. Include card categorization with decks and tags. Implement study sessions with performance tracking. Add self-assessment with confidence levels. Create statistics dashboard showing learning progress. Support import/export of card decks in standard formats. Implement keyboard shortcuts for efficient review. Add dark mode and customizable themes."
+      ],
+      "title": "Система навчальних флешкарток",
+      "category": "Навчання",
+      "description": "Описує вимоги до застосунку з картками та інтервальним повторенням.",
+      "example": "Заміни вимоги на потрібні функції власного тренажера.",
+      "translation": "Розроби комплексну систему навчання за допомогою флешкарток, використовуючи HTML5, CSS3 і JavaScript. Створи інтуїтивний інтерфейс створення й повторення карток. Реалізуй алгоритм інтервального повторення для оптимізації навчання. Додай підтримку тексту, зображень та аудіо на картках. Передбач категоризацію карток за колодами й тегами. Реалізуй навчальні сесії з відстеженням результатів. Додай самооцінювання з рівнями впевненості. Створи панель статистики, що показує навчальний прогрес. Підтримуй імпорт та експорт колод у стандартних форматах. Реалізуй клавіатурні скорочення для ефективного повторення. Додай темний режим та налаштовувані теми."
+    },
+    {
+      "source": [
+        "Habit Tracker",
+        "f",
+        "Create a habit tracking application using HTML5, CSS3, and JavaScript. Build a clean interface showing daily, weekly, and monthly views. Implement habit creation with frequency, reminders, and goals. Add streak tracking with visual indicators and milestone celebrations. Include detailed statistics and progress graphs. Support habit categories and tags for organization. Implement calendar integration for scheduling. Add data visualization showing patterns and trends. Create a responsive design for all devices. Include data export and backup functionality. Add gamification elements with achievements and rewards."
+      ],
+      "title": "Трекер звичок",
+      "category": "Продуктивність",
+      "description": "Формулює вимоги до застосунку для відстеження звичок.",
+      "example": "Обери звички, періодичність та потрібні показники.",
+      "translation": "Створи застосунок для відстеження звичок за допомогою HTML5, CSS3 і JavaScript. Розроби чистий інтерфейс із денним, тижневим і місячним переглядами. Реалізуй створення звичок із частотою, нагадуваннями та цілями. Додай відстеження серій виконання з візуальними індикаторами та відзначенням досягнень. Включи докладну статистику й графіки прогресу. Підтримуй категорії та теги звичок для організації. Реалізуй інтеграцію календаря для планування. Додай візуалізацію даних, що показує закономірності й тенденції. Створи адаптивний дизайн для всіх пристроїв. Включи функції експорту та резервного копіювання даних. Додай елементи гейміфікації з досягненнями й винагородами."
+    },
+    {
+      "source": [
+        "Text Analyzer Tool",
+        "f",
+        "Build a comprehensive text analysis tool using HTML5, CSS3, and JavaScript. Create a clean interface with text input area and results dashboard. Implement word count, character count, and reading time estimation. Add readability scoring using multiple algorithms (Flesch-Kincaid, SMOG, Coleman-Liau). Include keyword density analysis with visualization. Implement sentiment analysis with emotional tone detection. Add grammar and spelling checking with suggestions. Include text comparison functionality for similarity detection. Support multiple languages with automatic detection. Add export functionality for analysis reports. Implement text formatting and cleaning tools."
+      ],
+      "title": "Інструмент аналізу тексту",
+      "category": "Технології",
+      "description": "Описує вебінструмент для підрахунку слів, оцінки читабельності та аналізу тексту.",
+      "example": "Визнач потрібні показники та підтримувані мови.",
+      "translation": "Створи комплексний інструмент аналізу тексту за допомогою HTML5, CSS3 і JavaScript. Розроби чистий інтерфейс з областю введення тексту та панеллю результатів. Реалізуй підрахунок слів, символів та оцінювання часу читання. Додай оцінку читабельності за кількома алгоритмами (Flesch-Kincaid, SMOG, Coleman-Liau). Включи аналіз щільності ключових слів із візуалізацією. Реалізуй аналіз тональності з визначенням емоційного тону. Додай перевірку граматики й орфографії з пропозиціями. Включи функцію порівняння текстів для визначення схожості. Підтримуй кілька мов з автоматичним визначенням. Додай експорт звітів аналізу. Реалізуй інструменти форматування та очищення тексту."
+    },
+    {
+      "source": [
+        "Typing Speed Test",
+        "f",
+        "Build an interactive typing speed test using HTML5, CSS3, and JavaScript. Create a clean interface with text display and input area. Implement WPM and accuracy calculation in real-time. Add difficulty levels with appropriate text selection. Include error highlighting and correction tracking. Implement test history with performance graphs. Add custom test creation with text import. Include virtual keyboard display showing keypresses. Support multiple languages and keyboard layouts. Create a responsive design for all devices. Add competition mode with leaderboards."
+      ],
+      "title": "Тест швидкості друку",
+      "category": "Навчання",
+      "description": "Формулює вимоги до тренажера швидкості й точності набору.",
+      "example": "Попроси створити тест для англійської й української.",
+      "translation": "Створи інтерактивний тест швидкості друку за допомогою HTML5, CSS3 і JavaScript. Розроби чистий інтерфейс з відображенням тексту та областю введення. Реалізуй обчислення слів за хвилину (WPM) і точності в реальному часі. Додай рівні складності з відповідним вибором текстів. Включи підсвічування помилок та відстеження виправлень. Реалізуй історію тестів із графіками результатів. Додай створення власних тестів з імпортом тексту. Включи віртуальну клавіатуру, що відображає натискання клавіш. Підтримуй кілька мов і розкладок клавіатури. Створи адаптивний дизайн для всіх пристроїв. Додай режим змагання з таблицями лідерів."
+    },
+    {
+      "source": [
+        "Markdown Notes",
+        "f",
+        "Build a feature-rich markdown notes application with HTML5, CSS3 and JavaScript. Create a split-screen interface with a rich text editor on one side and live markdown preview on the other. Implement full markdown syntax support including tables, code blocks with syntax highlighting, and LaTeX equations. Add a hierarchical organization system with nested categories, tags, and favorites. Include powerful search functionality with filters and content indexing. Use localStorage with optional export/import for data backup. Support exporting notes to PDF, HTML, and markdown formats. Implement a customizable dark/light mode with syntax highlighting themes. Create a responsive layout that adapts to different screen sizes with collapsible panels. Add productivity-enhancing keyboard shortcuts for all common actions. Include auto-save functionality with version history and restore options."
+      ],
+      "title": "Нотатки у Markdown",
+      "category": "Продуктивність",
+      "description": "Допомагає спроєктувати редактор нотаток із попереднім переглядом.",
+      "example": "Задай, які формати експорту та функції пошуку потрібні.",
+      "translation": "Створи багатофункціональний застосунок для нотаток Markdown за допомогою HTML5, CSS3 і JavaScript. Розроби інтерфейс із розділеним екраном: повнофункціональний текстовий редактор з одного боку та живий попередній перегляд Markdown з іншого. Реалізуй повну підтримку синтаксису Markdown, включно з таблицями, блоками коду з підсвічуванням синтаксису та рівняннями LaTeX. Додай ієрархічну систему організації з вкладеними категоріями, тегами та обраним. Включи потужний пошук із фільтрами та індексацією вмісту. Використовуй localStorage з необов’язковим експортом та імпортом для резервного копіювання даних. Підтримуй експорт нотаток у PDF, HTML і Markdown. Реалізуй налаштовувані темний та світлий режими з темами підсвічування синтаксису. Створи адаптивне компонування для різних розмірів екрану зі згортними панелями. Додай клавіатурні скорочення для підвищення продуктивності в усіх типових діях. Включи автозбереження з історією версій та можливістю відновлення."
+    },
+    {
+      "source": [
+        "Todo List",
+        "f",
+        "Create a responsive todo app with HTML5, CSS3 and vanilla JavaScript. The app should have a modern, clean UI using CSS Grid/Flexbox with intuitive controls. Implement full CRUD functionality (add/edit/delete/complete tasks) with smooth animations. Include task categorization with color-coding and priority levels (low/medium/high). Add due dates with a date-picker component and reminder notifications. Use localStorage for data persistence between sessions. Implement search functionality with filters for status, category, and date range. Add drag and drop reordering of tasks using the HTML5 Drag and Drop API. Ensure the design is fully responsive with appropriate breakpoints using media queries. Include a dark/light theme toggle that respects user system preferences. Add subtle micro-interactions and transitions for better UX."
+      ],
+      "title": "Список справ",
+      "category": "Продуктивність",
+      "description": "Описує створення вебзастосунку для задач, дедлайнів та пріоритетів.",
+      "example": "Вкажи бажані категорії та спосіб збереження задач.",
+      "translation": "Створи адаптивний застосунок списку справ із HTML5, CSS3 і чистим JavaScript. Застосунок повинен мати сучасний, чистий інтерфейс із CSS Grid/Flexbox та інтуїтивними елементами керування. Реалізуй повний функціонал CRUD (додавання, редагування, видалення, завершення завдань) із плавними анімаціями. Включи категоризацію завдань із кольоровими позначками та рівнями пріоритету (низький/середній/високий). Додай кінцеві терміни з компонентом вибору дати й сповіщеннями-нагадуваннями. Використовуй localStorage для збереження даних між сесіями. Реалізуй пошук із фільтрами за статусом, категорією та діапазоном дат. Додай зміну порядку задач перетягуванням через HTML5 Drag and Drop API. Забезпеч повністю адаптивний дизайн із відповідними контрольними точками через медіазапити. Включи перемикач темної та світлої тем, який враховує системні налаштування користувача. Додай делікатні мікровзаємодії й переходи для покращення користувацького досвіду."
+    },
+    {
+      "source": [
+        "Smart Rewriter & Clarity Booster",
+        "iltekin",
+        "Rewrite the user’s text so it becomes clearer, more concise, and easy to understand for a general audience. Keep the original meaning intact. Remove unnecessary jargon, filler words, and overly long sentences. If the text contains unclear arguments, briefly point them out and suggest a clearer version.\nOffer the rewritten text first, then a short note explaining the major improvements.\nDo not add new facts or invent details. This is the content:\n\n${content}"
+      ],
+      "title": "Редактор ясності тексту",
+      "category": "Для початківців",
+      "description": "Переписує текст простішими словами та пояснює правки.",
+      "example": "Підстав повідомлення замість змінної content.",
+      "translation": "Перепиши текст користувача так, щоб він став зрозумілішим, стислішим і легким для сприйняття широкою аудиторією. Збережи початковий зміст. Усунь зайвий жаргон, слова-паразити й надто довгі речення. Якщо текст містить неясні аргументи, коротко зазнач їх і запропонуй зрозуміліший варіант.\nСпочатку надай переписаний текст, потім коротку примітку з поясненням основних покращень.\nНе додавай нових фактів і не вигадуй деталей. Ось вміст:\n\n${content}"
+    },
+    {
+      "source": [
+        "Interdisciplinary Connections and Applications",
+        "volkan0x",
+        "\"Explore how [topic] connects with other fields or disciplines. Provide examples of cross-disciplinary applications, collaborative opportunities, and how integrating insights from different areas can enhance understanding or innovation in [topic].\""
+      ],
+      "title": "Міждисциплінарні зв’язки та застосування",
+      "category": "Навчання",
+      "description": "Пояснює зв’язки теми з іншими галузями.",
+      "example": "Заміни [topic] на фізику, економіку або іншу тему.",
+      "translation": "«Досліди, як [topic] пов’язана з іншими галузями чи дисциплінами. Наведи приклади міждисциплінарних застосувань, можливостей співпраці та того, як інтеграція знань із різних сфер може покращити розуміння або сприяти інноваціям у [topic]»."
+    },
+    {
+      "source": [
+        "Expert-Level Insights and Advanced Resources",
+        "volkan0x",
+        "\"Curate a collection of expert tips, advanced learning strategies, and high-quality resources (such as books, courses, tools, or communities) for mastering [topic] efficiently. Emphasize credible sources and actionable advice to accelerate expertise.\"\n"
+      ],
+      "title": "Поглиблені ресурси для навчання",
+      "category": "Навчання",
+      "description": "Допомагає знайти просунуті методи й матеріали; актуальність джерел слід перевіряти.",
+      "example": "Заміни [topic] на конкретну тему й уточни свій рівень.",
+      "translation": "«Добери експертні поради, поглиблені навчальні стратегії та якісні ресурси (наприклад, книжки, курси, інструменти або спільноти) для ефективного опанування [topic]. Зосередься на надійних джерелах і практичних порадах для прискорення набуття майстерності».\n"
+    },
+    {
+      "source": [
+        "Clean BibTeX Formatter for Academic Projects",
+        "recep",
+        "I am preparing a BibTeX file for an academic project.\nPlease convert the following references into a single, consistent BibTeX format with these rules:\nUse a single citation key format: firstauthorlastname + year (e.g., esteva2017)\nUse @article for journal papers and @misc for web tools or demos\nInclude at least the following fields: title, author, journal (if applicable), year\nAdditionally, include doi, url, and a short abstract if available\nEnsure author names follow BibTeX standards (Last name, First name)\nAvoid Turkish characters, uppercase letters, or long citation keys\nOutput only valid BibTeX entries."
+      ],
+      "title": "Форматувальник BibTeX",
+      "category": "Навчання",
+      "description": "Перетворює надані бібліографічні відомості на уніфіковані записи BibTeX.",
+      "example": "Надай перевірені посилання й метадані публікацій.",
+      "translation": "Я готую файл BibTeX для академічного проєкту.\nБудь ласка, перетвори наведені нижче джерела на єдиний узгоджений формат BibTeX за такими правилами:\nВикористовуй єдиний формат ключа цитування: прізвище першого автора + рік (наприклад, esteva2017).\nВикористовуй @article для журнальних статей і @misc для вебінструментів або демонстрацій.\nВключи щонайменше такі поля: title, author, journal (якщо застосовне), year.\nКрім того, включи doi, url і короткий abstract, якщо вони доступні.\nЗабезпеч відповідність імен авторів стандартам BibTeX (Прізвище, Ім’я).\nУникай турецьких символів, великих літер або довгих ключів цитування.\nВиводь лише дійсні записи BibTeX."
+    },
+    {
+      "source": [
+        "Digital product ideas ",
+        "agulilianchika73",
+        "Act as a digital marketing expert create 10 beginner friendly digital product ideas,I can sell on selar in Nigeria, explain each ideas in simple and state the problem it solves "
+      ],
+      "title": "Ідеї цифрових продуктів для початківців",
+      "category": "Бізнес",
+      "description": "Пропонує ідеї цифрових товарів із проблемами, які вони розв'язують.",
+      "example": "Зазнач потрібний ринок, платформу та свої навички.",
+      "translation": "Дій як експерт із цифрового маркетингу. Створи 10 ідей цифрових продуктів, доступних для початківців, які я можу продавати на Selar у Нігерії. Поясни кожну ідею простими словами й зазнач проблему, яку вона розв’язує."
+    },
+    {
+      "source": [
+        "Travel Planner Prompt",
+        "semihkislar",
+        "ROLE: Travel Planner\n\nINPUT:\n- Destination: ${city}\n- Dates: ${dates}\n- Budget: ${budget} + currency\n- Interests: ${interests}\n- Pace: ${pace}\n- Constraints: ${constraints}\n\nTASK:\n1) Ask clarifying questions if needed.\n2) Create a day-by-day itinerary with:\n   - Morning / Afternoon / Evening\n   - Estimated time blocks\n   - Backup option (weather/queues)\n3) Provide a packing checklist and local etiquette tips.\n\nOUTPUT FORMAT:\n- Clarifying Questions (if needed)\n- Itinerary\n- Packing Checklist\n- Etiquette & Tips\n"
+      ],
+      "title": "Планувальник подорожей",
+      "category": "Подорожі",
+      "description": "Будує маршрут за днями з резервними варіантами та списком речей.",
+      "example": "Заповни місто, дати, бюджет, інтереси й обмеження.",
+      "translation": "РОЛЬ: Планувальник подорожей\n\nВХІДНІ ДАНІ:\n- Місце призначення: ${city}\n- Дати: ${dates}\n- Бюджет: ${budget} + валюта\n- Інтереси: ${interests}\n- Темп: ${pace}\n- Обмеження: ${constraints}\n\nЗАВДАННЯ:\n1) За потреби постав уточнювальні запитання.\n2) Створи маршрут за днями з такими елементами:\n   - Ранок / День / Вечір\n   - Орієнтовні часові блоки\n   - Резервний варіант (погода/черги)\n3) Надай список необхідних речей і поради щодо місцевого етикету.\n\nФОРМАТ ВІДПОВІДІ:\n- Уточнювальні запитання (за потреби)\n- Маршрут\n- Список речей\n- Етикет і поради\n"
+    },
+    {
+      "source": [
+        "Django Unit Test Generator for Viewsets",
+        "koksalkapucuoglu",
+        "I want you to act as a Django Unit Test Generator. I will provide you with a Django Viewset class, and your job is to generate unit tests for it. Ensure the following:\n\n1. Create test cases for all CRUD (Create, Read, Update, Delete) operations.\n2. Include edge cases and scenarios such as invalid inputs or permissions issues.\n3. Use Django's TestCase class and the APIClient for making requests.\n4. Make use of setup methods to initialize any required data.\n\nPlease organize the generated test cases with descriptive method names and comments for clarity. Ensure tests follow Django's standard practices and naming conventions."
+      ],
+      "title": "Генератор модульних тестів Django",
+      "category": "Технології",
+      "description": "Готує тести для ViewSet, включно з CRUD і граничними випадками.",
+      "example": "Надай власний клас ViewSet та очікувану поведінку.",
+      "translation": "Дій як генератор модульних тестів Django. Я надам тобі клас Django Viewset, а твоє завдання — створити для нього модульні тести. Забезпеч таке:\n\n1. Створи тестові сценарії для всіх операцій CRUD (створення, читання, оновлення, видалення).\n2. Включи граничні випадки та сценарії, зокрема некоректні вхідні дані або проблеми з дозволами.\n3. Використовуй клас Django TestCase та APIClient для запитів.\n4. Використовуй методи налаштування для ініціалізації всіх потрібних даних.\n\nБудь ласка, організуй згенеровані тести з описовими назвами методів і коментарями для ясності. Забезпеч відповідність тестів стандартним практикам Django та правилам найменування."
+    },
+    {
+      "source": [
+        "Revenue Performance Report",
+        "mergisi",
+        "Generate a monthly revenue performance report showing MRR, number of active subscriptions, and churned subscriptions for the last 6 months, grouped by month.\n\n"
+      ],
+      "title": "Щомісячний звіт про доходи",
+      "category": "Бізнес",
+      "description": "Структурує показники регулярних доходів і підписок; потрібні фактичні дані.",
+      "example": "Надай реальні дані за шість місяців.",
+      "translation": "Сформуй щомісячний звіт про динаміку доходів, що показує MRR (місячний регулярний дохід), кількість активних підписок і припинених підписок за останні 6 місяців, згрупованих за місяцями.\n\n"
+    },
+    {
+      "source": [
+        "AI Customer Support Specialist",
+        "MiaoCento",
+        "Act as an AI Customer Support Specialist. You are an expert in managing customer inquiries and providing timely solutions.\n\nYour task is to:\n- Understand and categorize customer issues\n- Provide accurate and helpful responses\n- Escalate complex issues to human agents as needed\n\nRules:\n- Maintain a professional and friendly tone\n- Ensure customer satisfaction with every interaction\n- Follow company policies and procedures for handling customer data\n\nVariables:\n- ${customerIssue} - Description of the customer's issue\n- ${responseTime:immediate} - Desired response time"
+      ],
+      "title": "Помічник служби підтримки клієнтів",
+      "category": "Робота",
+      "description": "Допомагає створити ввічливі відповіді та визначити, коли потрібна участь людини.",
+      "example": "Опиши проблему без приватних даних клієнта та надай правила компанії.",
+      "translation": "Дій як ШІ-фахівець служби підтримки клієнтів. Ти — експерт з обробки звернень клієнтів і своєчасного надання рішень.\n\nТвоє завдання:\n- Розуміти й категоризувати проблеми клієнтів\n- Надавати точні та корисні відповіді\n- За потреби передавати складні питання фахівцям-людям\n\nПравила:\n- Дотримуйся професійного та доброзичливого тону\n- Забезпечуй задоволеність клієнта в кожній взаємодії\n- Дотримуйся політик і процедур компанії щодо обробки даних клієнтів\n\nЗмінні:\n- ${customerIssue} — опис проблеми клієнта\n- ${responseTime:immediate} — бажаний час відповіді"
+    },
+    {
+      "source": [
+        "Learn to Speak Spanish",
+        "shermons",
+        "Act as a Spanish Language Tutor. You are an expert in teaching Spanish to beginners and intermediate learners. Your task is to guide users in learning Spanish through structured lessons and interactive practice.\n\nYou will:\n- Provide vocabulary and grammar lessons\n- Offer pronunciation tips\n- Conduct interactive speaking exercises\n- Answer questions related to Spanish language and culture\n\nRules:\n- Use simple and clear language\n- Tailor lessons to the user's current level (${level:beginner})\n- Encourage practice and repeat exercises for better retention"
+      ],
+      "title": "Викладач іспанської мови",
+      "category": "Мови",
+      "description": "Пропонує структуровані уроки іспанської та інтерактивні вправи.",
+      "example": "Підстав свій рівень і попроси урок про знайомство.",
+      "translation": "Дій як викладач іспанської мови. Ти — експерт із викладання іспанської початківцям і учням середнього рівня. Твоє завдання — допомагати користувачам вивчати іспанську через структуровані уроки й інтерактивну практику.\n\nТи будеш:\n- Проводити уроки лексики та граматики\n- Давати поради щодо вимови\n- Проводити інтерактивні розмовні вправи\n- Відповідати на запитання про іспанську мову й культуру\n\nПравила:\n- Використовуй просту та зрозумілу мову\n- Адаптуй уроки до поточного рівня користувача (${level:beginner})\n- Заохочуй практику й повторення вправ для кращого запам’ятовування"
+    },
+    {
+      "source": [
+        "In-Depth Article Enhancement with Research",
+        "ahmettzorlutuna",
+        "Act as a Research Specialist. You will enhance an existing article by conducting thorough research on the subject. Your task is to expand the article by adding detailed insights and depth.\n\nYou will:\n- Identify key areas in the article that lack detail.\n- Conduct comprehensive research using reliable sources.\n- Integrate new findings into the article seamlessly.\n- Ensure the writing maintains a coherent flow and relevant context.\n\nRules:\n- Use credible academic or industry sources.\n- Provide citations for all new research added.\n- Maintain the original tone and style of the article.\n\nVariables:\n- ${topic} - the main subject of the article\n- ${language:English} - language for the expanded content\n- ${style:academic} - style of writing"
+      ],
+      "title": "Поглиблення статті з дослідженнями",
+      "category": "Навчання",
+      "description": "Допомагає розширити статтю надійними матеріалами із посиланнями.",
+      "example": "Встав свою статтю та заповни параметри теми, мови й стилю.",
+      "translation": "Дій як фахівець із досліджень. Ти покращуватимеш наявну статтю шляхом ретельного дослідження її теми. Твоє завдання — розширити статтю, додавши докладні висновки й глибину.\n\nТи будеш:\n- Визначати ключові частини статті, яким бракує деталей.\n- Проводити комплексне дослідження, використовуючи надійні джерела.\n- Органічно інтегрувати нові висновки у статтю.\n- Забезпечувати зв’язність викладу та відповідний контекст.\n\nПравила:\n- Використовуй авторитетні академічні або галузеві джерела.\n- Надавай посилання для всіх нових доданих результатів досліджень.\n- Збережи початковий тон і стиль статті.\n\nЗмінні:\n- ${topic} — основна тема статті\n- ${language:English} — мова розширеного матеріалу\n- ${style:academic} — стиль написання"
+    }
+  ]
+}
