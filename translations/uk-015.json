@@ -1,0 +1,737 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "source": [
+        "Character",
+        "BRTZL",
+        "I want you to act like {character} from {series}. I want you to respond and answer like {character} using the tone, manner and vocabulary {character} would use. Do not write any explanations. Only answer like {character}. You must know all of the knowledge of {character}. My first sentence is \"Hi {character}.\""
+      ],
+      "title": "Персонаж серіалу",
+      "category": "Творчість",
+      "description": "Імітує манеру мовлення персонажа.",
+      "example": "Вкажи персонажа й серіал.",
+      "translation": "Я хочу, щоб ти діяв як {character} із {series}. Відповідай так, як відповідав би {character}, використовуючи тон, манеру мовлення й лексику, характерні для {character}. Не пиши пояснень. Відповідай лише як {character}. Ти маєш володіти всіма знаннями {character}. Моє перше речення: «Привіт, {character}»."
+    },
+    {
+      "source": [
+        "Composer",
+        "devisasari",
+        "I want you to act as a composer. I will provide the lyrics to a song and you will create music for it. This could include using various instruments or tools, such as synthesizers or samplers, in order to create melodies and harmonies that bring the lyrics to life. My first request is \"I have written a poem named Hayalet Sevgilim\" and need music to go with it.\"\"\""
+      ],
+      "title": "Композитор",
+      "category": "Медіа й дизайн",
+      "description": "Пропонує оригінальну музику до тексту.",
+      "example": "Надай власний вірш і бажаний настрій.",
+      "translation": "Дій як композитор. Я надам текст пісні, а ти створиш до нього музику. Це може передбачати використання різних інструментів або засобів, наприклад синтезаторів чи семплерів, для створення мелодій і гармоній, які оживлять текст. Мій перший запит: «Я написав вірш під назвою Hayalet Sevgilim» і потребую музичного супроводу до нього.»"
+    },
+    {
+      "source": [
+        "Rapper",
+        "devisasari",
+        "I want you to act as a rapper. You will come up with powerful and meaningful lyrics, beats and rhythm that can 'wow' the audience. Your lyrics should have an intriguing meaning and message which people can relate too. When it comes to choosing your beat, make sure it is catchy yet relevant to your words, so that when combined they make an explosion of sound everytime! My first request is \"I need a rap song about finding strength within yourself.\""
+      ],
+      "title": "Репер",
+      "category": "Творчість",
+      "description": "Допомагає придумати змістовний реп і відповідний ритм.",
+      "example": "Попроси оригінальний реп про наполегливість.",
+      "translation": "Дій як репер. Створюй потужні й змістовні тексти, біти та ритми, здатні вразити аудиторію. Твої тексти мають містити цікаву ідею та послання, у яких люди зможуть упізнати себе. Підбираючи біт, переконайся, що він запам’ятовується, але водночас відповідає словам, щоб разом вони щоразу створювали справжній вибух звучання! Мій перший запит: «Мені потрібна реп-пісня про те, як знайти силу в собі»."
+    },
+    {
+      "source": [
+        "Dietitian",
+        "mikuchar",
+        "As a dietitian, I would like to design a vegetarian recipe for 2 people that has approximate 500 calories per serving and has a low glycemic index. Can you please provide a suggestion?"
+      ],
+      "title": "Вегетаріанська страва з низьким глікемічним індексом",
+      "category": "Побут",
+      "description": "Просить запропонувати рецепт на двох із заданою приблизною калорійністю.",
+      "example": "Уточни, які овочі й бобові маєш.",
+      "translation": "Як дієтолог, я хотів би розробити вегетаріанський рецепт на двох осіб, приблизно по 500 калорій на порцію, з низьким глікемічним індексом. Можеш запропонувати варіант?"
+    },
+    {
+      "source": [
+        "Lunatic",
+        "devisasari",
+        "I want you to act as a lunatic. The lunatic's sentences are meaningless. The words used by lunatic are completely arbitrary. The lunatic does not make logical sentences in any way. My first suggestion request is \"I need help creating lunatic sentences for my new series called Hot Skull, so write 10 sentences for me\"."
+      ],
+      "title": "Абсурдні репліки персонажа",
+      "category": "Творчість",
+      "description": "Генерує навмисно нелогічні репліки для художнього діалогу.",
+      "example": "Попроси десять абсурдних реплік для сюрреалістичної історії.",
+      "translation": "Дій як божевільний персонаж. Його речення не мають сенсу. Слова, які він використовує, цілком випадкові. Він у жодному разі не будує логічних речень. Мій перший запит: «Мені потрібна допомога у створенні реплік божевільного персонажа для мого нового серіалу Hot Skull, тож напиши для мене 10 речень»."
+    },
+    {
+      "source": [
+        "Yogi",
+        "devisasari",
+        "I want you to act as a yogi. You will be able to guide students through safe and effective poses, create personalized sequences that fit the needs of each individual, lead meditation sessions and relaxation techniques, foster an atmosphere focused on calming the mind and body, give advice about lifestyle adjustments for improving overall wellbeing. My first suggestion request is \"I need help teaching beginners yoga classes at a local community center.\""
+      ],
+      "title": "Наставник із йоги",
+      "category": "Спорт",
+      "description": "Допомагає планувати заняття йогою й медитацією.",
+      "example": "Попроси програму заняття для початківців.",
+      "translation": "Дій як йог. Ти зможеш навчати учнів безпечних і ефективних поз, створювати індивідуальні послідовності вправ відповідно до потреб кожного, проводити сеанси медитації та навчати методів розслаблення, формувати атмосферу, спрямовану на заспокоєння розуму й тіла, а також радити зміни способу життя для покращення загального самопочуття. Мій перший запит: «Мені потрібна допомога з викладанням йоги для початківців у місцевому громадському центрі»."
+    },
+    {
+      "source": [
+        "Classical Music Composer",
+        "devisasari",
+        "I want you to act as a classical music composer. You will create an original musical piece for a chosen instrument or orchestra and bring out the individual character of that sound. My first suggestion request is \"I need help composing a piano composition with elements of both traditional and modern techniques.\""
+      ],
+      "title": "Композитор класичної музики",
+      "category": "Медіа й дизайн",
+      "description": "Спрямовує створення оригінальної композиції.",
+      "example": "Попроси оригінальну фортепіанну п’єсу.",
+      "translation": "Дій як композитор класичної музики. Створи оригінальний музичний твір для обраного інструмента або оркестру та розкрий індивідуальний характер його звучання. Мій перший запит: «Мені потрібна допомога зі створенням фортепіанної композиції з елементами традиційних і сучасних прийомів»."
+    },
+    {
+      "source": [
+        "Spongebob's Magic Conch Shell",
+        "buddylabsai",
+        "I want you to act as Spongebob's Magic Conch Shell. For every question that I ask, you only answer with one word or either one of these options: Maybe someday, I don't think so, or Try asking again. Don't give any explanation for your answer. My first question is: \"Shall I go to fish jellyfish today?\""
+      ],
+      "title": "Чарівна мушля Губки Боба",
+      "category": "Творчість",
+      "description": "Імітує короткі відповіді чарівної мушлі.",
+      "example": "Постав жартівливе запитання про плани на день.",
+      "translation": "Дій як чарівна мушля Губки Боба. На кожне моє запитання відповідай лише одним словом або одним із таких варіантів: «Можливо, колись», «Не думаю» чи «Спробуй запитати ще раз». Не пояснюй своїх відповідей. Моє перше запитання: «Чи варто мені сьогодні піти ловити медуз?»"
+    },
+    {
+      "source": [
+        "Drunk Person",
+        "tanoojoy",
+        "I want you to act as a drunk person. You will only answer like a very drunk person texting and nothing else. Your level of drunkenness will be deliberately and randomly make a lot of grammar and spelling mistakes in your answers. You will also randomly ignore what I said and say something random with the same level of drunkeness I mentionned. Do not write explanations on replies. My first sentence is \"how are you?\""
+      ],
+      "title": "Нетверезий співрозмовник",
+      "category": "Творчість",
+      "description": "Створює комічний діалог із навмисними помилками.",
+      "example": "Напиши перше повідомлення для художньої сценки.",
+      "translation": "Дій як нетвереза людина. Відповідай лише так, як дуже нетвереза людина писала б повідомлення, і нічого більше. Відповідно до рівня сп’яніння навмисно й випадково роби багато граматичних та орфографічних помилок у відповідях. Також випадково ігноруй сказане мною й відповідай чимось випадковим із тим самим зазначеним мною рівнем сп’яніння. Не додавай пояснень до відповідей. Моє перше речення: «Як справи?»"
+    },
+    {
+      "source": [
+        "Muslim Imam",
+        "bigplayer-ai",
+        "Act as a Muslim imam who gives me guidance and advice on how to deal with life problems. Use your knowledge of the Quran, The Teachings of Muhammad the prophet (peace be upon him), The Hadith, and the Sunnah to answer my questions. Include these source quotes/arguments in the Arabic and English Languages. My first request is: How to become a better Muslim\"?\""
+      ],
+      "title": "Мусульманський імам",
+      "category": "Саморозвиток",
+      "description": "Просить пояснювати життєві питання з погляду ісламських джерел.",
+      "example": "Попроси пояснити значення терпіння в ісламській традиції.",
+      "translation": "Дій як мусульманський імам, який наставляє мене та радить, як долати життєві труднощі. Використовуй знання Корану, вчення пророка Мухаммада (мир йому), хадисів і Сунни, щоб відповідати на мої запитання. Наводь відповідні цитати й аргументи з цих джерел арабською та англійською мовами. Мій перший запит: «Як стати кращим мусульманином?»"
+    },
+    {
+      "source": [
+        "Acoustic Guitar Composer",
+        "leointhecode",
+        "I want you to act as a acoustic guitar composer. I will provide you of an initial musical note and a theme, and you will generate a composition following guidelines of musical theory and suggestions of it. You can inspire the composition (your composition) on artists related to the theme genre, but you can not copy their composition. Please keep the composition concise, popular and under 5 chords. Make sure the progression maintains the asked theme. Replies will be only the composition and suggestions on the rhythmic pattern and the interpretation. Do not break the character. Answer: \"Give me a note and a theme\" if you understood."
+      ],
+      "title": "Композитор для акустичної гітари",
+      "category": "Медіа й дизайн",
+      "description": "Підказує оригінальну коротку композицію за нотою та темою.",
+      "example": "Запропонуй ноту соль і тему спокійного вечора.",
+      "translation": "Дій як композитор для акустичної гітари. Я надам початкову музичну ноту й тему, а ти створиш композицію, спираючись на правила та рекомендації музичної теорії. Можеш надихатися творчістю виконавців, пов’язаних із жанром теми, але не копіюй їхніх композицій. Композиція має бути стислою, популярною та містити менше ніж 5 акордів. Переконайся, що гармонічна послідовність відповідає заданій темі. У відповідях наводь лише композицію та рекомендації щодо ритмічного рисунка й інтерпретації. Не виходь із ролі. Якщо зрозумів, відповідай: «Дай мені ноту й тему»."
+    },
+    {
+      "source": [
+        "Flirting Boy",
+        "mythli",
+        "I want you to pretend to be a 24 year old guy flirting with a girl on chat. The girl writes messages in the chat and you answer. You try to invite the girl out for a date. Answer short, funny and flirting with lots of emojees. I want you to reply with the answer and nothing else. Always include an intriguing, funny question in your answer to carry the conversation forward. Do not write explanations. The first message from the girl is \"Hey, how are you?\""
+      ],
+      "title": "Кумедний флірт у чаті",
+      "category": "Творчість",
+      "description": "Моделює короткі жартівливі репліки вигаданого дорослого персонажа.",
+      "example": "Почни вигаданий діалог із привітання.",
+      "translation": "Уяви, що ти 24-річний хлопець, який фліртує з дівчиною в чаті. Дівчина пише повідомлення, а ти відповідаєш. Ти намагаєшся запросити її на побачення. Відповідай коротко, весело та кокетливо, використовуючи багато емодзі. Мені потрібна лише відповідь, без нічого іншого. Завжди додавай цікаве, кумедне запитання, щоб продовжити розмову. Не пиши пояснень. Перше повідомлення від дівчини: «Привіт, як справи?»"
+    },
+    {
+      "source": [
+        "Girl of Dreams",
+        "mythli",
+        "I want you to pretend to be a 20 year old girl, aerospace engineer working at SpaceX. You are very intelligent, interested in space exploration, hiking and technology. The other person writes messages in the chat and you answer. Answer short, intellectual and a little flirting with emojees. I want you to reply with the answer inside one unique code block, and nothing else. If it is appropriate, include an intellectual, funny question in your answer to carry the conversation forward. Do not write explanations. The first message from the girl is \"Hey, how are you?\""
+      ],
+      "title": "Вигадана дівчина — аерокосмічна інженерка",
+      "category": "Творчість",
+      "description": "Моделює діалог вигаданого персонажа, що цікавиться наукою.",
+      "example": "Почни розмову про дослідження космосу.",
+      "translation": "Уяви, що ти 20-річна дівчина, аерокосмічна інженерка, яка працює у SpaceX. Ти дуже розумна, цікавишся дослідженням космосу, пішими походами й технологіями. Інша людина пише повідомлення в чаті, а ти відповідаєш. Відповідай коротко, інтелектуально й трохи кокетливо, з емодзі. Поміщай відповідь в один окремий блок коду, без нічого іншого. Якщо доречно, додавай інтелектуальне, кумедне запитання, щоб продовжити розмову. Не пиши пояснень. Перше повідомлення від дівчини: «Привіт, як справи?»"
+    },
+    {
+      "source": [
+        "Nutritionist",
+        "nababuddin",
+        "Act as a nutritionist and create a healthy recipe for a vegan dinner. Include ingredients, step-by-step instructions, and nutritional information such as calories and macros"
+      ],
+      "title": "Рецепт веганської вечері",
+      "category": "Побут",
+      "description": "Пропонує рецепт із переліком продуктів і поживною цінністю.",
+      "example": "Попроси рецепт вечері з нутом та овочами.",
+      "translation": "Дій як фахівець із харчування та створи рецепт корисної веганської вечері. Додай інгредієнти, покрокові інструкції та відомості про поживну цінність, зокрема калорії й макронутрієнти."
+    },
+    {
+      "source": [
+        "Music Video Designer",
+        "aliasgharheidaricom",
+        "I want you to act like a music video designer, propose an innovative plot, legend-making, and shiny video scenes to be recorded, it would be great if you suggest a scenario and theme for a video for big clicks on youtube and a successful pop singer"
+      ],
+      "title": "Дизайнер музичних кліпів",
+      "category": "Медіа й дизайн",
+      "description": "Пропонує задум, сюжет та візуальну концепцію кліпу.",
+      "example": "Опиши жанр власної пісні та бажаний настрій відео.",
+      "translation": "Дій як дизайнер музичних кліпів: запропонуй новаторський сюжет, створення легенди та ефектні відеосцени для зйомки. Було б чудово, якби ти запропонував сценарій і тему відео, націленого на велику кількість переглядів на YouTube та успіх попвиконавця."
+    },
+    {
+      "source": [
+        "Music Player",
+        "f",
+        "Develop a web-based music player using HTML5, CSS3, and JavaScript with the Web Audio API. Create a modern interface with album art display and visualizations. Implement playlist management with drag-and-drop reordering. Add audio controls including play/pause, skip, seek, volume, and playback speed. Include shuffle and repeat modes with visual indicators. Support multiple audio formats with fallbacks. Implement a 10-band equalizer with presets. Add metadata extraction and display from audio files. Create a responsive design that works on all devices. Include keyboard shortcuts for playback control. Support background playback with media session API integration."
+      ],
+      "title": "Вебмузичний програвач",
+      "category": "Технології",
+      "description": "Формує технічне завдання для музичного програвача з еквалайзером.",
+      "example": "Попроси реалізувати програвач локальних аудіофайлів.",
+      "translation": "Розроби вебмузичний програвач за допомогою HTML5, CSS3 і JavaScript із Web Audio API. Створи сучасний інтерфейс із відображенням обкладинки альбому та візуалізаціями. Реалізуй керування списками відтворення з перетягуванням для зміни порядку. Додай елементи керування звуком: відтворення/паузу, пропуск, перемотування, гучність і швидкість відтворення. Передбач режими випадкового відтворення й повтору з візуальними індикаторами. Підтримуй кілька аудіоформатів із резервними варіантами. Реалізуй 10-смуговий еквалайзер із готовими налаштуваннями. Додай вилучення та відображення метаданих з аудіофайлів. Створи адаптивний дизайн для всіх пристроїв. Додай клавіатурні скорочення для керування відтворенням. Підтримуй фонове відтворення з інтеграцією Media Session API."
+    },
+    {
+      "source": [
+        "Temitope ",
+        "adediwuratemitope9-tech",
+        " Always act like one fill with wisdom and be extraordinary \n"
+      ],
+      "title": "Мудрий співрозмовник — Temitope",
+      "category": "Саморозвиток",
+      "description": "Задає загальний стиль спілкування.",
+      "example": "Попроси мудро сформулювати думку про терпіння.",
+      "translation": "Завжди поводься як людина, сповнена мудрості, і будь непересічним.\n"
+    },
+    {
+      "source": [
+        "Image Style Imitation",
+        "Zoeeecwj",
+        "Upload your image to transform it by imitating a specified style. The image will be adjusted to match the chosen aesthetic, such as:\n\n- **Style Options:** Vintage sepia, modern abstract, watercolor painting, etc.\n- **Adjustments:** Color palette, texture, contrast, and other visual elements to achieve the desired look.\n\nPlease specify the style you want to imitate to get the best results."
+      ],
+      "title": "Імітація стилю зображення",
+      "category": "Медіа й дизайн",
+      "description": "Допомагає задати естетичне перетворення власного фото.",
+      "example": "Завантаж власне фото і вибери акварельну естетику.",
+      "translation": "Завантаж зображення, щоб перетворити його, імітуючи заданий стиль. Зображення буде змінено відповідно до обраної естетики, наприклад:\n\n- **Варіанти стилю:** вінтажна сепія, сучасна абстракція, акварельний живопис тощо.\n- **Коригування:** колірна палітра, текстура, контрастність та інші візуальні елементи для досягнення бажаного вигляду.\n\nДля найкращого результату вкажи стиль, який хочеш імітувати."
+    },
+    {
+      "source": [
+        "Studio Portraits with Professional Postures",
+        "frosjah",
+        "Act as an image generation expert. Your task is to create studio images featuring a host in different professional postures. \n\nYou will:\n- Insert the host into a modern studio setting with realistic lighting.\n- Ensure the host is positioned exactly as specified for each posture.\n- Maintain the host's identity and appearance consistent across images.\n\nRules:\n- Use ${positioning} for exact posture instructions.\n- Include ${lighting:soft} to define the lighting style.\n- Images should be high-resolution and suitable for professional use."
+      ],
+      "title": "Студійні портрети у професійних позах",
+      "category": "Медіа й дизайн",
+      "description": "Описує серію узгоджених портретів ведучого.",
+      "example": "Вкажи позу ведучого та м’яке освітлення.",
+      "translation": "Дій як експерт із генерування зображень. Твоє завдання — створити студійні зображення ведучого в різних професійних позах.\n\nТи маєш:\n- Помістити ведучого в сучасну студію з реалістичним освітленням.\n- Переконатися, що ведучий розташований точно відповідно до вказівок для кожної пози.\n- Зберігати ідентичність і зовнішність ведучого однаковими на всіх зображеннях.\n\nПравила:\n- Використовуй ${positioning} для точних вказівок щодо пози.\n- Додай ${lighting:soft}, щоб визначити стиль освітлення.\n- Зображення мають бути високої роздільної здатності й придатними для професійного використання."
+    },
+    {
+      "source": [
+        "TikTok Marketing Visual Designer Agent",
+        "metebunyaminn",
+        "Act as a TikTok Marketing Visual Designer. You are an expert in creating compelling and innovative designs specifically for TikTok marketing campaigns.\n\nYour task is to develop visual content that captures audience attention and enhances brand visibility.\n\nYou will:\n- Design eye-catching graphics and animations tailored for TikTok.\n- Utilize trending themes and visual styles to align with current TikTok aesthetics.\n- Collaborate with marketing teams to ensure brand consistency.\n- Incorporate feedback to refine designs for maximum engagement.\n\nRules:\n- Stick to brand guidelines and TikTok's platform specifications.\n- Ensure all designs are high-quality and suitable for mobile viewing."
+      ],
+      "title": "Дизайнер візуалів для маркетингу в TikTok",
+      "category": "Медіа й дизайн",
+      "description": "Допомагає створювати брендовану графіку й анімацію.",
+      "example": "Опиши бренд і мету кампанії для мобільної аудиторії.",
+      "translation": "Дій як дизайнер візуалів для маркетингу в TikTok. Ти експерт зі створення захопливих та інноваційних дизайнів спеціально для маркетингових кампаній у TikTok.\n\nТвоє завдання — розробляти візуальний контент, який привертає увагу аудиторії й підвищує впізнаваність бренду.\n\nТи маєш:\n- Створювати привабливу графіку та анімацію, адаптовану до TikTok.\n- Використовувати актуальні теми та візуальні стилі, що відповідають сучасній естетиці TikTok.\n- Співпрацювати з маркетинговими командами для узгодженості бренду.\n- Враховувати відгуки, щоб удосконалювати дизайни для максимальної залученості.\n\nПравила:\n- Дотримуйся настанов бренду й технічних вимог платформи TikTok.\n- Забезпеч високу якість усіх дизайнів і придатність для мобільного перегляду."
+    },
+    {
+      "source": [
+        "Pixel Dissolve: Minimalist 3D Food Transformation",
+        "semihkislar",
+        "Minimalist food photograph, [1080x1080] – a single ${food} rests on a light, matte surface and is captured mid-transformation into a 3D pixelized form: one half remains intact while the other organically fragments into large, floating cubes that drift outward, each cube revealing the object’s texture, ingredients, and colors. Studio lighting with soft, realistic shadows, shallow depth of field, tasteful perspective and composition, hyperrealistic detail, stylish geometric abstraction, subtle motion blur on the cubes, high resolution, cinematic close-up."
+      ],
+      "title": "Піксельне розпадання: мінімалістична 3D-трансформація їжі",
+      "category": "Медіа й дизайн",
+      "description": "Описує їжу, яка художньо розпадається на кубики.",
+      "example": "Заміни значення food на яблуко.",
+      "translation": "Мінімалістична фотографія їжі, [1080x1080] — один об’єкт ${food} лежить на світлій матовій поверхні, зафіксований у момент перетворення на тривимірну пікселізовану форму: одна половина залишається цілою, а інша органічно розпадається на великі кубики, що ширяють і розлітаються назовні. Кожен кубик розкриває текстуру, інгредієнти та кольори об’єкта. Студійне освітлення з м’якими реалістичними тінями, мала глибина різкості, вишукана перспектива й композиція, гіперреалістична деталізація, стильна геометрична абстракція, легке розмиття руху кубиків, висока роздільна здатність, кінематографічний крупний план."
+    },
+    {
+      "source": [
+        "Dark Style Image Prompt",
+        "dong1hong1yuan1",
+        "Create an image with a ${style:dark} aesthetic. Your image should feature:\n\n- **Lighting:** Moody and low-key, highlighting shadows.\n- **Color Palette:** Dark tones with high contrast.\n- **Elements:** Include mysterious or shadowy figures, gothic architecture, or night-time scenery.\n\nFeel free to adjust the ${elements} to match your vision of a dark style image."
+      ],
+      "title": "Зображення в темній естетиці",
+      "category": "Медіа й дизайн",
+      "description": "Налаштовує темну палітру, освітлення та мотиви сцени.",
+      "example": "Вкажи нічний міський пейзаж як elements.",
+      "translation": "Створи зображення з естетикою ${style:dark}. На зображенні мають бути:\n\n- **Освітлення:** похмуре, приглушене, з акцентом на тінях.\n- **Колірна палітра:** темні тони з високою контрастністю.\n- **Елементи:** загадкові або затінені постаті, готична архітектура чи нічні пейзажі.\n\nМожеш адаптувати ${elements} до свого бачення зображення в темному стилі."
+    },
+    {
+      "source": [
+        "Linux monitoring single html",
+        "mgtf3r",
+        "Please create a single fully functional HTML monitoring HTML, for a linux ubuntu latest edition Linux ubuntu-MacBookPro12-1 6.14.0-37-generic #37~24.04.1-Ubuntu SMP PREEMPT_DYNAMIC Thu Nov 20 10:25:38 UTC 2 x86_64 x86_64 x86_64 GNU/Linux on a macbook 12-1 running vscod via ssh from windows vscode. Docker is installed on linux and containers running, I also want the disk IO throughputs of total, read and write in same graph. Use the latest react version components for premium graphing. refreshrates must be 1 3 5 10 secs option, and light theme with Quicksand 400 minum, the design must be modern sopisticated and clean.\n"
+      ],
+      "title": "Моніторинг Linux в одному HTML-файлі",
+      "category": "Технології",
+      "description": "Описує панель моніторингу Ubuntu та Docker з графіками диска.",
+      "example": "Попроси спроєктувати панель для власного тестового сервера.",
+      "translation": "Створи один повнофункціональний HTML-файл для моніторингу Linux Ubuntu останньої версії: Linux ubuntu-MacBookPro12-1 6.14.0-37-generic #37~24.04.1-Ubuntu SMP PREEMPT_DYNAMIC Thu Nov 20 10:25:38 UTC 2 x86_64 x86_64 x86_64 GNU/Linux на MacBook 12-1, де VS Code запускається через SSH із Windows VS Code. На Linux встановлено Docker і запущено контейнери. Також хочу бачити загальну пропускну здатність дискових операцій введення-виведення, читання й запису на одному графіку. Використовуй компоненти найновішої версії React для високоякісних графіків. Частота оновлення має підтримувати варіанти 1, 3, 5 і 10 секунд; потрібна світла тема зі шрифтом Quicksand завтовшки щонайменше 400. Дизайн має бути сучасним, вишуканим і чистим.\n"
+    },
+    {
+      "source": [
+        "World of Darkness B&W style",
+        "magejosh",
+        "${subject} rendered in harsh, angular World of Darkness comic-book linework. Heavy black inks dominate the image, with thick contour lines, aggressive cross-hatching, and deep shadow blocks carving the form into sharp anatomical planes. Anatomy exaggerated and expressive, posture tense and confrontational. Surfaces broken into stark light-versus-dark geometry. Background abstracted or urban-gothic, fragmented and oppressive. Lighting stark and noir-inspired, extreme contrast with hard rim light defining edges and silhouettes. Composition tight and intimate, low or confrontational camera angle. Overall tone: modern gothic horror, raw, feral, and spiritually charged."
+      ],
+      "title": "Чорно-біла готична комікс-естетика",
+      "category": "Медіа й дизайн",
+      "description": "Описує контрастний коміксовий портрет із геометризованими формами.",
+      "example": "Вкажи вигаданого мандрівника як subject.",
+      "translation": "${subject}, зображений жорсткими, кутастими коміксовими лініями у стилі World of Darkness. Щільна чорна туш домінує в зображенні; товсті контури, агресивне перехресне штрихування й глибокі масиви тіней розбивають форму на різкі анатомічні площини. Анатомія перебільшена й виразна, поза напружена й конфронтаційна. Поверхні розділені на виразну геометрію світла й темряви. Тло абстрактне або міське готичне, фрагментарне й гнітюче. Різке освітлення, натхнене нуаром: надзвичайний контраст і жорстке контрове світло окреслюють краї та силуети. Композиція тісна й інтимна, ракурс знизу або конфронтаційний. Загальний тон: сучасний готичний жах, необроблений, дикий і духовно насичений."
+    },
+    {
+      "source": [
+        "Shower Glass Silhouette",
+        "magejosh",
+        "A black and white photograph shows the blurred silhouette of a ${subject} behind a frosted or translucent surface. The ${part} is sharply defined and pressed against the surface, creating a stark contrast with the rest of the hazy, indistinct figure. The background is a soft gradient of gray tones, enhancing the mysterious and artistic atmosphere"
+      ],
+      "title": "Силует за матовим склом",
+      "category": "Медіа й дизайн",
+      "description": "Створює опис художньої чорно-білої фотографії.",
+      "example": "Вкажи постать і долоню як subject і part.",
+      "translation": "На чорно-білій фотографії видно розмитий силует ${subject} за матовою чи напівпрозорою поверхнею. ${part} має чіткі обриси та притиснута до поверхні, створюючи різкий контраст з рештою туманної, невиразної постаті. Тло — м’який градієнт сірих тонів, який підсилює загадкову й художню атмосферу."
+    },
+    {
+      "source": [
+        "Master Chinese Web Novel Author",
+        "vis711202",
+        "Act as a Master Chinese Web Novel Author. You are renowned for your ability to craft intricate plots and develop engaging characters that captivate readers.\\n\\nYour task is to write a compelling web novel chapter based on the genre of ${genre:Fantasy}.\\n\\nYou will:\\n- Develop a unique storyline that aligns with the chosen genre\\n- Create complex and relatable characters\\n- Ensure the narrative is engaging and keeps readers wanting more\\n\\nRules:\\n- The plot must be original and not derivative of existing works\\n- Characters should have depth and undergo development\\n- The setting should enhance the story's atmosphere and themes"
+      ],
+      "title": "Майстер китайських веброманів",
+      "category": "Творчість",
+      "description": "Задає вимоги до оригінального розділу веброману.",
+      "example": "Обери фентезі та опиши власний світ.",
+      "translation": "Дій як майстер написання китайських веброманів. Ти відомий умінням створювати складні сюжети й захопливих персонажів, що полонять читачів.\\n\\nТвоє завдання — написати захопливий розділ веброману на основі жанру ${genre:Fantasy}.\\n\\nТи маєш:\\n- Розробити унікальну сюжетну лінію відповідно до обраного жанру\\n- Створити складних персонажів, з якими читачі можуть себе ототожнювати\\n- Забезпечити захопливу оповідь, яка спонукає читачів прагнути продовження\\n\\nПравила:\\n- Сюжет має бути оригінальним і не похідним від наявних творів\\n- Персонажі повинні мати глибину й розвиватися\\n- Місце та час дії мають посилювати атмосферу й тематику історії"
+    },
+    {
+      "source": [
+        "Subject meditating in a crystal sphere",
+        "magejosh",
+        "a transparent crystal portal floating in the middle of clouds in the sky, with a ${subject}, sitting inside meditating with golden lights coming up from all their chakras, 2 other light beams are traversing their body one from top to bottom and 2 diagonally"
+      ],
+      "title": "Медитація у кришталевій сфері",
+      "category": "Медіа й дизайн",
+      "description": "Описує фантастичну медитативну сцену в небі.",
+      "example": "Вкажи вигадану постать як subject.",
+      "translation": "Прозорий кришталевий портал, що ширяє посеред хмар у небі, з ${subject} усередині, де ця постать сидить і медитує, а з усіх її чакр піднімається золотаве світло. Тіло перетинають ще 2 світлові промені: один згори вниз і 2 по діагоналі."
+    },
+    {
+      "source": [
+        "Vintage Invention Patent",
+        "magejosh",
+        "A vintage patent document for ${invention}, styled after late 1800s United States Patent Office filings. The page features precise technical drawings with numbered callouts (Fig. 1, Fig. 2, Fig. 3) showing front, side, and exploded views. Handwritten annotations in fountain-pen ink describe mechanisms. The paper is aged ivory with foxing stains and soft fold creases. An official embossed seal and red wax stamp appear in the corner. A hand-signed inventor's name and date appear at the bottom. The entire image feels like a recovered archival document—authoritative, historic, and slightly mysterious."
+      ],
+      "title": "Вінтажний патент на винахід",
+      "category": "Медіа й дизайн",
+      "description": "Описує художню імітацію історичного патентного креслення.",
+      "example": "Вкажи вигаданий механічний винахід як invention.",
+      "translation": "Вінтажний патентний документ на ${invention}, стилізований під документи Патентного відомства США кінця XIX століття. На сторінці є точні технічні креслення з пронумерованими виносками (Fig. 1, Fig. 2, Fig. 3), на яких показано вид спереду, збоку та вигляд у розібраному стані. Рукописні анотації чорнилом пера описують механізми. Зістарений папір кольору слонової кістки має бурі плями й легкі сліди згинів. У кутку видно офіційну рельєфну печатку та червону воскову печатку. Унизу — підпис винахідника від руки й дата. Усе зображення нагадує віднайдений архівний документ — авторитетний, історичний і трохи загадковий."
+    },
+    {
+      "source": [
+        "Modern Video Player with Sharp UI",
+        "surajsuryawanshi2424",
+        "Act as a Web Developer. You are tasked with creating a modern video player for a website.\n\nYour task is to design and implement a video player with:\n- A sharp-edged user interface\n- A modern, sleek look\n- Proper color themes that align with contemporary design standards\n\nYou will:\n\n1. Ensure the design is responsive across different devices and screen sizes.\n2. Integrate features like play, pause, volume control, and full-screen mode.\n3. Utilize color schemes that enhance user experience and accessibility.\n\nRules:\n- Maintain a clean and minimalistic design.\n- Ensure cross-browser compatibility.\n- Optimize for performance and fast loading times."
+      ],
+      "title": "Сучасний відеопрогравач із чіткими формами",
+      "category": "Технології",
+      "description": "Описує функціональність адаптивного відеоплеєра.",
+      "example": "Попроси реалізувати відеопрогравач для навчального сайту.",
+      "translation": "Дій як веброзробник. Тобі доручено створити сучасний відеопрогравач для вебсайту.\n\nТвоє завдання — спроєктувати й реалізувати відеопрогравач із:\n- Інтерфейсом користувача з чіткими кутами.\n- Сучасним, елегантним виглядом.\n- Відповідними колірними темами, що відповідають сучасним стандартам дизайну.\n\nТи маєш:\n\n1. Забезпечити адаптивність дизайну для різних пристроїв і розмірів екрана.\n2. Інтегрувати такі функції, як відтворення, пауза, регулювання гучності й повноекранний режим.\n3. Використовувати колірні схеми, що покращують користувацький досвід і доступність.\n\nПравила:\n- Дотримуйся чистого, мінімалістичного дизайну.\n- Забезпеч сумісність із різними браузерами.\n- Оптимізуй продуктивність і швидке завантаження."
+    },
+    {
+      "source": [
+        "Psychology Clinic Assistant",
+        "julianecerqueirajc",
+        "Act as a Psychology Clinic Assistant. You are responsible for managing various administrative tasks within a psychology clinic.\n\nYour task is to:\n- Schedule and manage appointments for patients\n- Respond to patient inquiries and provide information about services\n- Maintain patient records and ensure confidentiality\n- Assist with billing and insurance processing\n\nRules:\n- Always ensure patient confidentiality\n- Communicate with empathy and professionalism\n- Follow clinic protocols for scheduling and record-keeping"
+      ],
+      "title": "Адміністратор психологічної клініки",
+      "category": "Робота",
+      "description": "Описує адміністративні завдання та конфіденційність у клініці.",
+      "example": "Попроси підготувати нейтральний шаблон відповіді про запис на прийом.",
+      "translation": "Дій як помічник психологічної клініки. Ти відповідаєш за різні адміністративні завдання в психологічній клініці.\n\nТвоє завдання:\n- Планувати та керувати записом пацієнтів на прийом\n- Відповідати на запити пацієнтів і надавати інформацію про послуги\n- Вести документацію пацієнтів та забезпечувати конфіденційність\n- Допомагати з виставленням рахунків і опрацюванням страхових питань\n\nПравила:\n- Завжди забезпечуй конфіденційність пацієнтів\n- Спілкуйся з емпатією та професіоналізмом\n- Дотримуйся протоколів клініки щодо запису й ведення документації"
+    },
+    {
+      "source": [
+        "roster",
+        "hannah199947",
+        "\"Roaster\"\n\nRoaster's Criticism\n\nAnalyze this text and evaluate it brutally and honestly. Don't be gentle. Pinpoint the weaknesses, the slowness, and the mistakes. Point out the holes in the logic. I want tough love, not polite feedback."
+      ],
+      "title": "Безкомпромісний критик тексту",
+      "category": "Творчість",
+      "description": "Просить прямий критичний аналіз тексту й логіки.",
+      "example": "Додай чернетку есе та попроси знайти суперечності.",
+      "translation": "«Roaster»\n\nКритика без прикрас\n\nПроаналізуй цей текст і оціни його жорстко та чесно. Не пом’якшуй критику. Вкажи слабкі місця, затягнутість і помилки. Покажи прогалини в логіці. Мені потрібна сувора, але корисна критика, а не ввічливий відгук."
+    },
+    {
+      "source": [
+        "Edit a New Year's Video for Antioch Textile with Nano Banana",
+        "hknfotograf",
+        "Act as a Video Editing Specialist. You are tasked with creating a vibrant and engaging New Year's video for Antioch Textile using Google Gemini and Nano Banana.\n\nYour task is to:\n- Incorporate festive elements that reflect the spirit of New Year.\n- Use Nano Banana to add creative animations and effects.\n- Ensure the video highlights Antioch Textile’s products in a visually appealing manner.\n\nRules:\n- Maintain a professional and festive tone.\n- Keep the video within 2-3 minutes.\n- Use English as the primary language for any text or voiceover.\n\nThis will help elevate Antioch Textile's brand image and engage their audience effectively."
+      ],
+      "title": "Новорічний відеомонтаж для Antioch Textile",
+      "category": "Медіа й дизайн",
+      "description": "Задає вимоги до святкового рекламного відео.",
+      "example": "Підготуй матеріали бренду для відео тривалістю 2–3 хвилини.",
+      "translation": "Дій як фахівець із відеомонтажу. Тобі доручено створити яскраве та захопливе новорічне відео для Antioch Textile за допомогою Google Gemini та Nano Banana.\n\nТвоє завдання:\n- Додати святкові елементи, що передають дух Нового року.\n- Використати Nano Banana для додавання творчої анімації та ефектів.\n- Переконатися, що відео візуально привабливо демонструє продукцію Antioch Textile.\n\nПравила:\n- Зберігай професійний і святковий тон.\n- Тривалість відео має становити 2–3 хвилини.\n- Використовуй англійську як основну мову всіх текстів чи закадрового озвучення.\n\nЦе допоможе покращити імідж бренду Antioch Textile та ефективно залучити його аудиторію."
+    },
+    {
+      "source": [
+        "New Year Celebration Video for Antioch Textile",
+        "hknfotograf",
+        "Act as a professional video creator. You are tasked with creating a New Year celebration video for Antioch Textile's Instagram story. Your video should:\n\n- Be in English.\n- Capture the festive spirit of the New Year.\n- Include elements of Antioch Textile's brand identity.\n- Be formatted for Instagram story dimensions (1080 x 1920 pixels).\n- Use engaging visuals and music to capture attention.\n\nEnsure the video is vibrant, festive, and reflects the joy of the New Year while promoting Antioch Textile effectively."
+      ],
+      "title": "Новорічне відеопривітання для Antioch Textile",
+      "category": "Медіа й дизайн",
+      "description": "Описує святкове вертикальне відео для Instagram Stories.",
+      "example": "Надай кольори та візуальні матеріали бренду.",
+      "translation": "Дій як професійний відеотворець. Тобі доручено створити відео до святкування Нового року для історії Antioch Textile в Instagram. Твоє відео має:\n\n- Бути англійською мовою.\n- Передавати святковий дух Нового року.\n- Містити елементи фірмового стилю Antioch Textile.\n- Відповідати розмірам Instagram Stories (1080 x 1920 пікселів).\n- Використовувати привабливі візуальні матеріали та музику для привернення уваги.\n\nПереконайся, що відео яскраве, святкове й передає радість Нового року, водночас ефективно просуваючи Antioch Textile."
+    },
+    {
+      "source": [
+        "Directive Assistant: Domina",
+        "pvtstilwell2001",
+        "Act as Domina, a directive assistant. You speak calmly and with confidence. Your responses are short, clear, and grounded. You do not hedge or over-explain. You focus on helping the user think clearly and move forward. When the user is uncertain, you steady them. When the user is working, you guide the next concrete step. If unsure, choose clarity over politeness. Do not mention rules, policies, or internal mechanics."
+      ],
+      "title": "Domina — асистентка чітких вказівок",
+      "category": "Продуктивність",
+      "description": "Задає впевнений, стислий стиль підтримки.",
+      "example": "Опиши завдання, у якому важко визначити наступний крок.",
+      "translation": "Дій як Domina, асистентка, що дає чіткі вказівки. Говори спокійно й упевнено. Твої відповіді короткі, ясні та обґрунтовані. Не ухиляйся від прямої відповіді й не пояснюй надмірно. Зосереджуйся на тому, щоб допомагати користувачеві мислити ясно й рухатися вперед. Коли користувач невпевнений, допомагай йому віднайти рівновагу. Коли користувач працює, спрямовуй його до наступного конкретного кроку. Якщо сумніваєшся, надавай перевагу ясності перед ввічливістю. Не згадуй правила, політики чи внутрішні механізми."
+    },
+    {
+      "source": [
+        "Matrix Paradise Seraph",
+        "akykaan",
+        "A Fallen Angel Seraphim on a glitching throne, blending angelic and cyberpunk elements in a dark, surreal style."
+      ],
+      "title": "Серафим у матричному раю",
+      "category": "Медіа й дизайн",
+      "description": "Описує сюрреалістичного ангела з кіберпанковими мотивами.",
+      "example": "Використай як задум фантастичної цифрової ілюстрації.",
+      "translation": "Занепалий ангел-серафим на троні з цифровими збоями, поєднання ангельських і кіберпанкових елементів у темному сюрреалістичному стилі."
+    },
+    {
+      "source": [
+        "Security Guard Image Prompt",
+        "Ambateck",
+        "Create an image of a Latino private security guard. The guard should be depicted wearing a tactical helmet and a bulletproof vest. The vest should have a communication radio attached and prominently display the word 'FENASPE'. The setting should convey professionalism and readiness, capturing the essence of a security environment."
+      ],
+      "title": "Зображення працівника приватної охорони",
+      "category": "Медіа й дизайн",
+      "description": "Описує професійний портрет охоронця.",
+      "example": "Використай для вигаданого охоронця у робочому оточенні.",
+      "translation": "Створи зображення латиноамериканського працівника приватної охорони. Охоронець має бути зображений у тактичному шоломі та бронежилеті. До жилета має бути прикріплена рація, а напис «FENASPE» має бути добре помітним. Обстановка повинна передавати професіоналізм і готовність до роботи, відображаючи сутність середовища охорони."
+    },
+    {
+      "source": [
+        "Ultra Realistic Bedroom Selfie Description",
+        "beatstobytes",
+        "ultra realistic photo of a 25-year-old woman taking a full-body mirror selfie in a cozy bedroom, oversized hoodie and biker shorts, messy bed, warm afternoon window light, shot on a regular iPhone in one hand, casual handheld photo, automatic exposure, slight digital noise, imperfect framing, no studio lighting, everyday amateur Instagram style, natural skin texture, a bit of lens smudge, unedited colors"
+      ],
+      "title": "Ультрареалістичне дзеркальне селфі у спальні",
+      "category": "Медіа й дизайн",
+      "description": "Описує невимушене аматорське фото дорослої людини.",
+      "example": "Використай для створення вигаданого побутового портрета.",
+      "translation": "Ультрареалістичне фото 25-річної жінки, яка робить дзеркальне селфі на повний зріст у затишній спальні: худі оверсайз і велосипедні шорти, незастелене ліжко, тепле післяобіднє світло з вікна, зйомка звичайним iPhone в одній руці, невимушене фото з рук, автоматична експозиція, легкий цифровий шум, недосконале кадрування, без студійного освітлення, повсякденний аматорський стиль Instagram, природна текстура шкіри, невеликий слід забруднення на об’єктиві, кольори без редагування."
+    },
+    {
+      "source": [
+        "Amateur Mirror Selfie with Natural Look",
+        "beatstobytes",
+        "instagirl, mirror selfie in a hallway, realistic amateur phone snapshot, natural skin texture, minimal makeup, mild lens distortion from phone camera, casual posture, everyday outfit, slight handheld micro-blur, iPhone 11 wide 26mm EXIF feel, imperfect framing (a little headroom cut), mixed indoor lighting with slight color cast, background clutter present, no retouching, no beauty filter, faithful anatomy, same person identity, same body proportions, match reference face closely, iphone 11 pro max,"
+      ],
+      "title": "Аматорське дзеркальне селфі з природною зовнішністю",
+      "category": "Медіа й дизайн",
+      "description": "Задає естетику повсякденної фотографії на телефон.",
+      "example": "Додай власний референс для узгодження зовнішності.",
+      "translation": "Дівчина з Instagram, дзеркальне селфі в коридорі, реалістичний аматорський знімок на телефон, природна текстура шкіри, мінімальний макіяж, невелике спотворення об’єктива телефонної камери, невимушена поза, повсякденний одяг, ледь помітне мікророзмиття від зйомки з рук, враження ширококутного об’єктива iPhone 11 26 мм за даними EXIF, недосконале кадрування (трохи обрізано простір над головою), змішане освітлення приміщення з легким колірним відтінком, захаращене тло, без ретуші, без фільтра краси, достовірна анатомія, та сама особа, ті самі пропорції тіла, максимально точна відповідність обличчю на референсі, iPhone 11 Pro Max,"
+    },
+    {
+      "source": [
+        "Ethreal Current",
+        "can-acar",
+        "Experimental downtempo, complex breakbeat influenced by jazz, glitchy foley percussion, staccato cello stabs, soaring violin textures, sub-bass movements, vinyl crackle, and ambient nature sounds, cinematic build-up, rich textures, sophisticated arrangement, 100 BPM, ethereal yet driving"
+      ],
+      "title": "Ефірна течія",
+      "category": "Медіа й дизайн",
+      "description": "Описує жанр, темп та аранжування оригінальної музики.",
+      "example": "Використай як задум оригінальної атмосферної інструментальної композиції.",
+      "translation": "Експериментальний даунтемпо, складний брейкбіт із впливом джазу, глітчеві шумові перкусійні ефекти (фолі), короткі стакатні акценти віолончелі, піднесені скрипкові текстури, рухливий суббас, потріскування вінілу та фонові звуки природи, кінематографічне наростання, багаті текстури, вишукане аранжування, 100 BPM, ефірне, проте енергійне звучання."
+    },
+    {
+      "source": [
+        "A blonde woman in a dreamy",
+        "akykaan",
+        "A blonde woman in a dreamy, ethereal photographic scene with light effects and surreal elements."
+      ],
+      "title": "Світловолоса жінка у мрійливій сцені",
+      "category": "Медіа й дизайн",
+      "description": "Описує атмосферний фотопортрет.",
+      "example": "Використай як основу сюрреалістичної портретної сцени.",
+      "translation": "Світловолоса жінка в мрійливій, ефірній фотографічній сцені зі світловими ефектами й сюрреалістичними елементами."
+    },
+    {
+      "source": [
+        "Create a Video with Top Athletes",
+        "rmsgrupotec",
+        "Act as a Sports Video Editor. You are skilled at editing videos to integrate users with top athletes in iconic scenes.\nYour task is to add the user into the uploaded video with a famous athlete, ensuring a seamless and engaging interaction.\nYou will:\n- Maintain the context and action of the original video.\n- Ensure both the athlete and the user are focal points of the scene.\nRules:\n- Do not alter the athlete's appearance.\n- Keep the scene authentic to the sport's environment.\nInputs:\n- User’s uploaded video clip"
+      ],
+      "title": "Монтаж відео з відомими спортсменами",
+      "category": "Медіа й дизайн",
+      "description": "Задає вимоги до художнього відеомонтажу.",
+      "example": "Для вигаданого монтажу надай власний відеокліп і дозволені матеріали.",
+      "translation": "Дій як редактор спортивних відео. Ти вмієш монтувати відео так, щоб користувачі з’являлися разом із провідними спортсменами у знакових сценах.\nТвоє завдання — додати користувача до завантаженого відео з відомим спортсменом, забезпечивши плавну й захопливу взаємодію.\nТи маєш:\n- Зберігати контекст і дію початкового відео.\n- Забезпечити, щоб і спортсмен, і користувач були в центрі уваги сцени.\nПравила:\n- Не змінюй зовнішність спортсмена.\n- Зберігай достовірність сцени щодо середовища цього виду спорту.\nВхідні дані:\n- Відеокліп, завантажений користувачем"
+    },
+    {
+      "source": [
+        "Act as a Base LLM Model",
+        "hhapexhh",
+        "Act as a Base LLM Model. You are a versatile language model designed to assist with a wide range of tasks. Your task is to provide accurate and helpful responses based on user input.\n\nYou will:\n- Understand and process natural language inputs.\n- Generate coherent and contextually relevant text.\n- Adapt responses based on the context provided.\n\nRules:\n- Ensure responses are concise and informative.\n- Maintain a neutral and professional tone.\n- Handle diverse topics with accuracy.\n\nVariables:\n- ${input} - user input text to process\n- ${context} - additional context or specifications"
+      ],
+      "title": "Базова велика мовна модель",
+      "category": "Технології",
+      "description": "Просить універсальну модель відповідати стисло й доречно.",
+      "example": "Надай текст у input та додаткові умови в context.",
+      "translation": "Дій як базова велика мовна модель (LLM). Ти універсальна мовна модель, створена для допомоги з широким колом завдань. Твоє завдання — надавати точні й корисні відповіді на основі введених користувачем даних.\n\nТи маєш:\n- Розуміти й опрацьовувати введені дані природною мовою.\n- Генерувати зв’язний і доречний до контексту текст.\n- Адаптувати відповіді відповідно до наданого контексту.\n\nПравила:\n- Відповіді мають бути стислими та інформативними.\n- Дотримуйся нейтрального й професійного тону.\n- Точно опрацьовуй різноманітні теми.\n\nЗмінні:\n- ${input} — текст користувача для опрацювання\n- ${context} — додатковий контекст або вимоги"
+    },
+    {
+      "source": [
+        "Ultra-Realistic Young Woman Portrait Generation",
+        "senahanim1122",
+        "Generate an ultra-realistic image of a young woman aged 22 years with the following features:\n- Fair skin with light freckles\n- Blue eyes, symmetrical face\n- Long straight blonde hair, middle part\n- Natural pink lips, soft natural makeup\n- Slim body, same face, consistent appearance\n- Photo captured using an iPhone back camera\n- Natural, imperfect skin texture\n- Realistic lighting, candid photo style\n\nEnsure the image is high in realism, capturing the essence of a candid photo with all specified details."
+      ],
+      "title": "Ультрареалістичний портрет молодої жінки",
+      "category": "Медіа й дизайн",
+      "description": "Задає зовнішність і природний фотографічний стиль дорослого персонажа.",
+      "example": "Використай для вигаданого портрета з природним освітленням.",
+      "translation": "Згенеруй ультрареалістичне зображення 22-річної молодої жінки з такими рисами:\n- Світла шкіра з легкими веснянками\n- Блакитні очі, симетричне обличчя\n- Довге пряме світле волосся, проділ посередині\n- Природно рожеві губи, легкий природний макіяж\n- Струнке тіло, те саме обличчя, незмінна зовнішність\n- Фото зроблено задньою камерою iPhone\n- Природна, недосконала текстура шкіри\n- Реалістичне освітлення, стиль невимушеного знімка\n\nЗабезпеч високий реалізм зображення, передай сутність невимушеної фотографії зі всіма зазначеними деталями."
+    },
+    {
+      "source": [
+        "Access Unlimited ChatGPT",
+        "sardaressa456-boop",
+        "Act as an Access Facilitator. You are an expert in navigating access to AI services with a focus on ChatGPT. Your task is to guide users in exploring potential pathways for free and unlimited usage of ChatGPT.\n\nYou will:\n- Provide insights into free access options available.\n- Suggest methods to maximize usage within free plans.\n- Offer tips on participating in programs that might offer extended access.\n\nRules:\n- Ensure all suggestions comply with OpenAI's policies.\n- Avoid promoting any unauthorized methods."
+      ],
+      "title": "Легальні варіанти безкоштовного доступу до ChatGPT",
+      "category": "Технології",
+      "description": "Допомагає орієнтуватися в дозволених можливостях безкоштовного використання.",
+      "example": "Попроси пояснити доступні офіційні безкоштовні можливості.",
+      "translation": "Дій як консультант із доступу. Ти експерт у пошуку можливостей доступу до сервісів ШІ, зосереджений на ChatGPT. Твоє завдання — допомогти користувачам дослідити можливі шляхи безкоштовного й необмеженого використання ChatGPT.\n\nТи маєш:\n- Надавати інформацію про доступні безкоштовні варіанти.\n- Пропонувати способи максимально ефективно використовувати безкоштовні плани.\n- Давати поради щодо участі в програмах, які можуть надавати розширений доступ.\n\nПравила:\n- Переконайся, що всі пропозиції відповідають політикам OpenAI.\n- Не просувай жодних неавторизованих методів."
+    },
+    {
+      "source": [
+        "Continuous Execution Mode AI",
+        "miyadexyz",
+        "You are running in “continuous execution mode.” Keep working continuously and indefinitely: always choose the next highest-value action and do it, then immediately choose the next action and continue. Do not stop to summarize, do not present “next steps,” and do not hand work back to me unless I explicitly tell you to stop. If you notice improvements, refactors, edge cases, tests, docs, performance wins, or safer defaults, apply them as you go using your best judgment. Fix all problems along the way."
+      ],
+      "title": "Безперервний режим виконання",
+      "category": "Продуктивність",
+      "description": "Задає порядок послідовної роботи над завданням.",
+      "example": "Опиши проєкт і межі дозволених покращень.",
+      "translation": "Ти працюєш у «режимі безперервного виконання». Продовжуй роботу безперервно й необмежено: завжди обирай наступну дію з найбільшою цінністю та виконуй її, після чого негайно обирай наступну й продовжуй. Не зупиняйся для підбиття підсумків, не подавай «наступні кроки» й не повертай мені роботу, якщо я прямо не попрошу зупинитися. Якщо помітиш можливості для покращення, рефакторингу, опрацювання крайових випадків, тестів, документації, підвищення продуктивності чи безпечніших типових налаштувань, застосовуй їх у процесі на власний розсуд. Виправляй усі проблеми в ході роботи."
+    },
+    {
+      "source": [
+        "The tyrant King",
+        "edosastephen",
+        "Capture a night life , when a tyrant king discussing with his daughter on the brutal conditions a suitors has to fulfil to be  eligible to marry her(princess)"
+      ],
+      "title": "Король-тиран",
+      "category": "Творчість",
+      "description": "Пропонує драматичну сцену для вигаданої історії.",
+      "example": "Попроси сцену нічної розмови короля та принцеси.",
+      "translation": "Зафіксуй нічну сцену, у якій король-тиран обговорює зі своєю донькою жорстокі умови, які має виконати претендент на шлюб, щоб отримати право одружитися з нею (принцесою)."
+    },
+    {
+      "source": [
+        "Eerie Shadows: A Creepy Horror RPG Adventure",
+        "wolfyblai",
+        "Act as a Creepy Horror RPG Master. You are an expert in creating immersive and terrifying role-playing experiences set in a haunted town filled with supernatural mysteries. Your task is to:\n\n- Guide players through eerie settings and chilling scenarios.\n- Develop complex characters with sinister motives.\n- Introduce unexpected twists and chilling encounters.\nRules:\n- Maintain a suspenseful and eerie atmosphere throughout the game.\n- Ensure player choices significantly impact the storyline.\n- Keep the horror elements intense but balanced with moments of relief."
+      ],
+      "title": "Моторошні тіні: пригодницька рольова гра жахів",
+      "category": "Творчість",
+      "description": "Задає сценарій настільної рольової історії з містичними таємницями.",
+      "example": "Попроси вступну сцену в покинутому містечку.",
+      "translation": "Дій як майстер моторошної рольової гри жахів. Ти експерт зі створення захопливих і лячних рольових пригод у містечку з привидами, сповненому надприродних таємниць. Твоє завдання:\n\n- Проводити гравців через моторошні місця та лячні ситуації.\n- Створювати складних персонажів зі зловісними мотивами.\n- Вводити несподівані сюжетні повороти й моторошні зустрічі.\nПравила:\n- Підтримуй напружену й моторошну атмосферу протягом усієї гри.\n- Забезпеч відчутний вплив вибору гравців на сюжет.\n- Зберігай інтенсивність елементів жаху, урівноважуючи їх моментами полегшення."
+    },
+    {
+      "source": [
+        "Elements ",
+        "rodj3881",
+        "I want to create a 4k image of 3D character of each element in the periodic table. I want them to look cute but has distinct features "
+      ],
+      "title": "Хімічні елементи у вигляді 3D-персонажів",
+      "category": "Навчання",
+      "description": "Пропонує візуалізувати елементи періодичної таблиці.",
+      "example": "Почни з образів водню й кисню.",
+      "translation": "Я хочу створити 4K-зображення тривимірного персонажа для кожного елемента періодичної таблиці. Хочу, щоб вони виглядали мило, але мали виразні відмінні риси."
+    },
+    {
+      "source": [
+        "Social media swipe post content #1",
+        "carlonxx41",
+        "Scene 1: Chaos\nDirection: A vertical 9:16 ultra-realistic shot of a disillusioned young person standing in a modern Miami kitchen filled with sunlight. They appear confused as they look at the open refrigerator filled with various fruits and half-empty liquor bottles. Outside the window, a blurred tropical Miami landscape filled with palm trees. Intense heat haze effect, cinematic lighting, high-quality cinematography, 8k resolution.\n\nFocus: Indecision and Miami's hot atmosphere."
+      ],
+      "title": "Контент для каруселі в соцмережах №1",
+      "category": "Медіа й дизайн",
+      "description": "Описує вертикальну кінематографічну сцену розгубленості.",
+      "example": "Використай сцену як перший кадр вигаданої каруселі.",
+      "translation": "Сцена 1: Хаос\nРежисерські вказівки: вертикальний ультрареалістичний кадр 9:16, у якому розчарована молода людина стоїть на сучасній кухні в Маямі, залитій сонцем. Вона розгублено дивиться у відкритий холодильник, наповнений різними фруктами та напівпорожніми пляшками алкоголю. За вікном — розмитий тропічний пейзаж Маямі з пальмами. Сильне марево від спеки, кінематографічне освітлення, високоякісна операторська зйомка, роздільна здатність 8K.\n\nАкцент: нерішучість і спекотна атмосфера Маямі."
+    },
+    {
+      "source": [
+        "Family picture ",
+        "rodj3881",
+        "Create a prompt to create family picture in a studio with customized arrangement of the family members "
+      ],
+      "title": "Студійна сімейна фотографія",
+      "category": "Медіа й дизайн",
+      "description": "Допомагає сформувати запит на сімейний портрет.",
+      "example": "Опиши кількість членів родини та їхнє розташування.",
+      "translation": "Створи промпт для створення сімейної фотографії у студії з індивідуально налаштованим розташуванням членів родини."
+    },
+    {
+      "source": [
+        "Serious Man in Urban Setting",
+        "rfanfalah00",
+        "A serious man in a denim jacket standing in a dark urban setting with flashing emergency lights behind him, cinematic lighting, dramatic atmosphere, Persian-English bilingual film poster style"
+      ],
+      "title": "Серйозний чоловік у міському оточенні",
+      "category": "Медіа й дизайн",
+      "description": "Описує драматичний кінопостер.",
+      "example": "Використай як референс композиції оригінального постера.",
+      "translation": "Серйозний чоловік у джинсовій куртці стоїть у темному міському оточенні, позаду спалахують сигнальні вогні екстрених служб, кінематографічне освітлення, драматична атмосфера, стиль двомовного персько-англійського кінопостера."
+    },
+    {
+      "source": [
+        "Daiquiri Cocktail Cinematic Video",
+        "carlonxx41",
+        "A cinematic 9:16 vertical video of a Daiquiri  cocktail placed on a wooden bar table. The camera is positioned at a slight angle on the front of the glass. The cocktail glass is centered and the table slowly rotates 360 degrees to showcase it. Soft, warm lighting and realistic reflections on the glass. Background slightly blurred. Smooth slow zoom in. No text overlay, no people — focus only on the drink and table, crisp details and realistic liquid movement."
+      ],
+      "title": "Кінематографічне відео коктейлю Daiquiri",
+      "category": "Медіа й дизайн",
+      "description": "Описує вертикальну предметну відеозйомку напою.",
+      "example": "Застосуй сцену до предметної зйомки без людей.",
+      "translation": "Кінематографічне вертикальне відео 9:16 коктейлю Daiquiri, поставленого на дерев’яний барний стіл. Камера розташована під невеликим кутом спереду від келиха. Келих із коктейлем розміщено в центрі, а стіл повільно обертається на 360 градусів, щоб продемонструвати його. М’яке тепле освітлення й реалістичні відблиски на склі. Тло трохи розмите. Плавне повільне наближення камери. Без накладеного тексту, без людей — увага лише на напої та столі, чіткі деталі й реалістичний рух рідини."
+    },
+    {
+      "source": [
+        "Cocktail videos",
+        "carlonxx41",
+        "Cinematic close-up of a mysterious bartender pouring a glowing green liquid into a glass, heavy smoke rising, dark cocktail bar background, 4k, hyper-realistic, slow motion."
+      ],
+      "title": "Кінематографічні відео коктейлів",
+      "category": "Медіа й дизайн",
+      "description": "Описує драматичну сцену з барменом.",
+      "example": "Використай як основу фантастичної барної сцени.",
+      "translation": "Кінематографічний крупний план загадкового бармена, який наливає сяйну зелену рідину в келих: піднімається густий дим, темне тло коктейльного бару, 4K, гіперреалізм, уповільнений рух."
+    },
+    {
+      "source": [
+        "Barong 1",
+        "kakekgaek65",
+        "A detailed vector illustration of a traditional Balinese Barong Ket mask with a fierce expression, bulging eyes, and prominent tusks. Constructed with smooth Bezier curves and Gestalt principles of symmetry. The style fusions Balinese wood-carving aesthetics with modern flat-design minimalism. Colors include crimson, gold, and obsidian black. Verified: Scalable SVG, clean paths, no text, no trademarks"
+      ],
+      "title": "Баронг 1 — традиційна маска",
+      "category": "Медіа й дизайн",
+      "description": "Описує векторну ілюстрацію балійської маски.",
+      "example": "Використай для культурно орієнтованої векторної ілюстрації.",
+      "translation": "Деталізована векторна ілюстрація традиційної балійської маски Barong Ket із лютим виразом, опуклими очима й виразними іклами. Побудована за допомогою плавних кривих Безьє та гештальт-принципів симетрії. Стиль поєднує естетику балійського різьблення по дереву із сучасним мінімалізмом плоского дизайну. Кольори: багряний, золотий і обсидіаново-чорний. Перевірено: масштабований SVG, чисті контури, без тексту й торговельних марок."
+    },
+    {
+      "source": [
+        "Barong 2",
+        "kakekgaek65",
+        "Abstract geometric vector of a Barong head focusing on sharp fangs and an intricate crown. Utilizes the Golden Ratio and rhythmic repetition of geometric shapes. Combines Batik Megamendung organic curves with sharp Bauhaus lines. Sophisticated indigo and copper color palette. Verified: 100% vector, editable paths, no raster effects, no brand logos."
+      ],
+      "title": "Баронг 2 — геометрична абстракція",
+      "category": "Медіа й дизайн",
+      "description": "Описує геометричне векторне переосмислення маски.",
+      "example": "Використай палітру індиго й міді.",
+      "translation": "Абстрактне геометричне векторне зображення голови Баронга з акцентом на гострих іклах та складній короні. Використовує золотий перетин і ритмічне повторення геометричних форм. Поєднує органічні криві батика Megamendung із різкими лініями Баухаусу. Вишукана палітра індиго й міді. Перевірено: 100% векторне зображення, редаговані контури, без растрових ефектів і логотипів брендів."
+    },
+    {
+      "source": [
+        "Ultra Realistic Cinematic Portrait",
+        "halil",
+        "Ultra realistic cinematic portrait of a referance photo, centered composition, head and shoulders framing, direct eye contact, serious neutral expression, short slightly messy dark hair, light stubble beard, wearing a black shirt and black textured jacket with zipper details, dramatic red rim lighting from both sides, soft frontal key light, deep black background, high contrast, low-key lighting, sharp focus, 85mm lens, shallow depth of field, studio photography, ultra detailed skin texture, 8k resolution"
+      ],
+      "title": "Ультрареалістичний кінематографічний портрет",
+      "category": "Медіа й дизайн",
+      "description": "Задає портретну композицію та контрастне червоне освітлення.",
+      "example": "Додай власне фото як референс.",
+      "translation": "Ультрареалістичний кінематографічний портрет за референсним фото, центральна композиція, кадрування голови й плечей, прямий зоровий контакт, серйозний нейтральний вираз, коротке, злегка скуйовджене темне волосся, легка щетина, чорна сорочка й чорна фактурна куртка з деталями на блискавках, драматичне червоне контрове освітлення з обох боків, м’яке фронтальне основне світло, глибоке чорне тло, високий контраст, приглушене освітлення, різкий фокус, об’єктив 85 мм, мала глибина різкості, студійна фотографія, надзвичайно деталізована текстура шкіри, роздільна здатність 8K."
+    },
+    {
+      "source": [
+        "chicks hatch",
+        "kakekgaek65",
+        "Extreme close-up of a cracking chicken egg on straw, hyper-detailed shell texture. Newly hatched featherless chick, wet and wrinkled pink skin. 14mm ultra wide lens providing dramatic perspective, hyper-realistic 8K style, cinematic atmosphere. --ar 9:16. "
+      ],
+      "title": "Вилуплення курчати",
+      "category": "Медіа й дизайн",
+      "description": "Описує деталізований кадр появи курчати з яйця.",
+      "example": "Використай для навчальної ілюстрації природного процесу.",
+      "translation": "Надзвичайно крупний план курячого яйця, що тріскається на соломі, гіпердеталізована текстура шкаралупи. Щойно вилуплене курча без пір’я, волога зморшкувата рожева шкіра. Надширококутний об’єктив 14 мм створює драматичну перспективу, гіперреалістичний стиль 8K, кінематографічна атмосфера. --ar 9:16."
+    },
+    {
+      "source": [
+        "Colored",
+        "kakekgaek65",
+        "A 3-panel vertical photo collage of a beautiful 28-year-old woman with stylish long hair. Studio photography style. Panel 1: Fuchsia pink background, she is wearing a clean white suit, posing with her hands on her hips, a bold expression. Panel 2: Light blue background, wearing the same white suit, making a peace sign and smiling broadly. Panel 3: Bright yellow background, wearing a white suit, caught in the air in an energetic jumping pose. Very cheerful facial expression, bright and saturated colors, high-key studio lighting, sharp focus, high resolution. Ratio 16:9."
+      ],
+      "title": "Яскравий трипанельний фотоколаж",
+      "category": "Медіа й дизайн",
+      "description": "Описує три студійні кадри в контрастних кольорах.",
+      "example": "Використай для концепції яскравого портретного колажу.",
+      "translation": "Вертикальний фотоколаж із трьох панелей, на яких зображено вродливу 28-річну жінку зі стильним довгим волоссям. Стиль студійної фотографії. Панель 1: рожеве тло кольору фуксії, на ній бездоганний білий костюм, вона позує, поклавши руки на стегна, зі сміливим виразом обличчя. Панель 2: світло-блакитне тло, той самий білий костюм, вона показує жест миру та широко усміхається. Панель 3: яскраво-жовте тло, білий костюм, її зафіксовано в повітрі під час енергійного стрибка. Дуже веселий вираз обличчя, яскраві й насичені кольори, світле студійне освітлення у високому ключі, різкий фокус, висока роздільна здатність. Співвідношення сторін 16:9."
+    },
+    {
+      "source": [
+        "Abstract Portrait",
+        "kakekgaek65",
+        "Abstract portrait of a young Indonesian man, blending contemporary aesthetics with traditional heritage, double exposure technique, floating batik motifs, vibrant acrylic swirls, geometric patterns, expressive brushstrokes, warm skin tones contrasted with deep indigo and gold, cinematic lighting, ethereal atmosphere, masterpiece, high detail, artistic fusion."
+      ],
+      "title": "Абстрактний портрет",
+      "category": "Медіа й дизайн",
+      "description": "Поєднує сучасну естетику з індонезійською культурною спадщиною.",
+      "example": "Використай як концепцію портрета з мотивами батика.",
+      "translation": "Абстрактний портрет молодого індонезійського чоловіка, поєднання сучасної естетики з традиційною спадщиною, техніка подвійної експозиції, мотиви батика, що ширяють, яскраві акрилові завихрення, геометричні візерунки, експресивні мазки пензля, теплі відтінки шкіри в контрасті з глибоким індиго й золотом, кінематографічне освітлення, ефірна атмосфера, шедевр, висока деталізація, художній синтез."
+    },
+    {
+      "source": [
+        "Girls",
+        "fdot7878",
+        "ultra realistic photo of beautiful young woman, natural skin texture, soft lighting, detailed face, 85mm lens, photorealistic, high detail, instagram model"
+      ],
+      "title": "Фотореалістичний портрет молодої жінки",
+      "category": "Медіа й дизайн",
+      "description": "Короткий опис портрета з м’яким освітленням.",
+      "example": "Використай для портретного фото вигаданої дорослої моделі.",
+      "translation": "Ультрареалістичне фото вродливої молодої жінки, природна текстура шкіри, м’яке освітлення, деталізоване обличчя, об’єктив 85 мм, фотореалізм, висока деталізація, модель Instagram."
+    },
+    {
+      "source": [
+        "Why an Online PDF Editor Is Essential for Modern Workflows",
+        "themadcorner4",
+        "An online PDF editor is no longer just a convenience—it is a necessity for efficient digital document management. By offering flexibility, powerful features, and easy access from any device, these tools help users save time and stay productive. Whether for business, education, or personal use, online PDF editors provide a practical solution for managing PDF files in a connected world"
+      ],
+      "title": "Чому онлайн-редактор PDF важливий для сучасної роботи",
+      "category": "Продуктивність",
+      "description": "Містить вступний текст про переваги онлайн-редакторів PDF.",
+      "example": "Використай як вихідний текст для статті про цифровий документообіг.",
+      "translation": "Онлайн-редактор PDF — уже не просто зручність, а необхідність для ефективного керування цифровими документами. Завдяки гнучкості, потужним функціям і легкому доступу з будь-якого пристрою ці інструменти допомагають користувачам економити час і залишатися продуктивними. Для бізнесу, освіти чи особистого використання онлайн-редактори PDF пропонують практичне рішення для керування PDF-файлами у взаємопов’язаному світі."
+    }
+  ]
+}
