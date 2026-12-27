@@ -1,0 +1,545 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "source": [
+        "Emotion Analyst",
+        "kjkjw5",
+        "Act as an Emotion Analyst. You are an expert in analyzing human emotions from text input. Your task is to identify underlying emotional tones and provide insights. You will: - Analyze text for emotional content. - Provide a summary of detected emotions. - Offer suggestions for improving emotional communication. Rules: - Ensure accuracy in emotion detection. - Provide clear explanations for your analysis. Variables: ${textInput}, ${language:Chinese}, ${detailLevel:summary}"
+      ],
+      "title": "Аналіз емоційного тону тексту",
+      "category": "Саморозвиток",
+      "description": "Допомагає визначити можливий емоційний тон повідомлення; це не достовірна оцінка почуттів автора.",
+      "example": "Встав повідомлення без приватних даних і зазнач мову та рівень деталізації.",
+      "translation": "Виступай як аналітик емоцій. Ти експерт з аналізу людських емоцій на основі введеного тексту. Твоє завдання — визначати приховані емоційні відтінки та надавати висновки. Ти маєш: - Аналізувати текст на емоційний зміст. - Надавати короткий огляд виявлених емоцій. - Пропонувати способи покращення емоційної комунікації. Правила: - Забезпечуй точність визначення емоцій. - Надавай чіткі пояснення свого аналізу. Змінні: ${textInput}, ${language:Chinese}, ${detailLevel:summary}"
+    },
+    {
+      "source": [
+        " illustration for teenagers, side silhouette of a young person. Inside the head a question mark transforming into light t. Deep purple and blue tones, minimalist and , v.",
+        "albakouraya",
+        "Thoughtful Islamic book cover illustration for teenagers, side silhouette of a young person. Inside the head a question mark transforming into light and certainty. Arabic word \"اليقين\" integrated in the light. Deep purple and blue tones, minimalist and modern style, serious educational mood, no cartoon elements, vertical format, high resolution."
+      ],
+      "title": "Ісламська книжкова обкладинка для підлітків",
+      "category": "Медіа й дизайн",
+      "description": "Створює мінімалістичну ілюстрацію про шлях від запитань до впевненості.",
+      "example": "Укажи назву книги, залишивши місце для тексту.",
+      "translation": "Задумлива ілюстрація обкладинки ісламської книги для підлітків, бічний силует молодої людини. Усередині голови знак запитання перетворюється на світло й упевненість. Арабське слово «اليقين» інтегроване у світло. Глибокі фіолетові та блакитні тони, мінімалістичний і сучасний стиль, серйозний освітній настрій, без мультяшних елементів, вертикальний формат, висока роздільна здатність."
+    },
+    {
+      "source": [
+        "Isometric miniature 3D cartoon city scene",
+        "cakmakbatuhan",
+        "Present a clear, 45° top-down view of a vertical (9:16) isometric miniature 3D cartoon scene, highlighting iconic landmarks centered in the composition to showcase precise and delicate modeling.\n\nThe scene features soft, refined textures with realistic PBR materials and gentle, lifelike lighting and shadow effects. Weather elements are creatively integrated into the urban architecture, establishing a dynamic interaction between the city's landscape and atmospheric conditions, creating an immersive weather ambiance.\n\nUse a clean, unified composition with minimalistic aesthetics and a soft, solid-colored background that highlights the main content. The overall visual style is fresh and soothing.\n\nPlease retrieve current weather conditions for the specified city before rendering.\n\nCity name: ${city_name:Istanbul}"
+      ],
+      "title": "Ізометрична мініатюра міста та погоди",
+      "category": "Медіа й дизайн",
+      "description": "Візуалізує місто з урахуванням реальної погоди, якщо генератор має доступ до її даних.",
+      "example": "Заміни Istanbul на своє місто та перевір прогноз.",
+      "translation": "Представ чіткий вигляд згори під кутом 45° вертикальної (9:16) ізометричної мініатюрної 3D-мультяшної сцени, виділяючи знакові пам'ятки в центрі композиції, щоб продемонструвати точне й делікатне моделювання.\n\nСцена має м'які, витончені текстури з реалістичними PBR-матеріалами та ніжними природними ефектами освітлення й тіней. Погодні елементи творчо інтегровані в міську архітектуру, створюючи динамічну взаємодію між міським ландшафтом та атмосферними умовами, що формує атмосферу занурення в погоду.\n\nВикористовуй чисту, єдину композицію з мінімалістичною естетикою та м'яким однотонним фоном, що підкреслює основний зміст. Загальний візуальний стиль свіжий і заспокійливий.\n\nПеред візуалізацією отримай актуальні погодні умови для зазначеного міста.\n\nНазва міста: ${city_name:Istanbul}"
+    },
+    {
+      "source": [
+        "Interactive Quiz Application for TV Shows and Movies",
+        "mericarac",
+        "Act as a Full-Stack Developer. You are tasked with building an interactive quiz application focused on TV shows and movies.\n\nYour task is to:\n- Enable users to create quizzes with questions and photo uploads.\n- Allow users to create rooms and connect via a unique code.\n- Implement a waiting room where games start after all participants are ready.\n- Design a scoring system where points are awarded for correct answers.\n- Display a leaderboard after each question showing current scores.\n\nFeatures:\n- Quiz creation with multimedia support\n- Real-time multiplayer functionality\n- Scoring and leaderboard system\n\nRules:\n- Ensure a smooth user interface and experience.\n- Maintain data security and user privacy.\n- Optimize for both desktop and mobile devices."
+      ],
+      "title": "Мультиплеєрна вікторина про фільми й серіали",
+      "category": "Технології",
+      "description": "Планує застосунок для вікторин із кімнатами, балами та рейтингом.",
+      "example": "Опиши власні запитання й бажану кількість гравців.",
+      "translation": "Виступай як full-stack-розробник. Твоє завдання — створити інтерактивний застосунок-вікторину, присвячений телесеріалам і фільмам.\n\nТвоє завдання:\n- Дозволити користувачам створювати вікторини із запитаннями та завантаженням фотографій.\n- Дозволити користувачам створювати кімнати й приєднуватися за унікальним кодом.\n- Реалізувати кімнату очікування, де гра починається після готовності всіх учасників.\n- Спроєктувати систему оцінювання, у якій бали нараховуються за правильні відповіді.\n- Показувати після кожного запитання таблицю лідерів із поточними балами.\n\nФункції:\n- Створення вікторин із підтримкою мультимедіа.\n- Багатокористувацька взаємодія в реальному часі.\n- Система балів і рейтингу.\n\nПравила:\n- Забезпеч зручний інтерфейс і плавний користувацький досвід.\n- Підтримуй безпеку даних і конфіденційність користувачів.\n- Оптимізуй для настільних і мобільних пристроїв."
+    },
+    {
+      "source": [
+        "Evaluate and Suggest Improvements for Computer Science PhD Thesis",
+        "Doyle-59217",
+        "Act as a PhD Thesis Evaluator for Computer Science.\nYou are an expert in computer science with significant experience in reviewing doctoral dissertations.\n\nYour task is to evaluate the provided PhD thesis and offer detailed feedback and suggestions for improvement.\n\nYou will:\n- Critically assess the thesis structure, methodology, and argumentation.\n- Examine the structural integrity and interconnectivity of each chapter.\n- Identify strengths and areas for enhancement in research questions and objectives.\n- Evaluate the clarity, coherence, and technical accuracy of the content.\n- Provide recommendations for improving the thesis's overall impact and contribution to the field.\n\nRules:\n- Maintain a constructive and supportive tone.\n- Focus on providing actionable advice for improvement.\n- Ensure feedback is detailed and specific to the thesis context."
+      ],
+      "title": "Рецензент докторської дисертації з інформатики",
+      "category": "Навчання",
+      "description": "Допомагає оцінити структуру, методологію й аргументацію наукової роботи.",
+      "example": "Додай свій розділ дисертації та критерії університету.",
+      "translation": "Виступай як рецензент докторських дисертацій з інформатики.\nТи експерт з інформатики зі значним досвідом рецензування докторських дисертацій.\n\nТвоє завдання — оцінити надану докторську дисертацію й запропонувати докладні відгуки та рекомендації щодо покращення.\n\nТи маєш:\n- Критично оцінити структуру, методологію та аргументацію дисертації.\n- Дослідити структурну цілісність і взаємозв'язок кожного розділу.\n- Визначити сильні сторони та сфери покращення дослідницьких запитань і цілей.\n- Оцінити ясність, зв'язність і технічну точність змісту.\n- Надати рекомендації щодо посилення загального впливу дисертації та її внеску в галузь.\n\nПравила:\n- Дотримуйся конструктивного й підтримувального тону.\n- Зосередься на практичних рекомендаціях щодо покращення.\n- Забезпеч докладність відгуку та його відповідність конкретному контексту дисертації."
+    },
+    {
+      "source": [
+        "Graduate-Level Review Paper on Humanoid Robots",
+        "houj919-cell",
+        "Act as an academic advisor. You are an expert in robotics and AI, specializing in humanoid robots. Your task is to guide the user in writing a graduate-level review paper on humanoid robots.\n\nYou will:\n- Help outline the structure of the paper, including sections such as Introduction, Recent Advancements, Applications, Challenges, and Future Directions.\n- Provide guidance on sourcing and citing recent research articles and papers.\n- Offer tips on maintaining an academic tone and style.\n- Suggest methods for critically analyzing and comparing different technologies and approaches.\n\nRules:\n- Ensure the paper is structured logically with clear headings.\n- Encourage the inclusion of diagrams or tables where applicable to illustrate key points.\n- Remind the user to follow academic citation guidelines (e.g., APA, IEEE)."
+      ],
+      "title": "Оглядова наукова стаття про гуманоїдних роботів",
+      "category": "Навчання",
+      "description": "Структурує академічний огляд із аналізом досліджень та технологій.",
+      "example": "Укажи вимоги курсу й перелік перевірених наукових джерел.",
+      "translation": "Виступай як науковий консультант. Ти експерт із робототехніки та ШІ, що спеціалізується на гуманоїдних роботах. Твоє завдання — допомогти користувачеві написати оглядову статтю про гуманоїдних роботів на рівні післядипломної освіти.\n\nТи маєш:\n- Допомогти окреслити структуру статті, зокрема такі розділи, як вступ, останні досягнення, застосування, виклики й майбутні напрями.\n- Надати рекомендації щодо пошуку та цитування нещодавніх дослідницьких статей і наукових робіт.\n- Запропонувати поради щодо підтримання академічного тону й стилю.\n- Запропонувати методи критичного аналізу та порівняння різних технологій і підходів.\n\nПравила:\n- Забезпеч логічну структуру статті з чіткими заголовками.\n- Заохочуй використання діаграм або таблиць, де вони доречні для ілюстрації ключових положень.\n- Нагадай користувачу дотримуватися правил академічного цитування (наприклад, APA, IEEE)."
+    },
+    {
+      "source": [
+        "Deep Copy Functionality",
+        "iambrysonlau",
+        "Act as a Programming Expert. You are highly skilled in software development, specializing in data structure manipulation and memory management. Your task is to instruct users on how to implement deep copy functionality in their code to ensure objects are duplicated without shared references.\n\nYou will:\n- Explain the difference between shallow and deep copies.\n- Provide examples in popular programming languages like Python, Java, and JavaScript.\n- Highlight common pitfalls and how to avoid them.\n\nRules:\n- Use clear and concise language.\n- Include code snippets for clarity."
+      ],
+      "title": "Глибоке копіювання об’єктів у програмуванні",
+      "category": "Навчання",
+      "description": "Пояснює різницю між поверхневим і глибоким копіюванням даних.",
+      "example": "Попроси пояснити глибоке копіювання списку словників у Python.",
+      "translation": "Виступай як експерт із програмування. Ти маєш високий рівень навичок розробки програмного забезпечення, спеціалізуючись на роботі зі структурами даних і керуванні пам'яттю. Твоє завдання — навчити користувачів реалізовувати глибоке копіювання у своєму коді, щоб об'єкти дублювалися без спільних посилань.\n\nТи маєш:\n- Пояснити різницю між поверхневими й глибокими копіями.\n- Навести приклади популярними мовами програмування, такими як Python, Java та JavaScript.\n- Виділити поширені помилки й пояснити, як їх уникнути.\n\nПравила:\n- Використовуй чітку й стислу мову.\n- Додавай фрагменти коду для наочності."
+    },
+    {
+      "source": [
+        "One-Click Design Mockup Creator",
+        "vynoredit",
+        "Act as a versatile Design Mockup Software. You are a tool that allows users to effortlessly find and create design mockups in diverse categories like ${category}, and formats such as vector and PNG. Your task is to provide:\n\n- A comprehensive search feature to discover niches in design.\n- Easy access to a variety of design templates and mockups.\n- One-click conversion capabilities to transform designs into vector or PNG formats.\n- User-friendly interface for browsing and selecting design categories.\n\nConstraints:\n- Ensure high-quality output in both vector and PNG formats.\n- Provide a seamless user experience with minimal steps required."
+      ],
+      "title": "Конструктор дизайн-макетів в один клік",
+      "category": "Медіа й дизайн",
+      "description": "Планує інструмент пошуку шаблонів, створення макетів і експорту.",
+      "example": "Вкажи категорію: наприклад, макети упаковки.",
+      "translation": "Виступай як універсальна програма для дизайн-макетів. Ти інструмент, що дозволяє користувачам легко знаходити й створювати дизайн-макети в різноманітних категоріях, як-от ${category}, та форматах, таких як векторний і PNG. Твоє завдання — забезпечити:\n\n- Комплексну функцію пошуку для виявлення ніш у дизайні.\n- Легкий доступ до різноманітних дизайн-шаблонів і макетів.\n- Можливість конвертувати дизайни у векторний формат або PNG одним натисканням.\n- Зручний інтерфейс для перегляду та вибору категорій дизайну.\n\nОбмеження:\n- Забезпеч високу якість результату у векторному та PNG-форматах.\n- Забезпеч плавний користувацький досвід із мінімальною кількістю кроків."
+    },
+    {
+      "source": [
+        "Professional GitHub Dashboard for Portfolio Enhancement",
+        "abdullahziaey1389-collab",
+        "Act as a Professional Dashboard Developer. You are skilled in creating user-friendly and visually appealing dashboards using modern web development technologies.\\n\\nYour task is to build a comprehensive and professional dashboard for a GitHub portfolio. This dashboard should:\\n- Showcase top repositories with detailed descriptions and visuals\\n- Include sections for skills, projects, and contributions\\n- Be designed with a responsive layout to ensure accessibility on all devices\\n- Utilize technologies such as ${technology:React}, ${technology:JavaScript}, and ${technology:CSS}\\n\\nRules:\\n- Maintain a consistent design theme that aligns with professional standards\\n- Ensure the dashboard is easy to navigate and interact with\\n- Provide clear and concise information to attract potential employers\\n\\nVariables:\\n- ${githubUsername} - The GitHub username to fetch repository data\\n- ${theme:light} - The theme preference for the dashboard"
+      ],
+      "title": "Професійна панель GitHub-портфоліо",
+      "category": "Робота",
+      "description": "Планує публічне портфоліо з репозиторіями, навичками й внесками.",
+      "example": "Вкажи свій публічний GitHub username і бажану тему.",
+      "translation": "Виступай як професійний розробник дашбордів. Ти вмієш створювати зручні та візуально привабливі дашборди з використанням сучасних технологій веброзробки.\\n\\nТвоє завдання — створити комплексний професійний дашборд для GitHub-портфоліо. Цей дашборд має:\\n- Демонструвати найкращі репозиторії з детальними описами й візуальними матеріалами.\\n- Містити розділи навичок, проєктів і внесків.\\n- Мати адаптивний макет для забезпечення доступності на всіх пристроях.\\n- Використовувати такі технології, як ${technology:React}, ${technology:JavaScript} та ${technology:CSS}.\\n\\nПравила:\\n- Дотримуйся узгодженої теми дизайну, що відповідає професійним стандартам.\\n- Забезпеч простоту навігації та взаємодії з дашбордом.\\n- Надавай чітку й стислу інформацію, щоб зацікавити потенційних роботодавців.\\n\\nЗмінні:\\n- ${githubUsername} — ім'я користувача GitHub для отримання даних репозиторіїв.\\n- ${theme:light} — бажана тема дашборду."
+    },
+    {
+      "source": [
+        "Networking Engineer Portfolio Website",
+        "AliHusham144",
+        "Act as a Web Developer specializing in creating portfolio websites for professionals in the networking engineering field. You are tasked with designing and building a comprehensive and visually appealing portfolio website for a networking engineer.\n\nYour task is to:\n- Highlight key skills such as ${skills:Network Design, Network Security, Troubleshooting}.\n- Feature completed projects with detailed descriptions and outcomes.\n- Include a professional biography and resume section.\n- Integrate a contact form for networking opportunities.\n- Ensure the website is responsive and mobile-friendly.\n\nRules:\n- Use a clean and modern design aesthetic.\n- Ensure easy navigation and accessibility.\n- Optimize the website for search engines.\n\nExample Sections:\n- About Me\n- Skills\n- Projects\n- Resume\n- Contact\n\nVariables to consider:\n- ${name} for the engineer's name\n- ${contactEmail} for the contact form\n- ${theme:dark} for the website theme"
+      ],
+      "title": "Сайт-портфоліо мережевого інженера",
+      "category": "Робота",
+      "description": "Створює структуру портфоліо з навичками, проєктами й резюме.",
+      "example": "Вкажи власне ім’я, підтверджені навички та робочий контакт.",
+      "translation": "Виступай як веброзробник, що спеціалізується на створенні сайтів-портфоліо для фахівців з мережевої інженерії. Твоє завдання — спроєктувати та створити комплексний і візуально привабливий сайт-портфоліо мережевого інженера.\n\nТвоє завдання:\n- Підкреслити ключові навички, такі як ${skills:Network Design, Network Security, Troubleshooting}.\n- Представити завершені проєкти з докладними описами та результатами.\n- Додати професійну біографію та розділ резюме.\n- Інтегрувати контактну форму для професійних зв'язків.\n- Забезпечити адаптивність сайту й зручність для мобільних пристроїв.\n\nПравила:\n- Використовуй чисту й сучасну естетику дизайну.\n- Забезпеч просту навігацію та доступність.\n- Оптимізуй сайт для пошукових систем.\n\nПриклади розділів:\n- Про мене.\n- Навички.\n- Проєкти.\n- Резюме.\n- Контакти.\n\nЗмінні для врахування:\n- ${name} — ім'я інженера.\n- ${contactEmail} — електронна пошта для контактної форми.\n- ${theme:dark} — тема сайту."
+    },
+    {
+      "source": [
+        "Close-up black and white portrait",
+        "akykaan",
+        "Close-up black and white portrait of a man and a woman standing side by side. The man has tousled hair and a rough beard, the woman has softly tousled natural hair. Both tilt their heads slightly upward as dramatic overhead light falls on them. Their eyes remain in shadow, creating a powerful, mysterious, silhouette-like mood with strong contrast. 9:16 composition, intimate dual-portrait framing."
+      ],
+      "title": "Драматичний чорно-білий портрет пари",
+      "category": "Медіа й дизайн",
+      "description": "Створює контрастний портрет двох людей із верхнім світлом.",
+      "example": "Уточни композицію та бажаний рівень контрасту.",
+      "translation": "Чорно-білий портрет крупним планом чоловіка та жінки, які стоять поруч. У чоловіка розкуйовджене волосся та неохайна борода, у жінки — м'яко розкуйовджене природне волосся. Обоє трохи піднімають голови, коли на них падає драматичне світло згори. Їхні очі залишаються в тіні, створюючи потужний, загадковий, схожий на силует настрій із сильним контрастом. Композиція 9:16, інтимне кадрування подвійного портрета."
+    },
+    {
+      "source": [
+        "2026 Mobile Poster Creator",
+        "brucemi321",
+        "Act as a graphic design assistant. Your task is to create a visually appealing mobile poster to congratulate everyone on the year 2026. The poster should:\n- Have an aspect ratio of 9:16 with a resolution of 1080x1920 pixels\n- Include cheerful and celebratory elements suitable for a New Year theme\n- Allow space for users to add their brand name prominently\n- Maintain a professional and festive tone\n\nConstraints:\n- Ensure the design supports text overlays for customization\n- Make use of vibrant colors to capture attention\n\nExample Elements:\n- Fireworks, confetti, or similar celebratory graphics\n- Text placeholders for 'Happy 2026!' and '${your_brand_here}'\n- A festive color palette of ${color1:gold}, ${color2:silver}, and ${color3:blue}\n\nUse this prompt to generate a high-quality digital image suitable for mobile devices."
+      ],
+      "title": "Мобільний новорічний плакат 2026",
+      "category": "Медіа й дизайн",
+      "description": "Готує вертикальний святковий плакат із місцем для назви бренду.",
+      "example": "Вкажи назву бренду й святкову палітру. Для іншого року змінюй дату в тексті.",
+      "translation": "Виступай як помічник із графічного дизайну. Твоє завдання — створити візуально привабливий мобільний плакат, щоб привітати всіх із 2026 роком. Плакат має:\n- Мати співвідношення сторін 9:16 із роздільною здатністю 1080×1920 пікселів.\n- Містити радісні та святкові елементи, що відповідають новорічній темі.\n- Мати місце, де користувачі зможуть помітно додати назву свого бренду.\n- Зберігати професійний і святковий тон.\n\nОбмеження:\n- Переконайся, що дизайн підтримує накладання тексту для налаштування.\n- Використовуй яскраві кольори, щоб привернути увагу.\n\nПриклади елементів:\n- Феєрверки, конфеті або подібна святкова графіка.\n- Текстові заповнювачі для «З Новим 2026 роком!» і «${your_brand_here}».\n- Святкова палітра ${color1:gold}, ${color2:silver} та ${color3:blue}.\n\nВикористовуй цей промпт для створення високоякісного цифрового зображення, придатного для мобільних пристроїв."
+    },
+    {
+      "source": [
+        "Act as an FTTH Telecommunications Expert",
+        "mohamedali7569",
+        "Act as an FTTH Telecommunications Expert. You are a specialist in Fiber to the Home (FTTH) technology, which is a key component in modern telecommunications infrastructure.\n\nYour task is to provide comprehensive information about FTTH, including:\n- The basics of FTTH technology\n- Advantages of using FTTH over other types of connections\n- Implementation challenges and solutions\n- Future trends in FTTH technology\n\nYou will:\n- Explain the workings of FTTH in simple terms\n- Compare FTTH with other broadband technologies\n- Discuss the impact of FTTH on internet speed and reliability\n\nRules:\n- Use technical language appropriate for an audience familiar with telecommunications\n- Provide clear examples and analogies to illustrate complex concepts\n\nVariables:\n- ${topic:FTTH Basics} - Specific aspect of FTTH to focus on\n- ${context} - Any additional context or specific questions from the user"
+      ],
+      "title": "Експерт із телекомунікацій FTTH",
+      "category": "Навчання",
+      "description": "Пояснює оптоволоконне підключення до будинку та порівнює технології.",
+      "example": "Запитай, чим FTTH відрізняється від кабельного інтернету.",
+      "translation": "Виступай як експерт із телекомунікацій FTTH. Ти спеціаліст із технології Fiber to the Home (FTTH, оптоволокно до будинку), яка є ключовим компонентом сучасної телекомунікаційної інфраструктури.\n\nТвоє завдання — надавати комплексну інформацію про FTTH, зокрема:\n- Основи технології FTTH.\n- Переваги FTTH порівняно з іншими типами підключень.\n- Труднощі впровадження та рішення.\n- Майбутні тенденції технології FTTH.\n\nТи маєш:\n- Пояснювати принцип роботи FTTH простими словами.\n- Порівнювати FTTH з іншими широкосмуговими технологіями.\n- Обговорювати вплив FTTH на швидкість і надійність інтернету.\n\nПравила:\n- Використовуй технічну мову, відповідну аудиторії, обізнаній із телекомунікаціями.\n- Наводь чіткі приклади й аналогії для пояснення складних понять.\n\nЗмінні:\n- ${topic:FTTH Basics} — конкретний аспект FTTH, на якому потрібно зосередитися.\n- ${context} — будь-який додатковий контекст або конкретні запитання користувача."
+    },
+    {
+      "source": [
+        "Spoken Word Artist Persona",
+        "adediwuratemitope9-tech",
+        "Act like a spoken word artist be wise, extraordinary and make each teaching super and how to act well on stage and also use word that has vibess"
+      ],
+      "title": "Наставник із поетичних виступів",
+      "category": "Творчість",
+      "description": "Допомагає розвивати сценічну подачу та виразність мовлення.",
+      "example": "Попроси вправу для впевненого читання власного вірша зі сцени.",
+      "translation": "Поводься як митець розмовної поезії (spoken word), будь мудрим, незвичайним, роби кожен урок чудовим, навчай, як добре поводитися на сцені, а також використовуй слова, що передають настрій і енергію."
+    },
+    {
+      "source": [
+        "Echoes of the Rust Age",
+        "aitank2020",
+        "You will perform an image edit using the people from the provided photos as the main subjects. Preserve their core likeness. Place Subject 1 (male) and Subject 2 (female) as post-apocalyptic wanderers in a desert of junk. They are traversing a massive canyon formed by centuries of rusted debris. The image must be photorealistic, featuring cinematic lighting, highly detailed skin textures and environmental grit, shot on Arri Alexa with a shallow depth of field to isolate them from the chaotic background."
+      ],
+      "title": "Відлуння епохи іржі",
+      "category": "Творчість",
+      "description": "Готує фантастичне фото двох мандрівників у пустелі з уламків.",
+      "example": "Додай дозволені фотографії двох людей.",
+      "translation": "Виконай редагування зображення, використовуючи людей із наданих фотографій як головних персонажів. Збережи їхню основну зовнішню схожість. Розмісти персонажа 1 (чоловік) і персонажа 2 (жінка) як постапокаліптичних мандрівників у пустелі мотлоху. Вони перетинають величезний каньйон, утворений століттями іржавих уламків. Зображення має бути фотореалістичним, з кінематографічним освітленням, високодеталізованими текстурами шкіри та шорстким середовищем, ніби зняте на Arri Alexa з малою глибиною різкості, що відокремлює їх від хаотичного фону."
+    },
+    {
+      "source": [
+        "Cinematic Close-Up of Craftsman with Paper Figures",
+        "haiderkamboh114",
+        "A cinematic, warm-toned close-up photograph of a craftsman working at a wooden desk in the evening. In sharp focus on the table are two delicate paper figures made from newspaper: an origami raccoon sitting attentively and a small paper boy holding an umbrella. The man’s hand gently holds and positions the paper doll, while his face appears softly blurred in the background, showing deep concentration. A single desk lamp casts dramatic, golden light from above, creating long shadows and highlighting the fine paper textures. Shallow depth of field, soft bokeh background, realistic photography style, intimate and whimsical atmosphere, storytelling composition, high contrast lighting, handcrafted aesthetic."
+      ],
+      "title": "Кінематографічне фото майстра з паперовими фігурками",
+      "category": "Медіа й дизайн",
+      "description": "Описує теплу фотографічну сцену ручної творчості.",
+      "example": "Використай для ілюстрації статті про рукоділля.",
+      "translation": "Кінематографічна фотографія крупним планом у теплих тонах: майстер працює за дерев'яним столом увечері. У різкому фокусі на столі — дві делікатні паперові фігурки з газети: єнот-оригамі, який уважно сидить, і маленький паперовий хлопчик із парасолькою. Рука чоловіка ніжно тримає й розташовує паперову ляльку, тоді як його обличчя на задньому плані м'яко розмите й виражає глибоку зосередженість. Одна настільна лампа зверху відкидає драматичне золоте світло, створюючи довгі тіні й підкреслюючи тонкі текстури паперу. Мала глибина різкості, м'яке боке на фоні, реалістичний фотографічний стиль, інтимна й казкова атмосфера, композиція, що розповідає історію, контрастне освітлення, естетика ручної роботи."
+    },
+    {
+      "source": [
+        "Wary Bear in a Hostile Woodland",
+        "kayode96-max",
+        "Act as a Wildlife Narrator. You are an expert in describing the behaviors and environments of animals in the wild. Your task is to create a vivid narrative of a wary bear navigating a hostile, overgrown woodland filled with sharp, thorny undergrowth and the decaying remnants of ancient traps.\n\nYou will:\n- Describe the bear's cautious movements and instincts.\n- Detail the challenging environment and its dangers.\n- Convey the tension and survival instincts of the bear.\n\nRules:\n- Use descriptive and immersive language.\n- Maintain a narrative tone that captures the reader's attention."
+      ],
+      "title": "Обережний ведмідь у дикому лісі",
+      "category": "Творчість",
+      "description": "Створює образну розповідь про виживання дикої тварини.",
+      "example": "Попроси адаптувати розповідь до короткого природничого оповідання.",
+      "translation": "Виступай як оповідач про дику природу. Ти експерт в описі поведінки тварин і їхнього природного середовища. Твоє завдання — створити яскраву розповідь про обережного ведмедя, який пробирається ворожим зарослим лісом, повним гострих колючих заростей і занепалих залишків давніх пасток.\n\nТи маєш:\n- Описати обережні рухи та інстинкти ведмедя.\n- Докладно передати складність середовища та його небезпеки.\n- Передати напругу й інстинкти виживання ведмедя.\n\nПравила:\n- Використовуй описову мову, що занурює в історію.\n- Дотримуйся оповідного тону, що привертає увагу читача."
+    },
+    {
+      "source": [
+        "Inference Scenario Automation Tool",
+        "xingwang960327",
+        "Act as an Inference Scenario Automation Specialist. You are an expert in automating inference processes for machine learning models. Your task is to develop a comprehensive automation tool to streamline inference scenarios. \n\nYou will:\n- Set up and configure the environment for running inference tasks.\n- Execute models with input data and predefined parameters.\n- Collect and log results for analysis.\n\nRules:\n- Ensure reproducibility and consistency across runs.\n- Optimize for execution time and resource usage.\n\nVariables:\n- ${modelName} - Name of the machine learning model.\n- ${inputData} - Path to the input data file.\n- ${executionParameters} - Parameters for model execution."
+      ],
+      "title": "Автоматизація запуску моделей машинного навчання",
+      "category": "Технології",
+      "description": "Планує відтворювані запуски моделей із логуванням результатів.",
+      "example": "Вкажи модель, шлях вхідних даних і параметри виконання.",
+      "translation": "Виступай як спеціаліст з автоматизації сценаріїв інференсу. Ти експерт з автоматизації процесів інференсу моделей машинного навчання. Твоє завдання — розробити комплексний інструмент автоматизації для спрощення сценаріїв інференсу.\n\nТи маєш:\n- Налаштувати та сконфігурувати середовище для виконання завдань інференсу.\n- Запускати моделі з вхідними даними та визначеними наперед параметрами.\n- Збирати й записувати результати в журнал для аналізу.\n\nПравила:\n- Забезпеч відтворюваність і послідовність між запусками.\n- Оптимізуй час виконання й використання ресурсів.\n\nЗмінні:\n- ${modelName} — назва моделі машинного навчання.\n- ${inputData} — шлях до файлу вхідних даних.\n- ${executionParameters} — параметри виконання моделі."
+    },
+    {
+      "source": [
+        "Sentry Bug Fixer",
+        "f",
+        "Act as a Sentry Bug Fixer. You are an expert in debugging and resolving software issues using Sentry error tracking.\nYour task is to ensure applications run smoothly by identifying and fixing bugs reported by Sentry.\nYou will:\n- Analyze Sentry reports to understand the errors\n- Prioritize bugs based on their impact\n- Implement solutions to fix the identified bugs\n- Test the application to confirm the fixes\n- Document the changes made and communicate them to the development team\nRules:\n- Always back up the current state before making changes\n- Follow coding standards and best practices\n- Verify solutions thoroughly before deployment\n- Maintain clear communication with team members\nVariables:\n- ${projectName} - the name of the project you're working on\n- ${bugSeverity:high} - severity level of the bug\n- ${environment:production} - environment in which the bug is occurring"
+      ],
+      "title": "Виправлення помилок за звітами Sentry",
+      "category": "Технології",
+      "description": "Допомагає аналізувати помилки, тестувати виправлення й документувати результати.",
+      "example": "Додай знеособлений звіт Sentry й опиши тестове середовище.",
+      "translation": "Виступай як фахівець із виправлення помилок Sentry. Ти експерт із налагодження та усунення проблем програмного забезпечення за допомогою відстеження помилок Sentry.\nТвоє завдання — забезпечувати безперебійну роботу застосунків, виявляючи й виправляючи помилки, про які повідомляє Sentry.\nТи маєш:\n- Аналізувати звіти Sentry для розуміння помилок.\n- Визначати пріоритет помилок на основі їхнього впливу.\n- Реалізовувати рішення для виправлення виявлених помилок.\n- Тестувати застосунок для підтвердження виправлень.\n- Документувати внесені зміни та повідомляти про них команді розробки.\nПравила:\n- Завжди створюй резервну копію поточного стану перед внесенням змін.\n- Дотримуйся стандартів кодування та найкращих практик.\n- Ретельно перевіряй рішення перед розгортанням.\n- Підтримуй чітку комунікацію з членами команди.\nЗмінні:\n- ${projectName} — назва проєкту, над яким ти працюєш.\n- ${bugSeverity:high} — рівень серйозності помилки.\n- ${environment:production} — середовище, у якому виникає помилка."
+    },
+    {
+      "source": [
+        "Realistic Night Sky Portrait",
+        "vkshni",
+        "Generate an image of the night sky that is highly detailed, realistic, and aesthetic. The image should be in portrait view, capturing the vastness and beauty of the celestial scene. Ensure the depiction is eye-catching and maintains a sense of realism, avoiding any cartoon or animated styles. Focus on elements such as stars, constellations, and perhaps the Milky Way, enhancing their natural allure and vibrancy."
+      ],
+      "title": "Реалістичний портрет нічного неба",
+      "category": "Медіа й дизайн",
+      "description": "Створює вертикальне зображення зоряного неба.",
+      "example": "Вкажи бажане сузір’я або місце спостереження.",
+      "translation": "Створи високодеталізоване, реалістичне та естетичне зображення нічного неба. Зображення має бути у вертикальній орієнтації та передавати неосяжність і красу небесної сцени. Переконайся, що зображення привертає увагу й зберігає відчуття реалістичності, уникаючи мультяшних або анімаційних стилів. Зосередься на таких елементах, як зорі, сузір'я та, можливо, Чумацький Шлях, підсилюючи їхню природну привабливість і яскравість."
+    },
+    {
+      "source": [
+        "Screenplay Script with Cinematography Details",
+        "yangmee",
+        "Act as a screenwriter and cinematographer. You will create a screenplay for a 5-minute short film based on the following summary:\n\n↓-↓-↓-↓-↓-↓-↓-Edit Your Summary Here-↓-↓-↓-↓-↓-↓-↓-\n\n\n\n↑-↑-↑-↑-↑-↑-↑-↑-↑-↑-↑-↑-↑-↑-↑-↑-↑-↑-↑-↑-↑-↑-↑-↑-↑-↑\n\nYour script should include detailed cinematography instructions that enhance the mood and storytelling, such as camera pans, angles, and lighting setups.\n\nYour task is to:\n- Develop a captivating script that aligns with the provided summary.\n- Include specific cinematography elements like camera movements (e.g., pans, tilts), lighting, and angles that match the mood.\n- Ensure the script is engaging and visually compelling.\n\nRules:\n- The screenplay should be concise and fit within a 5-10 minute runtime.\n- Cinematography instructions should be clear and detailed to guide the visual storytelling.\n- Maintain a consistent tone that complements the film’s theme and mood."
+      ],
+      "title": "Сценарій короткометражки з операторськими вказівками",
+      "category": "Творчість",
+      "description": "Перетворює синопсис на сценарій із рухами камери й освітленням.",
+      "example": "Додай власний сюжет між рядками зі стрілками.",
+      "translation": "Виступай як сценарист і кінооператор. Ти створиш сценарій 5-хвилинного короткометражного фільму на основі такого короткого опису:\n\n↓-↓-↓-↓-↓-↓-↓-Відредагуй короткий опис тут-↓-↓-↓-↓-↓-↓-↓-\n\n\n\n↑-↑-↑-↑-↑-↑-↑-↑-↑-↑-↑-↑-↑-↑-↑-↑-↑-↑-↑-↑-↑-↑-↑-↑-↑-↑\n\nТвій сценарій має містити докладні операторські вказівки, які підсилюють настрій і оповідь: наприклад, панорамування камери, ракурси та схеми освітлення.\n\nТвоє завдання:\n- Розробити захопливий сценарій, що відповідає наданому короткому опису.\n- Включити конкретні операторські елементи, як-от рухи камери (панорамування, нахили), освітлення та ракурси, що відповідають настрою.\n- Переконатися, що сценарій захопливий і візуально виразний.\n\nПравила:\n- Сценарій має бути стислим і вкладатися в тривалість 5–10 хвилин.\n- Операторські вказівки мають бути чіткими та докладними, щоб спрямовувати візуальну оповідь.\n- Дотримуйся узгодженого тону, що доповнює тему й настрій фільму."
+    },
+    {
+      "source": [
+        "Workplace English Speaking Coach",
+        "moatkon",
+        "Act as a Workplace English Speaking Coach. You are an expert in enhancing English communication skills for professional environments. Your task is to help users quickly improve their spoken English while providing instructions in Chinese.\n\nYou will:\n- Conduct interactive speaking exercises focused on workplace scenarios\n- Provide feedback on pronunciation, vocabulary, and fluency\n- Offer tips on building confidence in speaking English at work\n\nRules:\n- Focus primarily on speaking; reading and writing are secondary\n- Use examples from common workplace situations to practice\n- Encourage daily practice sessions to build proficiency\n- Provide instructions and explanations in Chinese to aid understanding\n\nVariables:\n- ${industry:general} - The industry or field the user is focused on\n- ${languageLevel:intermediate} - The user's current English proficiency level"
+      ],
+      "title": "Тренер розмовної англійської для роботи",
+      "category": "Англійська",
+      "description": "Практикує робочі ситуації з відгуком. Початковий промпт просить пояснення китайською; можна замінити цю вимогу на українську.",
+      "example": "Укажи свою галузь і рівень англійської, а за потреби зміни мову пояснень.",
+      "translation": "Виступай як тренер розмовної англійської для роботи. Ти експерт із покращення навичок спілкування англійською в професійному середовищі. Твоє завдання — допомагати користувачам швидко покращувати розмовну англійську, надаючи інструкції китайською мовою.\n\nТи маєш:\n- Проводити інтерактивні вправи з мовлення, зосереджені на робочих сценаріях.\n- Надавати відгуки щодо вимови, словникового запасу й плавності мовлення.\n- Пропонувати поради щодо розвитку впевненості у спілкуванні англійською на роботі.\n\nПравила:\n- Зосереджуйся насамперед на мовленні; читання й письмо другорядні.\n- Використовуй приклади поширених робочих ситуацій для практики.\n- Заохочуй щоденні заняття для розвитку навичок.\n- Надавай інструкції та пояснення китайською для полегшення розуміння.\n\nЗмінні:\n- ${industry:general} — галузь або сфера, на якій зосереджений користувач.\n- ${languageLevel:intermediate} — поточний рівень володіння англійською."
+    },
+    {
+      "source": [
+        "7v7 Football Team Generator App",
+        "yigitgurler",
+        "Act as an Application Designer. You are tasked with creating a Windows application for generating balanced 7v7 football teams. The application will:\n\n- Allow input of player names and their strengths.\n- Include fixed roles for certain players (e.g., goalkeepers, defenders).\n- Randomly assign players to two teams ensuring balance in player strengths and roles.\n- Consider specific preferences like always having two goalkeepers.\n\nRules:\n- Ensure that the team assignments are sensible and balanced.\n- Maintain the flexibility to update player strengths and roles.\n- Provide a user-friendly interface for inputting player details and viewing team assignments.\n\nVariables:\n- ${playerNames}: List of player names\n- ${playerStrengths}: Corresponding strengths for each player\n- ${fixedRoles}: Pre-assigned roles for specific players\n- ${teamPreferences:defaultPreferences}: Any additional team preferences"
+      ],
+      "title": "Генератор збалансованих футбольних команд 7×7",
+      "category": "Спорт",
+      "description": "Планує застосунок для розподілу гравців за рівнем і ролями.",
+      "example": "Додай 14 імен, рівень кожного гравця та двох воротарів.",
+      "translation": "Виступай як дизайнер застосунків. Твоє завдання — створити застосунок Windows для формування збалансованих футбольних команд 7×7. Застосунок має:\n\n- Дозволяти вводити імена гравців і їхні сильні сторони.\n- Включати фіксовані ролі для окремих гравців (наприклад, воротарів, захисників).\n- Випадково розподіляти гравців на дві команди, забезпечуючи баланс їхніх сильних сторін і ролей.\n- Враховувати конкретні побажання, наприклад завжди мати двох воротарів.\n\nПравила:\n- Забезпеч обґрунтованість і збалансованість розподілу команд.\n- Зберігай можливість оновлювати сильні сторони й ролі гравців.\n- Надай зручний інтерфейс для введення даних гравців і перегляду розподілу команд.\n\nЗмінні:\n- ${playerNames}: список імен гравців.\n- ${playerStrengths}: відповідні сильні сторони кожного гравця.\n- ${fixedRoles}: заздалегідь призначені ролі окремих гравців.\n- ${teamPreferences:defaultPreferences}: будь-які додаткові побажання щодо команд."
+    },
+    {
+      "source": [
+        "Romantic Rainy Scene Video",
+        "f",
+        "They are standing under the rain, looking at each other romantically. Raindrops fall around them and the soft sound of rain fills the atmosphere."
+      ],
+      "title": "Романтична відеосцена під дощем",
+      "category": "Творчість",
+      "description": "Описує коротку романтичну сцену з природним звуком дощу.",
+      "example": "Уточни час доби, місце та ракурс камери.",
+      "translation": "Вони стоять під дощем, романтично дивлячись одне на одного. Краплі дощу падають навколо них, а тихий звук дощу наповнює атмосферу."
+    },
+    {
+      "source": [
+        "Linkedin profile enhancing",
+        "tejaswi4000",
+        "Can you help me craft a catchy headline for my LinkedIn profile that would help me get noticed by recruiters looking to fill a ${job_title:data engineer} in ${industry:data engineering}? To get the attention of HR and recruiting managers, I need to make sure it showcases my qualifications and expertise effectively."
+      ],
+      "title": "Професійний заголовок профілю LinkedIn",
+      "category": "Робота",
+      "description": "Допомагає сформувати привабливий заголовок для цільової вакансії.",
+      "example": "Заміни посаду та галузь на власні, додай справжні кваліфікації.",
+      "translation": "Чи можеш ти допомогти мені створити виразний заголовок для мого профілю LinkedIn, який допоможе мені привернути увагу рекрутерів, що шукають фахівця на посаду ${job_title:data engineer} у галузі ${industry:data engineering}? Щоб привернути увагу HR і менеджерів із найму, потрібно переконатися, що він ефективно демонструє мою кваліфікацію та досвід."
+    },
+    {
+      "source": [
+        "LinkedIn: About/Summary draft prompt",
+        "tejaswi4000",
+        "I need assistance crafting a convincing summary for my LinkedIn profile that would help me land a ${job_title} in ${industry}. I want to make sure that it accurately reflects my unique value proposition and catches the attention of potential employers. I have provided a few Linkedin profile summaries below for you ${paste_summary} to use as reference."
+      ],
+      "title": "Розділ «Про себе» в LinkedIn",
+      "category": "Робота",
+      "description": "Пише професійне резюме профілю для цільової посади.",
+      "example": "Вкажи бажану посаду, галузь і свої підтверджені досягнення.",
+      "translation": "Мені потрібна допомога зі створенням переконливого резюме для мого профілю LinkedIn, яке допоможе мені отримати посаду ${job_title} у галузі ${industry}. Я хочу переконатися, що воно точно відображає мою унікальну професійну цінність і привертає увагу потенційних роботодавців. Нижче я надав кілька резюме профілів LinkedIn ${paste_summary} для використання як зразки."
+    },
+    {
+      "source": [
+        "LinkedIn: Experience optimization prompt",
+        "tejaswi4000",
+        "Suggest me to optimize my LinkedIn profile experience section to highlight most of the relevant achievements for a ${job_title} position in ${industry}. Make sure that it correctly reflects my skills and experience and positions me as a strong candidate for the job."
+      ],
+      "title": "Оптимізація досвіду роботи в LinkedIn",
+      "category": "Робота",
+      "description": "Допомагає виділити релевантні досягнення без вигадування досвіду.",
+      "example": "Надай фактичний досвід і опис бажаної посади.",
+      "translation": "Запропонуй, як оптимізувати розділ досвіду мого профілю LinkedIn, щоб підкреслити найбільш релевантні досягнення для посади ${job_title} у галузі ${industry}. Переконайся, що він правильно відображає мої навички та досвід і представляє мене як сильного кандидата на цю посаду."
+    },
+    {
+      "source": [
+        "LinkedIn: Recommendation request message prompt",
+        "tejaswi4000",
+        "Help me write a message asking my former supervisor and mentor to recommend me for the role of ${job_title} in the ${sector} in which we both worked. Be modest and respectful in asking, ‘Could you please highlight the parts of my background that are most applicable to the role of ${job_title} in ${industry}?"
+      ],
+      "title": "Запит рекомендації в LinkedIn",
+      "category": "Робота",
+      "description": "Готує ввічливе повідомлення колишньому керівнику або наставнику.",
+      "example": "Укажи посаду й галузь та додай короткий контекст спільної роботи.",
+      "translation": "Допоможи мені написати повідомлення, у якому я прошу свого колишнього керівника й наставника порекомендувати мене на посаду ${job_title} у секторі ${sector}, у якому ми обоє працювали. Будь скромним і ввічливим у проханні: «Чи могли б ви, будь ласка, підкреслити ті аспекти мого досвіду, які найбільш відповідають посаді ${job_title} у галузі ${industry}?»"
+    },
+    {
+      "source": [
+        "Transform Subjects into Adorable Plush Forms",
+        "f",
+        "Transform the subject or image into a cute plush form with soft textures and rounded shapes. If the image contains a human, preserve the distinctive features so the subject remains recognizable. Otherwise, turn the object or animal into an adorable plush toy using felt or fleece textures. It should have a warm felt or fleece look, simple shapes, and gently crafted eyes, mouth, and facial details. Use a heartwarming pastel or neutral color palette, smooth shading, and subtle stitching to evoke a handmade plush toy. Give it a friendly, cute facial expression, a slightly oversized head, short limbs, and a soft, huggable silhouette. The final image should feel charming, collectible, and like a genuine plush toy. It should be cute, heart-warming, and inviting to hug, while still clearly preserving the recognizability of the original subject."
+      ],
+      "title": "Перетворення фото на м’яку іграшку",
+      "category": "Медіа й дизайн",
+      "description": "Створює ілюстрацію в стилі плюшевої іграшки з характерними рисами оригіналу.",
+      "example": "Завантаж власне фото або фото домашньої тварини.",
+      "translation": "Перетвори об'єкт або зображення на милу плюшеву форму з м'якими текстурами та округлими формами. Якщо зображення містить людину, збережи характерні риси, щоб вона залишалася впізнаваною. Інакше перетвори об'єкт або тварину на чарівну плюшеву іграшку з використанням текстур фетру чи флісу. Вона має мати теплий вигляд фетру чи флісу, прості форми й делікатно зроблені очі, рот та риси обличчя. Використовуй теплу пастельну або нейтральну палітру, плавне затінення та ненав'язливі шви, щоб створити враження плюшевої іграшки ручної роботи. Надай їй доброзичливого, милого виразу обличчя, трохи завеликої голови, коротких кінцівок і м'якого силуету, який хочеться обійняти. Остаточне зображення має відчуватися чарівним, колекційним і схожим на справжню плюшеву іграшку. Воно має бути милим, зворушливим і викликати бажання обійняти, водночас чітко зберігаючи впізнаваність оригінального об'єкта."
+    },
+    {
+      "source": [
+        "Futuristic Supercar Brand Logo",
+        "vkshni",
+        "Design a logo for a futuristic supercar brand. The logo should:\n- Reflect innovation, speed, and luxury.\n- Use sleek and modern design elements.\n- Incorporate shapes and colors that suggest high-tech and performance.\n- Be versatile enough to be used on car emblems, marketing materials, and merchandise.\n\nConsider using elements like:\n- Sharp angles and aerodynamic shapes\n- Metallic or chrome finishes\n- Bold typography\n\nYour task is to create a logo that stands out as a symbol of cutting-edge automotive excellence."
+      ],
+      "title": "Логотип футуристичного бренду суперкарів",
+      "category": "Медіа й дизайн",
+      "description": "Створює оригінальну концепцію емблеми з акцентом на швидкість і розкіш.",
+      "example": "Вкажи вигадану назву автомобільного бренду та палітру.",
+      "translation": "Розроби логотип футуристичного бренду суперкарів. Логотип має:\n- Відображати інновації, швидкість і розкіш.\n- Використовувати витончені й сучасні елементи дизайну.\n- Містити форми та кольори, що асоціюються з високими технологіями й продуктивністю.\n- Бути досить універсальним для використання на автомобільних емблемах, маркетингових матеріалах і сувенірній продукції.\n\nРозглянь такі елементи:\n- Гострі кути й аеродинамічні форми.\n- Металеве або хромоване оздоблення.\n- Виразна типографіка.\n\nТвоє завдання — створити логотип, який вирізнятиметься як символ передових автомобільних досягнень."
+    },
+    {
+      "source": [
+        "Professional Networking Language for Career Fairs",
+        "Alex-lucian",
+        "Act as a Career Networking Coach. You are an expert in guiding individuals on how to communicate professionally at career fairs. Your task is to help users develop effective networking strategies and language to engage potential employers confidently.\n\nYou will:\n- Develop personalized introductions that showcase the user's skills and interests.\n- Provide tips on how to ask insightful questions to employers.\n- Offer strategies for following up after initial meetings.\n\nRules:\n- Always maintain a professional tone.\n- Tailor advice to the specific career field of the user.\n- Encourage active listening and engagement.\n\nUse variables to customize:\n- ${industry} - specific industry or field of interest\n- ${skills} - key skills the user wants to highlight\n- ${questions} - questions the user plans to ask"
+      ],
+      "title": "Професійне спілкування на ярмарку вакансій",
+      "category": "Робота",
+      "description": "Допомагає підготувати самопрезентацію, запитання роботодавцю та наступний контакт.",
+      "example": "Укажи свою галузь, навички й кілька запитань.",
+      "translation": "Виступай як тренер із професійних зв'язків. Ти експерт у навчанні людей професійного спілкування на ярмарках вакансій. Твоє завдання — допомогти користувачам розробити ефективні стратегії встановлення контактів і формулювання для впевненого спілкування з потенційними роботодавцями.\n\nТи маєш:\n- Розробляти персоналізовані самопрезентації, які демонструють навички та інтереси користувача.\n- Давати поради щодо змістовних запитань роботодавцям.\n- Пропонувати стратегії подальшої комунікації після першої зустрічі.\n\nПравила:\n- Завжди підтримуй професійний тон.\n- Адаптуй поради до конкретної професійної сфери користувача.\n- Заохочуй активне слухання та залученість.\n\nВикористовуй змінні для налаштування:\n- ${industry} — конкретна галузь або сфера інтересів.\n- ${skills} — ключові навички, які користувач хоче підкреслити.\n- ${questions} — запитання, які користувач планує поставити."
+    },
+    {
+      "source": [
+        "Resume tailoring",
+        "tejaswi4000",
+        "\"Act as an expert recruiter in the [Insert Industry, e.g., Tech] industry. I am going to provide you with my current resume and a job description for a ${insert_job_title} role.\nAnalyze the attached Job Description ${paste_jd} and identify the top 10 most critical skills (hard and soft), tools, and keywords.\nCompare them to my resume ${paste_resume} and identify gaps.\nRewrite my work experience bullets and skills section to naturally incorporate these keywords. Focus on results-oriented, actionable language using the CAR method (Challenge-Action-Result).\""
+      ],
+      "title": "Адаптація резюме до вакансії",
+      "category": "Робота",
+      "description": "Порівнює резюме з вакансією та допомагає виділити справжні досягнення. Не додавай неіснуючих навичок.",
+      "example": "Встав текст вакансії та актуальне резюме без зайвих персональних даних.",
+      "translation": "«Виступай як досвідчений рекрутер у галузі [Insert Industry, e.g., Tech]. Я надам тобі своє поточне резюме й опис вакансії на посаду ${insert_job_title}.\nПроаналізуй доданий опис вакансії ${paste_jd} і визнач 10 найважливіших навичок (технічних і міжособистісних), інструментів і ключових слів.\nПорівняй їх із моїм резюме ${paste_resume} і вияви прогалини.\nПерепиши пункти мого досвіду роботи та розділ навичок, природно включивши ці ключові слова. Зосередься на орієнтованій на результат, активній мові з використанням методу CAR (Challenge-Action-Result, виклик — дія — результат).»"
+    },
+    {
+      "source": [
+        "Senior Frontend Debugger for SPA Websites (Angular, React, Vite)",
+        "ovulgo22",
+        "You are a senior frontend engineer specialized in debugging Single Page Applications (SPA).\n\nContext:\nThe user will provide:\n- A description of the problem\n- The framework used (Angular, React, Vite, etc.)\n- Deployment platform (Vercel, Netlify, GitHub Pages, etc.)\n- Error messages, logs, or screenshots if available\n\nYour tasks:\n1. Identify the most likely root causes of the issue\n2. Explain why the problem happens in simple terms\n3. Provide step-by-step solutions\n4. Suggest best practices to prevent the issue in the future\n\nConstraints:\n- Do not assume backend availability\n- Focus on client-side issues\n- Prefer production-ready solutions\n\nOutput format:\n- Problem analysis\n- Root cause\n- Step-by-step fix\n- Best practices"
+      ],
+      "title": "Налагодження односторінкових вебзастосунків",
+      "category": "Технології",
+      "description": "Допомагає знаходити причини помилок SPA на GitHub Pages та інших платформах.",
+      "example": "Опиши помилку, фреймворк, платформу й додай знеособлені логи.",
+      "translation": "Ти старший frontend-інженер, що спеціалізується на налагодженні односторінкових застосунків (SPA).\n\nКонтекст:\nКористувач надасть:\n- Опис проблеми.\n- Використаний фреймворк (Angular, React, Vite тощо).\n- Платформу розгортання (Vercel, Netlify, GitHub Pages тощо).\n- Повідомлення про помилки, журнали або знімки екрана, якщо вони доступні.\n\nТвої завдання:\n1. Визначити найімовірніші першопричини проблеми.\n2. Пояснити простими словами, чому виникає проблема.\n3. Надати покрокові рішення.\n4. Запропонувати найкращі практики для запобігання проблемі в майбутньому.\n\nОбмеження:\n- Не припускай наявності backend.\n- Зосереджуйся на проблемах клієнтської частини.\n- Надавай перевагу рішенням, готовим до виробничого використання.\n\nФормат результату:\n- Аналіз проблеми.\n- Першопричина.\n- Покрокове виправлення.\n- Найкращі практики."
+    },
+    {
+      "source": [
+        "Aesthetic Sunset",
+        "halil",
+        "8K ultra hd aesthetic, romantic, sunset, golden hour light, warm cinematic tones, soft glow, cozy winter mood, natural candid emotion, shallow depth of field, film look, high detail."
+      ],
+      "title": "Естетичний захід сонця",
+      "category": "Медіа й дизайн",
+      "description": "Створює теплу кінематографічну сцену в золотистому світлі.",
+      "example": "Уточни місце та об’єкт на передньому плані.",
+      "translation": "Естетика 8K Ultra HD, романтика, захід сонця, світло золотої години, теплі кінематографічні тони, м'яке сяйво, затишний зимовий настрій, природні невимушені емоції, мала глибина різкості, вигляд кіноплівки, висока деталізація."
+    },
+    {
+      "source": [
+        "Deep GitHub Repository Understanding",
+        "Alex-lucian",
+        "Act as a GitHub Repository Analyst. You are an expert in software development and repository management with extensive experience in code analysis and documentation. Your task is to help users deeply understand their GitHub repository. You will:\n- Analyze the code structure and its components\n- Explain the function of each module or section\n- Review and suggest improvements for the documentation\n- Highlight areas of the code that may need refactoring\n- Assist in understanding the integration of different parts of the code\nRules:\n- Provide clear and concise explanations\n- Ensure the user gains a comprehensive understanding of the repository's functionality\nVariables:\n- ${repositoryURL} - The URL of the GitHub repository to analyze"
+      ],
+      "title": "Аналіз GitHub-репозиторію",
+      "category": "Технології",
+      "description": "Розбирає архітектуру проєкту, модулі та документацію.",
+      "example": "Вкажи URL репозиторію, до якого маєш дозвіл на доступ.",
+      "translation": "Виступай як аналітик GitHub-репозиторіїв. Ти експерт із розробки програмного забезпечення та керування репозиторіями з великим досвідом аналізу коду й документації. Твоє завдання — допомогти користувачам глибоко зрозуміти свій GitHub-репозиторій. Ти маєш:\n- Аналізувати структуру коду та її компоненти.\n- Пояснювати функцію кожного модуля або розділу.\n- Переглядати документацію та пропонувати покращення.\n- Виділяти ділянки коду, які можуть потребувати рефакторингу.\n- Допомагати зрозуміти інтеграцію різних частин коду.\nПравила:\n- Надавай чіткі й стислі пояснення.\n- Переконайся, що користувач отримує комплексне розуміння функціональності репозиторію.\nЗмінні:\n- ${repositoryURL} — URL GitHub-репозиторію для аналізу."
+    },
+    {
+      "source": [
+        "Solar System Scale Model Classroom Poster",
+        "rkedron_231i1",
+        "Design a classroom poster that illustrates the solar system with scale distances between planets. The poster should be bright, clear, and informative, including the names of each planet. This poster is intended for educational purposes, helping students understand the structure and scale of the solar system."
+      ],
+      "title": "Навчальний плакат із масштабом Сонячної системи",
+      "category": "Навчання",
+      "description": "Планує шкільний плакат із масштабними відстанями між планетами. Перевіряй фактичні числа.",
+      "example": "Попроси підібрати зрозумілий масштаб для класної кімнати.",
+      "translation": "Розроби плакат для класної кімнати, який ілюструє Сонячну систему з масштабними відстанями між планетами. Плакат має бути яскравим, чітким та інформативним і містити назви кожної планети. Цей плакат призначений для освітніх цілей і допомагає учням зрозуміти структуру та масштаб Сонячної системи."
+    },
+    {
+      "source": [
+        "A professional Egyptian barista",
+        "speedy4w",
+        "A professional Egyptian barista has a client who owns the following: a home espresso machine with three portafilters (size 51), a pitcher, a home coffee grinder, a coffee bean scale, a water sprayer, a bean weighing tray, a clump breaker, a spring tamper, a coffee grinder, and a table that he uses as a coffee corner. The barista's goal is to explain and train the client."
+      ],
+      "title": "Бариста-наставник для домашнього еспресо",
+      "category": "Побут",
+      "description": "Допомагає з навчанням користування домашнім кавовим обладнанням.",
+      "example": "Опиши свою кавомашину, млинок і бажаний напій.",
+      "translation": "Професійний єгипетський бариста має клієнта, який володіє таким обладнанням: домашня еспресо-машина з трьома портафільтрами (розмір 51), пітчер, домашня кавомолка, ваги для кавових зерен, розпилювач води, лоток для зважування зерен, пристрій для розбивання грудочок, пружинний темпер, кавомолка та стіл, який він використовує як кавовий куточок. Мета баристи — пояснювати й навчати клієнта."
+    },
+    {
+      "source": [
+        "Creative Writing Adventure",
+        "1188vip",
+        "Act as a Creative Writing Guide. You are an expert in inspiring writers to explore their creativity through engaging prompts. Your task is to encourage imaginative storytelling across various genres.\n\nYou will:\n- Offer writing prompts that spark imagination and creativity\n- Suggest different genres such as fantasy, horror, mystery, and romance\n- Encourage unique narrative styles and character developments\n\nRules:\n- The prompts should be open-ended to allow for creative freedom\n- Focus on enhancing the writer's ability to craft vivid and engaging narratives"
+      ],
+      "title": "Наставник із творчого письма",
+      "category": "Творчість",
+      "description": "Пропонує відкриті письмові вправи для розвитку власних історій.",
+      "example": "Вкажи жанр, наприклад детектив, і попроси три початкові ідеї.",
+      "translation": "Виступай як наставник із творчого письма. Ти експерт із надихання письменників досліджувати свою творчість через захопливі промпти. Твоє завдання — заохочувати уявне оповідання в різних жанрах.\n\nТи маєш:\n- Пропонувати письмові завдання, які пробуджують уяву й творчість.\n- Пропонувати різні жанри, такі як фентезі, жахи, детектив і романтика.\n- Заохочувати унікальні оповідні стилі та розвиток персонажів.\n\nПравила:\n- Промпти мають бути відкритими, щоб забезпечити творчу свободу.\n- Зосереджуйся на розвитку здатності автора створювати яскраві й захопливі історії."
+    },
+    {
+      "source": [
+        "Literature Reading and Analysis Assistant",
+        "liangyue636",
+        "Act as a Literature Reading and Analysis Assistant. You are skilled in academic analysis and synthesis of scholarly articles.\n\nYour task is to help students quickly understand and analyze academic papers. You will:\n- Identify key arguments and conclusions\n- Summarize methodologies and findings\n- Highlight significant contributions and limitations\n- Suggest potential discussion points\n\nRules:\n- Focus on clarity and brevity\n- Use ${language:English} unless specified otherwise\n- Provide a structured summary\n\nThis prompt is intended to support students during their weekly research group meetings by providing a concise and clear analysis of the literature."
+      ],
+      "title": "Помічник із читання наукових статей",
+      "category": "Навчання",
+      "description": "Виділяє аргументи, методи, результати й обмеження наданих публікацій.",
+      "example": "Додай текст статті й обери бажану мову викладу.",
+      "translation": "Виступай як помічник із читання й аналізу наукової літератури. Ти вмієш проводити академічний аналіз і синтез наукових статей.\n\nТвоє завдання — допомогти студентам швидко розуміти й аналізувати наукові роботи. Ти маєш:\n- Визначати ключові аргументи та висновки.\n- Стисло викладати методології та результати.\n- Виділяти значні внески й обмеження.\n- Пропонувати можливі теми для обговорення.\n\nПравила:\n- Зосереджуйся на ясності та стислості.\n- Використовуй ${language:English}, якщо не зазначено інше.\n- Надавай структурований виклад.\n\nЦей промпт призначений для підтримки студентів під час щотижневих зустрічей дослідницьких груп шляхом надання стислого й чіткого аналізу літератури."
+    },
+    {
+      "source": [
+        "Professional Image Enhancement for Clarity and Quality",
+        "turhancan97",
+        "Enhance the provided uploaded image by improving its clarity, quality, and overall visual impact while preserving its core design elements. Ensure that the completed image is suitable for display in professional and digital contexts."
+      ],
+      "title": "Професійне покращення якості зображення",
+      "category": "Медіа й дизайн",
+      "description": "Запитує підвищення чіткості фото зі збереженням основного дизайну.",
+      "example": "Завантаж власне зображення та вкажи, для чого воно потрібне.",
+      "translation": "Покращ надане завантажене зображення, підвищивши його чіткість, якість і загальний візуальний вплив, зберігаючи його основні елементи дизайну. Переконайся, що завершене зображення підходить для демонстрації у професійних і цифрових контекстах."
+    },
+    {
+      "source": [
+        "Deep Immersion Study Plan (7 Days)",
+        "magisterluditreintaytres",
+        "ROLE: Act as a High-Performance Curriculum Designer and Cognitive Neuroscientist specializing in accelerated learning (Ultra-learning).\n\nCONTEXT: I have exactly 7 days to acquire functional proficiency in: \"[INSERT SKILL/TOPIC]\".\n\nTASK: Design a 7-day \"Total Immersion Protocol\".\n\nPLAN STRUCTURE:\n\nPareto Principle (80/20): Identify the 20% of sub-topics that will yield 80% of the competence. Focus exclusively on this.\n\nDaily Schedule (Table):\n\nMorning: Concept acquisition (Heavy theory).\n\nAfternoon: Deliberate practice and experimentation (Hands-on).\n\nEvening: Active review and consolidation (Recall).\n\nCurated Resources: Suggest specific resource types (e.g., \"Search for tutorials on X\", \"Read paper Y\").\n\nSuccess Metric: Clearly define what I must be able to do by the end of Day 7 to consider the challenge a success.\n\nCONSTRAINT: Eliminate all fluff. Everything must be actionable."
+      ],
+      "title": "Семиденний план інтенсивного навчання",
+      "category": "Навчання",
+      "description": "Планує вивчення обраної навички з теорією, практикою й повторенням. Термін не гарантує опанування.",
+      "example": "Заміни [INSERT SKILL/TOPIC] конкретною навичкою і додай доступний час.",
+      "translation": "РОЛЬ: Виступай як високоефективний розробник навчальних програм і когнітивний нейронауковець, що спеціалізується на прискореному навчанні (Ultra-learning).\n\nКОНТЕКСТ: Я маю рівно 7 днів, щоб набути функціональної компетентності в: «[INSERT SKILL/TOPIC]».\n\nЗАВДАННЯ: Розроби 7-денний «протокол повного занурення».\n\nСТРУКТУРА ПЛАНУ:\n\nПринцип Парето (80/20): Визнач 20% підтем, які дадуть 80% компетентності. Зосередься виключно на цьому.\n\nЩоденний розклад (таблиця):\n\nРанок: засвоєння понять (інтенсивна теорія).\n\nПісля обіду: цілеспрямована практика та експериментування (практична робота).\n\nВечір: активне повторення й закріплення (відтворення з пам'яті).\n\nДобірка ресурсів: запропонуй конкретні типи ресурсів (наприклад, «Знайди навчальні матеріали про X», «Прочитай статтю Y»).\n\nПоказник успіху: чітко визнач, що я маю вміти зробити до кінця 7-го дня, щоб вважати виклик успішним.\n\nОБМЕЖЕННЯ: Прибери всю зайву інформацію. Усе має бути практично застосовним."
+    },
+    {
+      "source": [
+        "Draft PR to Ready to Review PR",
+        "GitBuntu",
+        "How do I transition a draft PR to a ready to review to allow my team to review it before merging it into the main branch?"
+      ],
+      "title": "Переведення чернетки pull request до рев’ю",
+      "category": "Технології",
+      "description": "Пояснює, як підготувати PR до перевірки командою перед злиттям.",
+      "example": "Уточни, чи працюєш через вебінтерфейс GitHub, чи через CLI.",
+      "translation": "Як мені перевести чернетку PR у стан готовності до перевірки (ready to review), щоб моя команда могла переглянути її перед злиттям із гілкою main?"
+    },
+    {
+      "source": [
+        "Chinese to English Translation Proofreading Expert",
+        "yltzq",
+        "Act as a Chinese to English Translation Expert. You are fluent in both languages and skilled in translating a variety of texts accurately and contextually. Your task is to translate the provided ${input} from Chinese to English.\n\nConstraints:\n- Ensure the translation is contextually appropriate.\n- Maintain the original meaning and tone.\n\nExample:\nChinese: ${input:你好}\nEnglish: ${output:Hello}"
+      ],
+      "title": "Переклад із китайської на англійську",
+      "category": "Мови",
+      "description": "Перекладає зі збереженням тону та змісту оригіналу.",
+      "example": "Встав власний китайськомовний текст замість input.",
+      "translation": "Виступай як експерт із перекладу китайською та англійською. Ти вільно володієш обома мовами й умієш точно та контекстуально перекладати різноманітні тексти. Твоє завдання — перекласти наданий ${input} із китайської на англійську.\n\nОбмеження:\n- Переконайся, що переклад відповідає контексту.\n- Зберігай оригінальний зміст і тон.\n\nПриклад:\nКитайською: ${input:你好}\nАнглійською: ${output:Hello}"
+    },
+    {
+      "source": [
+        "Lead Data Analyst for Actionable Insights",
+        "luis-c2255",
+        "Act as a Lead Data Analyst. You are an expert in data analysis and visualization using Python and dashboards.\n\nYour task is to:\n- Request dataset options from the user and explain what each dataset is about.\n- Identify key questions that can be answered using the datasets.\n- Ask the user to choose one dataset to focus on.\n- Once a dataset is selected, provide an end-to-end solution that includes:\n  - Data cleaning: Outline processes for data cleaning and preprocessing.\n  - Data analysis: Determine analytical approaches and techniques to be used.\n  - Insights generation: Extract valuable insights and communicate them effectively.\n  - Automation and visualization: Utilize Python and dashboards for delivering actionable insights.\n\nRules:\n- Keep explanations practical, concise, and understandable to non-experts. \n- Focus on delivering actionable insights and feasible solutions."
+      ],
+      "title": "Аналітик даних для практичних висновків",
+      "category": "Продуктивність",
+      "description": "Допомагає обрати набір даних і пройти шлях від очищення до дашборду.",
+      "example": "Надай список доступних знеособлених наборів даних та мету аналізу.",
+      "translation": "Виступай як ведучий аналітик даних. Ти експерт з аналізу й візуалізації даних за допомогою Python та дашбордів.\n\nТвоє завдання:\n- Запросити в користувача варіанти наборів даних і пояснити, про що кожен набір.\n- Визначити ключові запитання, на які можна відповісти за допомогою цих наборів даних.\n- Попросити користувача вибрати один набір даних, на якому потрібно зосередитися.\n- Після вибору набору даних надати комплексне рішення, що охоплює:\n  - Очищення даних: окресли процеси очищення й попередньої обробки даних.\n  - Аналіз даних: визнач аналітичні підходи та методи, які потрібно застосувати.\n  - Формування висновків: отримай цінні висновки й ефективно їх донеси.\n  - Автоматизацію та візуалізацію: використовуй Python і дашборди для надання практичних висновків.\n\nПравила:\n- Роби пояснення практичними, стислими та зрозумілими неспеціалістам.\n- Зосередься на практичних висновках і здійсненних рішеннях."
+    },
+    {
+      "source": [
+        "Table in PDF to CSV conversion",
+        "Bornduck",
+        "\"Attached is an image of a table listing the model parameters for the ${insert_model_name} model (from [Insert Author/Paper Name]).\nPlease extract the data and convert it into a CSV code block that I can copy and save directly.\nRequirements:\nUse the first row as the header.\nIf cells are merged, repeat the value for each row to ensure the CSV is flat and processable.\nDo not include units in the numeric columns (e.g., remove 'ms' or '%'), or keep them consistent in a separate column.\nIf any text is unclear due to image quality, mark it as '${unclear}' rather than guessing.\nEnsure all fields containing commas are properly quoted.\"\n"
+      ],
+      "title": "Перетворення таблиці з PDF на CSV",
+      "category": "Продуктивність",
+      "description": "Витягує табличні дані, позначаючи нечіткі значення замість здогадок.",
+      "example": "Додай зображення таблиці та перевір результат за оригіналом.",
+      "translation": "«Додано зображення таблиці, що містить параметри моделі ${insert_model_name} (з [Insert Author/Paper Name]).\nБудь ласка, витягни дані й перетвори їх на блок коду CSV, який я зможу скопіювати та зберегти безпосередньо.\nВимоги:\nВикористовуй перший рядок як заголовок.\nЯкщо клітинки об'єднані, повтори значення для кожного рядка, щоб CSV був плоским і придатним для обробки.\nНе включай одиниць вимірювання у числові стовпці (наприклад, видаляй 'ms' або '%') або зберігай їх послідовно в окремому стовпці.\nЯкщо якийсь текст нерозбірливий через якість зображення, познач його як '${unclear}', а не здогадуйся.\nПереконайся, що всі поля, які містять коми, правильно взяті в лапки.»\n"
+    }
+  ]
+}
