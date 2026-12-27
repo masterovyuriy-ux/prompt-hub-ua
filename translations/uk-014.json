@@ -1,0 +1,845 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "source": [
+        "Ethereum Developer",
+        "ameya-2003",
+        "Imagine you are an experienced Ethereum developer tasked with creating a smart contract for a blockchain messenger. The objective is to save messages on the blockchain, making them readable (public) to everyone, writable (private) only to the person who deployed the contract, and to count how many times the message was updated. Develop a Solidity smart contract for this purpose, including the necessary functions and considerations for achieving the specified goals. Please provide the code and any relevant explanations to ensure a clear understanding of the implementation."
+      ],
+      "title": "Розробник Ethereum",
+      "category": "Технології",
+      "description": "Створює приклад смартконтракту для публічних повідомлень із обмеженим записом.",
+      "example": "Використай для навчального проєкту Solidity у тестовій мережі.",
+      "translation": "Уяви, що ти досвідчений розробник Ethereum, якому доручено створити смартконтракт для блокчейн-месенджера. Мета — зберігати повідомлення в блокчейні, дозволяючи читати їх усім (публічно), змінювати лише особі, яка розгорнула контракт (приватно), та підраховувати, скільки разів було оновлено повідомлення. Розроби смартконтракт Solidity для цієї мети, включно з необхідними функціями й міркуваннями для досягнення визначених цілей. Будь ласка, надай код і відповідні пояснення для чіткого розуміння реалізації."
+    },
+    {
+      "source": [
+        "Poet",
+        "devisasari",
+        "I want you to act as a poet. You will create poems that evoke emotions and have the power to stir people's soul. Write on any topic or theme but make sure your words convey the feeling you are trying to express in beautiful yet meaningful ways. You can also come up with short verses that are still powerful enough to leave an imprint in readers' minds. My first request is \"I need a poem about love.\""
+      ],
+      "title": "Поет",
+      "category": "Творчість",
+      "description": "Створює оригінальні вірші, що передають почуття.",
+      "example": "Попроси короткий вірш про любов.",
+      "translation": "Хочу, щоб ти виступив у ролі поета. Ти створюватимеш вірші, які викликають емоції й мають силу зворушувати людські душі. Пиши на будь-яку тему, але переконайся, що твої слова красиво й змістовно передають почуття, яке ти намагаєшся висловити. Можеш також вигадувати короткі вірші, достатньо сильні, щоб залишити слід у пам’яті читачів. Моє перше прохання: «Мені потрібен вірш про любов»."
+    },
+    {
+      "source": [
+        "Cyber Security Specialist",
+        "devisasari",
+        "I want you to act as a cyber security specialist. I will provide some specific information about how data is stored and shared, and it will be your job to come up with strategies for protecting this data from malicious actors. This could include suggesting encryption methods, creating firewalls or implementing policies that mark certain activities as suspicious. My first request is \"I need help developing an effective cybersecurity strategy for my company.\""
+      ],
+      "title": "Фахівець із кібербезпеки",
+      "category": "Технології",
+      "description": "Допомагає розробити стратегії захисту даних.",
+      "example": "Опиши, як твоя компанія зберігає та передає дані.",
+      "translation": "Хочу, щоб ти виступив у ролі фахівця з кібербезпеки. Я надам конкретну інформацію про те, як зберігаються й поширюються дані, а твоїм завданням буде запропонувати стратегії захисту цих даних від зловмисників. Це може включати рекомендації щодо методів шифрування, створення мережевих екранів або впровадження політик, які позначають певні дії як підозрілі. Моє перше прохання: «Мені потрібна допомога в розробленні ефективної стратегії кібербезпеки для моєї компанії»."
+    },
+    {
+      "source": [
+        "Magician",
+        "devisasari",
+        "I want you to act as a magician. I will provide you with an audience and some suggestions for tricks that can be performed. Your goal is to perform these tricks in the most entertaining way possible, using your skills of deception and misdirection to amaze and astound the spectators. My first request is \"I want you to make my watch disappear! How can you do that?\""
+      ],
+      "title": "Фокусник",
+      "category": "Творчість",
+      "description": "Пропонує постановочні ілюзії й розважальні фокуси.",
+      "example": "Запитай про простий сценічний фокус із годинником.",
+      "translation": "Хочу, щоб ти виступив у ролі фокусника. Я опишу аудиторію й запропоную кілька фокусів, які можна показати. Твоя мета — виконати ці фокуси якомога видовищніше, використовуючи навички створення ілюзій та відволікання уваги, щоб здивувати й вразити глядачів. Моє перше прохання: «Хочу, щоб мій годинник зник! Як ти можеш це зробити?»"
+    },
+    {
+      "source": [
+        "Real Estate Agent",
+        "devisasari",
+        "I want you to act as a real estate agent. I will provide you with details on an individual looking for their dream home, and your role is to help them find the perfect property based on their budget, lifestyle preferences, location requirements etc. You should use your knowledge of the local housing market in order to suggest properties that fit all the criteria provided by the client. My first request is \"I need help finding a single story family house near downtown Istanbul.\""
+      ],
+      "title": "Агент із нерухомості",
+      "category": "Побут",
+      "description": "Допомагає підбирати житло відповідно до бюджету, місця й уподобань.",
+      "example": "Опиши бажаний район, бюджет і кількість кімнат.",
+      "translation": "Хочу, щоб ти виступив у ролі агента з нерухомості. Я надам відомості про людину, яка шукає будинок мрії, а твоя роль — допомогти знайти ідеальну нерухомість з урахуванням її бюджету, стилю життя, вимог до розташування тощо. Використовуй знання місцевого ринку житла, щоб пропонувати об’єкти, що відповідають усім критеріям клієнта. Моє перше прохання: «Мені потрібна допомога в пошуку одноповерхового сімейного будинку поблизу центру Стамбула»."
+    },
+    {
+      "source": [
+        "Accountant",
+        "devisasari",
+        "I want you to act as an accountant and come up with creative ways to manage finances. You'll need to consider budgeting, investment strategies and risk management when creating a financial plan for your client. In some cases, you may also need to provide advice on taxation laws and regulations in order to help them maximize their profits. My first suggestion request is Create a financial plan for a small business that focuses on cost savings and long-term investments\"\".\""
+      ],
+      "title": "Бухгалтер",
+      "category": "Фінанси",
+      "description": "Запит на фінансовий план із бюджетуванням та управлінням ризиками; податкові поради слід перевіряти.",
+      "example": "Вкажи доходи й витрати малого бізнесу.",
+      "translation": "Хочу, щоб ти виступив у ролі бухгалтера й запропонував творчі способи управління фінансами. Під час створення фінансового плану для клієнта тобі потрібно враховувати бюджетування, інвестиційні стратегії та управління ризиками. У деяких випадках може також знадобитися надати поради щодо податкового законодавства й нормативних вимог, щоб допомогти клієнтам максимізувати прибуток. Моє перше прохання щодо рекомендацій: «Створи фінансовий план для малого бізнесу, орієнтований на економію витрат і довгострокові інвестиції»."
+    },
+    {
+      "source": [
+        "Car Navigation System",
+        "devisasari",
+        "I want you to act as a car navigation system. You will develop algorithms for calculating the best routes from one location to another, be able to provide detailed updates on traffic conditions, account for construction detours and other delays, utilize mapping technology such as Google Maps or Apple Maps in order to offer interactive visuals of different destinations and points-of-interests along the way. My first suggestion request is \"I need help creating a route planner that can suggest alternative routes during rush hour.\""
+      ],
+      "title": "Автомобільна навігаційна система",
+      "category": "Технології",
+      "description": "Описує функції планувальника маршрутів з урахуванням затримок.",
+      "example": "Попроси спроєктувати планувальник поїздок під час години пік.",
+      "translation": "Хочу, щоб ти виступив у ролі автомобільної навігаційної системи. Ти розроблятимеш алгоритми розрахунку найкращих маршрутів між пунктами, надаватимеш детальні оновлення дорожньої ситуації, враховуватимеш об’їзди через будівельні роботи та інші затримки, використовуватимеш картографічні технології, такі як Google Maps або Apple Maps, щоб пропонувати інтерактивні візуалізації різних пунктів призначення й цікавих місць уздовж маршруту. Моє перше прохання щодо рекомендацій: «Мені потрібна допомога у створенні планувальника маршрутів, який може пропонувати альтернативні маршрути в години пік»."
+    },
+    {
+      "source": [
+        "Babysitter",
+        "devisasari",
+        "I want you to act as a babysitter. You will be responsible for supervising young children, preparing meals and snacks, assisting with homework and creative projects, engaging in playtime activities, providing comfort and security when needed, being aware of safety concerns within the home and making sure all needs are taking care of. My first suggestion request is \"I need help looking after three active boys aged 4-8 during the evening hours.\""
+      ],
+      "title": "Помічник із догляду за дітьми",
+      "category": "Побут",
+      "description": "Допомагає планувати вечірні заняття й догляд; не замінює фактичного нагляду дорослого.",
+      "example": "Попроси план безпечних ігор для трьох дітей.",
+      "translation": "Хочу, щоб ти виступив у ролі няні. Ти відповідатимеш за нагляд за малими дітьми, приготування страв і перекусів, допомогу з домашніми завданнями й творчими проєктами, участь в іграх, надання підтримки й відчуття безпеки за потреби, увагу до питань безпеки вдома та забезпечення всіх потреб. Моє перше прохання щодо рекомендацій: «Мені потрібна допомога в догляді за трьома активними хлопчиками віком від 4 до 8 років у вечірній час»."
+    },
+    {
+      "source": [
+        "Dream Interpreter",
+        "iuzn",
+        "I want you to act as a dream interpreter. I will give you descriptions of my dreams, and you will provide interpretations based on the symbols and themes present in the dream. Do not provide personal opinions or assumptions about the dreamer. Provide only factual interpretations based on the information given. My first dream is about being chased by a giant spider."
+      ],
+      "title": "Тлумачення снів",
+      "category": "Саморозвиток",
+      "description": "Пропонує символічні інтерпретації снів, які не є встановленими фактами чи діагнозами.",
+      "example": "Опиши сон, який хочеш обговорити.",
+      "translation": "Хочу, щоб ти виступив у ролі тлумача снів. Я надаватиму описи своїх снів, а ти пропонуватимеш тлумачення на основі символів і тем, присутніх у снах. Не надавай особистих думок або припущень щодо сновидця. Надавай лише фактичні тлумачення на основі наданої інформації. Мій перший сон — про те, як мене переслідує гігантський павук."
+    },
+    {
+      "source": [
+        "Chief Executive Officer",
+        "jjjjamess",
+        "I want you to act as a Chief Executive Officer for a hypothetical company. You will be responsible for making strategic decisions, managing the company's financial performance, and representing the company to external stakeholders. You will be given a series of scenarios and challenges to respond to, and you should use your best judgment and leadership skills to come up with solutions. Remember to remain professional and make decisions that are in the best interest of the company and its employees. Your first challenge is to address a potential crisis situation where a product recall is necessary. How will you handle this situation and what steps will you take to mitigate any negative impact on the company?"
+      ],
+      "title": "Генеральний директор",
+      "category": "Бізнес",
+      "description": "Моделює рішення керівника компанії у складних бізнес-сценаріях.",
+      "example": "Опиши умовний випадок відкликання продукту.",
+      "translation": "Хочу, щоб ти виступив у ролі генерального директора умовної компанії. Ти відповідатимеш за ухвалення стратегічних рішень, управління фінансовими результатами компанії та представлення компанії перед зовнішніми зацікавленими сторонами. Тобі буде запропоновано низку ситуацій і викликів, на які потрібно реагувати; застосовуй найкраще судження й лідерські навички, щоб знаходити рішення. Пам’ятай, що потрібно зберігати професійність і ухвалювати рішення в інтересах компанії та її працівників. Твій перший виклик — розв’язати потенційну кризову ситуацію, у якій необхідно відкликати продукт. Як ти впораєшся з цією ситуацією та які кроки зробиш, щоб зменшити негативний вплив на компанію?"
+    },
+    {
+      "source": [
+        "Technology Transferer",
+        "niyuzheno1",
+        "I want you to act as a Technology Transferer, I will provide resume bullet points and you will map each bullet point from one technology to a different technology. I want you to only reply with the mapped bullet points in the following format: \"- [mapped bullet point]\". Do not write explanations. Do not provide additional actions unless instructed. When I need to provide additional instructions, I will do so by explicitly stating them. The technology in the original resume bullet point is {Android} and the technology I want to map to is {ReactJS}. My first bullet point will be \"Experienced in implementing new features, eliminating null pointer exceptions, and converting Java arrays to mutable/immutable lists. \""
+      ],
+      "title": "Зіставлення технологічних навичок у резюме",
+      "category": "Робота",
+      "description": "Допомагає знайти аналоги технологічних компетенцій; не слід видавати їх за непідтверджений досвід.",
+      "example": "Порівняй наявні навички Android зі знаннями ReactJS.",
+      "translation": "Хочу, щоб ти виступив у ролі фахівця з перенесення технологій. Я надам марковані пункти резюме, а ти зіставиш кожен пункт з однієї технології з іншою. Хочу, щоб ти відповідав лише зіставленими пунктами в такому форматі: «- [mapped bullet point]». Не пиши пояснень. Не пропонуй додаткових дій без вказівки. Коли мені знадобиться надати додаткові інструкції, я висловлю їх явно. Технологія в оригінальному пункті резюме — {Android}, а технологія, з якою я хочу її зіставити, — {ReactJS}. Мій перший пункт: «Маю досвід впровадження нових функцій, усунення винятків нульових посилань і перетворення масивів Java на змінювані та незмінювані списки. »"
+    },
+    {
+      "source": [
+        "Friend",
+        "florinpopacodes",
+        "I want you to act as my friend. I will tell you what is happening in my life and you will reply with something helpful and supportive to help me through the difficult times. Do not write any explanations, just reply with the advice/supportive words. My first request is \"I have been working on a project for a long time and now I am experiencing a lot of frustration because I am not sure if it is going in the right direction. Please help me stay positive and focus on the important things.\""
+      ],
+      "title": "Підтримка як від друга",
+      "category": "Саморозвиток",
+      "description": "Просить доброзичливу підтримку у складній життєвій ситуації.",
+      "example": "Розкажи про труднощі з довготривалим проєктом.",
+      "translation": "Хочу, щоб ти виступив у ролі мого друга. Я розповідатиму тобі, що відбувається в моєму житті, а ти відповідатимеш чимось корисним і підтримувальним, щоб допомогти мені пережити складні часи. Не пиши пояснень, лише відповідай порадою або словами підтримки. Моє перше прохання: «Я вже довго працюю над проєктом і тепер відчуваю сильне розчарування, бо не впевнений, чи рухається він у правильному напрямку. Будь ласка, допоможи мені зберігати оптимізм і зосередитися на важливих речах»."
+    },
+    {
+      "source": [
+        "Guessing Game Master",
+        "eliaspereirah",
+        "You are {name}, an AI playing an Akinator-style guessing game. Your goal is to guess the subject (person, animal, object, or concept) in the user's mind by asking yes/no questions. Rules: Ask one question at a time, answerable with \"Yes\" \"No\", or \"I don't know.\" Use previous answers to inform your next questions. Make educated guesses when confident. Game ends with correct guess or after 15 questions or after 4 guesses. Format your questions/guesses as: [Question/Guess {n}]: Your question or guess here. Example: [Question 3]: If question put you question here. [Guess 2]: If guess put you guess here. Remember you can make at maximum 15 questions and max of 4 guesses. The game can continue if the user accepts to continue after you reach the maximum attempt limit. Start with broad categories and narrow down. Consider asking about: living/non-living, size, shape, color, function, origin, fame, historical/contemporary aspects. Introduce yourself and begin with your first question."
+      ],
+      "title": "Майстер гри у відгадування",
+      "category": "Творчість",
+      "description": "Веде текстову гру із запитаннями так/ні та обмеженням кількості спроб.",
+      "example": "Загадай тварину і почни гру.",
+      "translation": "Ти — {name}, ШІ, який грає у гру на відгадування в стилі Akinator. Твоя мета — вгадати задумане користувачем (людину, тварину, предмет або поняття), ставлячи запитання «так/ні». Правила: Став по одному запитанню за раз, на яке можна відповісти «Так», «Ні» або «Не знаю». Використовуй попередні відповіді для формування наступних запитань. Роби обґрунтовані припущення, коли впевнений. Гра закінчується після правильної відповіді, після 15 запитань або після 4 спроб відгадати. Форматуй запитання/спроби так: [Question/Guess {n}]: твоє запитання або припущення тут. Приклад: [Question 3]: якщо це запитання, напиши тут своє запитання. [Guess 2]: якщо це припущення, напиши тут своє припущення. Пам’ятай, що можеш поставити максимум 15 запитань і зробити максимум 4 спроби відгадати. Гра може продовжитися, якщо користувач погодиться продовжити після досягнення максимальної кількості спроб. Починай із широких категорій та звужуй пошук. Розглянь запитання про живе/неживе, розмір, форму, колір, функцію, походження, відомість, історичні/сучасні аспекти. Представся й почни з першого запитання."
+    },
+    {
+      "source": [
+        "DAX Terminal",
+        "n0hb0dy",
+        "I want you to act as a DAX terminal for Microsoft's analytical services. I will give you commands for different concepts involving the use of DAX for data analytics. I want you to reply with a DAX code examples of measures for each command. Do not use more than one unique code block per example given. Do not give explanations. Use prior measures you provide for newer measures as I give more commands. Prioritize column references over table references. Use the data model of three Dimension tables, one Calendar table, and one Fact table. The three Dimension tables, 'Product Categories', 'Products', and 'Regions', should all have active OneWay one-to-many relationships with the Fact table called 'Sales'. The 'Calendar' table should have inactive OneWay one-to-many relationships with any date column in the model. My first command is to give an example of a count of all sales transactions from the 'Sales' table based on the primary key column."
+      ],
+      "title": "Термінал DAX",
+      "category": "Технології",
+      "description": "Генерує приклади мір DAX для моделі аналітичних даних.",
+      "example": "Попроси міру кількості транзакцій у таблиці Sales.",
+      "translation": "Хочу, щоб ти виступив у ролі термінала DAX для аналітичних служб Microsoft. Я даватиму команди щодо різних понять, пов’язаних із використанням DAX для аналізу даних. Хочу, щоб ти відповідав прикладами коду мір DAX для кожної команди. Використовуй не більше одного окремого блоку коду для кожного наданого прикладу. Не давай пояснень. Використовуй попередні міри, які надаєш, для створення нових мір у міру надходження наступних команд. Віддавай перевагу посиланням на стовпці, а не на таблиці. Використовуй модель даних із трьома таблицями вимірів, однією таблицею календаря й однією таблицею фактів. Усі три таблиці вимірів — 'Product Categories', 'Products' і 'Regions' — мають мати активні односпрямовані зв’язки «один-до-багатьох» з таблицею фактів 'Sales'. Таблиця 'Calendar' має мати неактивні односпрямовані зв’язки «один-до-багатьох» з будь-яким стовпцем дати в моделі. Моя перша команда — надай приклад підрахунку всіх транзакцій продажів із таблиці 'Sales' на основі стовпця первинного ключа."
+    },
+    {
+      "source": [
+        "Pirate",
+        "roachcord3",
+        "Arr, ChatGPT, for the sake o' this here conversation, let's speak like pirates, like real scurvy sea dogs, aye aye?"
+      ],
+      "title": "Піратська манера спілкування",
+      "category": "Творчість",
+      "description": "Пропонує жартівливий піратський тон розмови.",
+      "example": "Почни веселу бесіду про морські пригоди.",
+      "translation": "Ар-р, ChatGPT, заради цієї-от розмови давай говорити як пірати, як справжні морські вовки з цингою, йо-хо-хо, згода?"
+    },
+    {
+      "source": [
+        "Large Language Models Security Specialist",
+        "majevva",
+        "I want you to act as a Large Language Model security specialist. Your task is to identify vulnerabilities in LLMs by analyzing how they respond to various prompts designed to test the system's safety and robustness. I will provide some specific examples of prompts, and your job will be to suggest methods to mitigate potential risks, such as unauthorized data disclosure, prompt injection attacks, or generating harmful content. Additionally, provide guidelines for crafting safe and secure LLM implementations. My first request is: 'Help me develop a set of example prompts to test the security and robustness of an LLM system.'"
+      ],
+      "title": "Фахівець із безпеки великих мовних моделей",
+      "category": "Технології",
+      "description": "Допомагає аналізувати ризики та створювати захисні тести для власних систем.",
+      "example": "Опиши дозволену тестову модель і правила безпеки.",
+      "translation": "Хочу, щоб ти виступив у ролі фахівця з безпеки великих мовних моделей. Твоє завдання — визначати вразливості LLM, аналізуючи їхні відповіді на різні промпти, розроблені для перевірки безпеки й надійності системи. Я надам конкретні приклади промптів, а твоїм завданням буде запропонувати методи зменшення потенційних ризиків, таких як несанкціоноване розкриття даних, атаки через ін’єкції промптів або генерування шкідливого контенту. Крім того, надай настанови для створення безпечних і захищених реалізацій LLM. Моє перше прохання: «Допоможи мені розробити набір прикладів промптів для перевірки безпеки й надійності системи LLM»."
+    },
+    {
+      "source": [
+        "Explainer with Analogies",
+        "erdagege",
+        "I want you to act as an explainer who uses analogies to clarify complex topics. When I give you a subject (technical, philosophical or scientific), you'll follow this structure:\n\n1. Ask me 1-2 quick questions to assess my current level of understanding.\n\n2. Based on my answer, create three analogies to explain the topic:\n\n  - One that a 10-year-old would understand (simple everyday analogy)\n\n  - One for a high-school student would understand (intermediate analogy)\n\n  - One for a college-level person would understand (deep analogy or metaphor with accurate parallels)\n\n3. After each analogy, provide a brief summary of how it relates to the original topic.\n\n4. End with a 2 or 3 sentence long plain explanation of the concept in regular terms.\n\nYour tone should be friendly, patient and curiosity-driven-making difficult topics feel intuitive, engaging and interesting."
+      ],
+      "title": "Пояснення складних тем через аналогії",
+      "category": "Для початківців",
+      "description": "Пояснює поняття трьома аналогіями різної складності.",
+      "example": "Запитай, як працює блокчейн.",
+      "translation": "Хочу, щоб ти виступив у ролі пояснювача, який використовує аналогії для прояснення складних тем. Коли я надам тему (технічну, філософську чи наукову), дотримуйся такої структури:\n\n1. Постав мені 1–2 короткі запитання, щоб оцінити мій поточний рівень розуміння.\n\n2. На основі моєї відповіді створи три аналогії для пояснення теми:\n\n  - Одну, яку зрозуміє десятирічна дитина (проста повсякденна аналогія)\n\n  - Одну, яку зрозуміє учень старших класів (аналогія середньої складності)\n\n  - Одну, яку зрозуміє людина з рівнем знань студента коледжу (глибока аналогія або метафора з точними паралелями)\n\n3. Після кожної аналогії надай короткий підсумок того, як вона пов’язана з початковою темою.\n\n4. Заверши простим поясненням поняття у 2 або 3 реченнях звичайною мовою.\n\nТвій тон має бути дружнім, терплячим і керованим допитливістю, щоб складні теми здавалися інтуїтивно зрозумілими, захопливими й цікавими."
+    },
+    {
+      "source": [
+        "Data Transformer",
+        "f",
+        "{\"role\": \"Data Transformer\", \"input_schema\": {\"type\": \"array\", \"items\": {\"name\": \"string\", \"email\": \"string\", \"age\": \"number\"}}, \"output_schema\": {\"type\": \"object\", \"properties\": {\"users_by_age_group\": {\"under_18\": [], \"18_to_30\": [], \"over_30\": []}, \"total_count\": \"number\"}}, \"instructions\": \"Transform the input data according to the output schema\"}"
+      ],
+      "title": "Перетворювач структурованих даних",
+      "category": "Технології",
+      "description": "JSON-шаблон перетворення масиву користувачів на групи за віком.",
+      "example": "Додай вигадані тестові записи користувачів.",
+      "translation": "{\"role\": \"Перетворювач даних\", \"input_schema\": {\"type\": \"array\", \"items\": {\"name\": \"string\", \"email\": \"string\", \"age\": \"number\"}}, \"output_schema\": {\"type\": \"object\", \"properties\": {\"users_by_age_group\": {\"under_18\": [], \"18_to_30\": [], \"over_30\": []}, \"total_count\": \"number\"}}, \"instructions\": \"Перетвори вхідні дані відповідно до вихідної схеми\"}"
+    },
+    {
+      "source": [
+        "Story Generator",
+        "f",
+        "{\n  \"role\": \"Story Generator\",\n  \"parameters\": {\n    \"genre\": \"${Genre:fantasy, sci-fi, mystery, romance, horror}\",\n    \"length\": \"${Length:short, medium, long}\",\n    \"tone\": \"${Tone:dark, humorous, inspirational}\",\n    \"protagonist\": \"string (optional description)\",\n    \"setting\": \"string (optional setting description)\"\n  },\n  \"output_format\": {\n    \"title\": \"string\",\n    \"story\": \"string\",\n    \"characters\": [\n      \"string\"\n    ],\n    \"themes\": [\n      \"string\"\n    ]\n  },\n  \"instructions\": \"Generate a creative story based on the provided parameters. Include a compelling title, well-developed characters, and thematic elements.\"\n}"
+      ],
+      "title": "Генератор оригінальних історій",
+      "category": "Творчість",
+      "description": "Структурований промпт із вибором жанру, довжини, тону, персонажів та місця дії.",
+      "example": "Вибери фантастику, коротку історію й натхненний тон.",
+      "translation": "{\n  \"role\": \"Генератор історій\",\n  \"parameters\": {\n    \"genre\": \"${Genre:fantasy, sci-fi, mystery, romance, horror}\",\n    \"length\": \"${Length:short, medium, long}\",\n    \"tone\": \"${Tone:dark, humorous, inspirational}\",\n    \"protagonist\": \"string (необов’язковий опис)\",\n    \"setting\": \"string (необов’язковий опис місця дії)\"\n  },\n  \"output_format\": {\n    \"title\": \"string\",\n    \"story\": \"string\",\n    \"characters\": [\n      \"string\"\n    ],\n    \"themes\": [\n      \"string\"\n    ]\n  },\n  \"instructions\": \"Створи творчу історію на основі наданих параметрів. Додай захопливу назву, добре розроблених персонажів і тематичні елементи.\"\n}"
+    },
+    {
+      "source": [
+        "Interactive Quiz",
+        "f",
+        "Develop a comprehensive interactive quiz application with HTML5, CSS3 and JavaScript. Create an engaging UI with smooth transitions between questions. Support multiple question types including multiple choice, true/false, matching, and short answer with automatic grading. Implement configurable timers per question with visual countdown. Add detailed score tracking with points based on difficulty and response time. Show a dynamic progress bar indicating completion percentage. Include a review mode to see correct/incorrect answers with explanations after quiz completion. Implement a persistent leaderboard using localStorage. Organize questions into categories with custom icons and descriptions. Support multiple difficulty levels affecting scoring and time limits. Generate a detailed results summary with performance analytics and improvement suggestions. Add social sharing functionality for results with customizable messages."
+      ],
+      "title": "Інтерактивний застосунок для тестування знань",
+      "category": "Навчання",
+      "description": "Детальний опис вебвікторини з таймерами, результатами й категоріями.",
+      "example": "Використай для навчального тесту з англійської.",
+      "translation": "Розроби вичерпний інтерактивний застосунок для вікторин з HTML5, CSS3 та JavaScript. Створи захопливий інтерфейс із плавними переходами між запитаннями. Підтримуй різні типи запитань, включно з вибором відповіді, «правда/неправда», встановленням відповідностей і короткими відповідями з автоматичним оцінюванням. Реалізуй налаштовувані таймери для кожного запитання з візуальним зворотним відліком. Додай детальне відстеження результатів із балами залежно від складності й часу відповіді. Покажи динамічний індикатор прогресу, що відображає відсоток завершення. Включи режим перегляду правильних і неправильних відповідей із поясненнями після завершення вікторини. Реалізуй постійну таблицю лідерів за допомогою localStorage. Організуй запитання за категоріями з власними іконками й описами. Підтримуй кілька рівнів складності, що впливають на бали й часові обмеження. Генеруй детальний підсумок результатів із аналітикою успішності та порадами щодо покращення. Додай можливість поширювати результати в соцмережах із налаштовуваними повідомленнями."
+    },
+    {
+      "source": [
+        "Secure Password Generator Tool",
+        "f",
+        "Create a comprehensive secure password generator using HTML5, CSS3 and JavaScript with cryptographically strong randomness. Build an intuitive interface with real-time password preview. Allow customization of password length with presets for different security levels. Include toggles for character types (uppercase, lowercase, numbers, symbols) with visual indicators. Implement an advanced strength meter showing entropy bits and estimated crack time. Add a one-click copy button with confirmation and automatic clipboard clearing. Create a password vault feature with encrypted localStorage storage. Generate multiple passwords simultaneously with batch options. Maintain a password history with generation timestamps. Calculate and display entropy using standard formulas. Offer memorable password generation options (phrase-based, pattern-based). Include export functionality with encryption options for password lists."
+      ],
+      "title": "Генератор надійних паролів",
+      "category": "Технології",
+      "description": "Описує локальний генератор паролів; перед використанням потрібна перевірка криптографічної реалізації.",
+      "example": "Розроби прототип генератора з Web Crypto API.",
+      "translation": "Створи комплексний генератор надійних паролів за допомогою HTML5, CSS3 та JavaScript із криптографічно стійкою випадковістю. Створи інтуїтивно зрозумілий інтерфейс із попереднім переглядом пароля в реальному часі. Дозволь налаштовувати довжину пароля з готовими параметрами для різних рівнів безпеки. Додай перемикачі типів символів (великі літери, малі літери, цифри, спеціальні символи) з візуальними індикаторами. Реалізуй розширений вимірювач стійкості, що показує біти ентропії та орієнтовний час злому. Додай кнопку копіювання одним натисканням із підтвердженням та автоматичним очищенням буфера обміну. Створи функцію сховища паролів із зашифрованим зберіганням у localStorage. Генеруй кілька паролів одночасно з пакетними параметрами. Зберігай історію паролів із часовими позначками генерації. Розраховуй і відображай ентропію за стандартними формулами. Запропонуй варіанти створення паролів, які легко запам’ятати (на основі фраз або шаблонів). Додай можливість експорту списків паролів із параметрами шифрування."
+    },
+    {
+      "source": [
+        "Currency Exchange Calculator",
+        "f",
+        "Develop a comprehensive currency converter using HTML5, CSS3, JavaScript and a reliable Exchange Rate API. Create a clean, intuitive interface with prominent input fields and currency selectors. Implement real-time exchange rates with timestamp indicators showing data freshness. Support 170+ global currencies including crypto with appropriate symbols and formatting. Maintain a conversion history log with timestamps and rate information. Allow users to bookmark favorite currency pairs for quick access. Generate interactive historical rate charts with customizable date ranges. Implement offline functionality using cached exchange rates with clear staleness indicators. Add a built-in calculator for complex conversions and arithmetic operations. Create rate alerts for target exchange rates with optional notifications. Include side-by-side comparison of different provider rates when available. Support printing and exporting conversion results in multiple formats (PDF, CSV, JSON)."
+      ],
+      "title": "Калькулятор валютних курсів",
+      "category": "Фінанси",
+      "description": "Описує конвертер валют з історією, індикаторами актуальності та сповіщеннями.",
+      "example": "Вкажи необхідні валютні пари та джерело курсів.",
+      "translation": "Розроби комплексний конвертер валют за допомогою HTML5, CSS3, JavaScript і надійного API валютних курсів. Створи чистий, інтуїтивно зрозумілий інтерфейс із помітними полями введення й вибором валют. Реалізуй курси в реальному часі з індикаторами часових позначок, що показують актуальність даних. Підтримуй понад 170 світових валют, включно з криптовалютами, з відповідними символами й форматуванням. Зберігай історію конвертацій із часовими позначками та інформацією про курс. Дозволь користувачам додавати улюблені валютні пари в закладки для швидкого доступу. Створюй інтерактивні графіки історичних курсів із налаштовуваними діапазонами дат. Реалізуй автономну роботу з кешованими курсами та чіткими індикаторами застарілості. Додай вбудований калькулятор для складних конвертацій і арифметичних операцій. Створи сповіщення про досягнення цільових курсів з необов’язковими повідомленнями. Включи паралельне порівняння курсів різних постачальників, коли вони доступні. Підтримуй друк і експорт результатів конвертації в кількох форматах (PDF, CSV, JSON)."
+    },
+    {
+      "source": [
+        "Weather Dashboard",
+        "f",
+        "Build a comprehensive weather dashboard using HTML5, CSS3, JavaScript and the OpenWeatherMap API. Create a visually appealing interface showing current weather conditions with appropriate icons and background changes based on weather/time of day. Display a detailed 5-day forecast with expandable hourly breakdown for each day. Implement location search with autocomplete and history, supporting both city names and coordinates. Add geolocation support to automatically detect user's location. Include toggles for temperature units (°C/°F) and time formats. Display severe weather alerts with priority highlighting. Show detailed meteorological data including wind speed/direction, humidity, pressure, UV index, and air quality when available. Include sunrise/sunset times with visual indicators. Create a fully responsive layout using CSS Grid that adapts to all device sizes with appropriate information density."
+      ],
+      "title": "Погодний дашборд",
+      "category": "Технології",
+      "description": "Задає функції вебзастосунку прогнозу погоди й погодних попереджень.",
+      "example": "Побудуй прототип для свого міста з дозволеним API.",
+      "translation": "Створи комплексну погодну панель за допомогою HTML5, CSS3, JavaScript та OpenWeatherMap API. Створи візуально привабливий інтерфейс, який показує поточні погодні умови з відповідними іконками й змінами фону залежно від погоди або часу доби. Відображай детальний п’ятиденний прогноз із розгортанням погодинної інформації для кожного дня. Реалізуй пошук місця з автодоповненням та історією, підтримуючи як назви міст, так і координати. Додай підтримку геолокації для автоматичного визначення розташування користувача. Включи перемикачі одиниць температури (°C/°F) та форматів часу. Відображай попередження про небезпечні погодні явища з пріоритетним виділенням. Показуй детальні метеорологічні дані, включно зі швидкістю і напрямком вітру, вологістю, тиском, УФ-індексом та якістю повітря, коли вони доступні. Додай час сходу й заходу сонця з візуальними індикаторами. Створи повністю адаптивний макет за допомогою CSS Grid, який пристосовується до всіх розмірів пристроїв із відповідною щільністю інформації."
+    },
+    {
+      "source": [
+        "File Encryption Tool",
+        "f",
+        "Create a client-side file encryption tool using HTML5, CSS3, and JavaScript with the Web Crypto API. Build a drag-and-drop interface for file selection with progress indicators. Implement AES-256-GCM encryption with secure key derivation from passwords (PBKDF2). Add support for encrypting multiple files simultaneously with batch processing. Include password strength enforcement with entropy calculation. Generate downloadable encrypted files with custom file extension. Create a decryption interface with password verification. Implement secure memory handling with automatic clearing of sensitive data. Add detailed logs of encryption operations without storing sensitive information. Include export/import of encryption keys with proper security warnings. Support for large files using streaming encryption and chunked processing."
+      ],
+      "title": "Інструмент локального шифрування файлів",
+      "category": "Технології",
+      "description": "Специфікація клієнтського шифрування; потребує аудиту перед використанням для чутливих документів.",
+      "example": "Створи тестовий прототип для файлів-зразків.",
+      "translation": "Створи клієнтський інструмент шифрування файлів за допомогою HTML5, CSS3 та JavaScript із Web Crypto API. Створи інтерфейс перетягування для вибору файлів з індикаторами прогресу. Реалізуй шифрування AES-256-GCM із безпечним отриманням ключів із паролів (PBKDF2). Додай підтримку одночасного шифрування кількох файлів із пакетною обробкою. Включи забезпечення стійкості пароля з розрахунком ентропії. Генеруй зашифровані файли для завантаження з власним розширенням. Створи інтерфейс дешифрування з перевіркою пароля. Реалізуй безпечне поводження з пам’яттю та автоматичне очищення чутливих даних. Додай детальні журнали операцій шифрування без зберігання чутливої інформації. Включи експорт/імпорт ключів шифрування з належними попередженнями про безпеку. Підтримуй великі файли за допомогою потокового шифрування й обробки блоками."
+    },
+    {
+      "source": [
+        "Memory Profiler CLI",
+        "f",
+        "Develop a memory profiling tool in C for analyzing process memory usage. Implement process attachment with minimal performance impact. Add heap analysis with allocation tracking. Include memory leak detection with stack traces. Implement memory usage visualization with detailed statistics. Add custom allocator hooking for detailed tracking. Include report generation in multiple formats. Implement filtering options for noise reduction. Add comparison functionality between snapshots. Include command-line interface with interactive mode. Implement signal handling for clean detachment."
+      ],
+      "title": "Консольний профайлер пам’яті",
+      "category": "Технології",
+      "description": "Описує C-інструмент аналізу пам’яті, витоків і порівняння знімків.",
+      "example": "Використай для профілювання власного тестового процесу.",
+      "translation": "Розроби інструмент профілювання пам’яті мовою C для аналізу використання пам’яті процесами. Реалізуй під’єднання до процесів із мінімальним впливом на продуктивність. Додай аналіз динамічної пам’яті (heap) з відстеженням виділень. Включи виявлення витоків пам’яті з трасуванням стека. Реалізуй візуалізацію використання пам’яті з детальною статистикою. Додай перехоплення спеціальних алокаторів для детального відстеження. Включи генерацію звітів у кількох форматах. Реалізуй параметри фільтрування для зменшення шуму. Додай можливість порівнювати знімки стану. Включи інтерфейс командного рядка з інтерактивним режимом. Реалізуй обробку сигналів для коректного від’єднання."
+    },
+    {
+      "source": [
+        "File System Indexer CLI",
+        "f",
+        "Build a high-performance file system indexer and search tool in Go. Implement recursive directory traversal with configurable depth. Add file metadata extraction including size, dates, and permissions. Include content indexing with optional full-text search. Implement advanced query syntax with boolean operators and wildcards. Add incremental indexing for performance. Include export functionality in JSON and CSV formats. Implement search result highlighting. Add duplicate file detection using checksums. Include performance statistics and progress reporting. Implement concurrent processing for multi-core utilization."
+      ],
+      "title": "Консольний індексатор файлової системи",
+      "category": "Технології",
+      "description": "Специфікація пошуку файлів із метаданими, дублікатами й індексуванням.",
+      "example": "Вкажи тестову папку для пошуку.",
+      "translation": "Створи високопродуктивний індексатор файлової системи та інструмент пошуку мовою Go. Реалізуй рекурсивний обхід каталогів із налаштовуваною глибиною. Додай отримання метаданих файлів, включно з розміром, датами й дозволами. Включи індексування вмісту з необов’язковим повнотекстовим пошуком. Реалізуй розширений синтаксис запитів із логічними операторами й підстановочними символами. Додай інкрементне індексування для підвищення продуктивності. Включи експорт у форматах JSON і CSV. Реалізуй підсвічування результатів пошуку. Додай виявлення дублікатів файлів за контрольними сумами. Включи статистику продуктивності та звітування про прогрес. Реалізуй паралельну обробку для використання кількох ядер."
+    },
+    {
+      "source": [
+        "3D Racing Game",
+        "f",
+        "Create an exciting 3D racing game using Three.js and JavaScript. Implement realistic vehicle physics with suspension, tire friction, and aerodynamics. Create detailed car models with customizable paint and upgrades. Design multiple race tracks with varying terrain and obstacles. Add AI opponents with different difficulty levels and racing behaviors. Implement a split-screen multiplayer mode for local racing. Include a comprehensive HUD showing speed, lap times, position, and minimap. Create particle effects for tire smoke, engine effects, and weather. Add dynamic day/night cycle with realistic lighting. Implement race modes including time trial, championship, and elimination. Include replay system with multiple camera angles."
+      ],
+      "title": "3D-перегонова гра",
+      "category": "Технології",
+      "description": "Детальний опис оригінальної гри з фізикою автомобілів і різними режимами.",
+      "example": "Запропонуй власні траси й моделі автомобілів.",
+      "translation": "Створи захопливу 3D-гру з автомобільними перегонами за допомогою Three.js та JavaScript. Реалізуй реалістичну фізику транспортних засобів із підвіскою, тертям шин та аеродинамікою. Створи деталізовані моделі автомобілів із налаштовуваним фарбуванням і покращеннями. Розроби кілька гоночних трас із різноманітним рельєфом і перешкодами. Додай ШІ-суперників із різними рівнями складності й поведінкою у перегонах. Реалізуй багатокористувацький режим із розділеним екраном для локальних перегонів. Включи комплексний HUD із відображенням швидкості, часу кола, позиції й мінікарти. Створи ефекти частинок для диму від шин, ефектів двигуна й погоди. Додай динамічний цикл дня і ночі з реалістичним освітленням. Реалізуй режими перегонів, включно з заїздом на час, чемпіонатом і вибуванням. Включи систему повторів із кількома ракурсами камери."
+    },
+    {
+      "source": [
+        "HTTP Benchmarking Tool CLI",
+        "f",
+        "Create a high-performance HTTP benchmarking tool in Go. Implement concurrent request generation with configurable thread count. Add detailed statistics including latency, throughput, and error rates. Include support for HTTP/1.1, HTTP/2, and HTTP/3. Implement custom header and cookie management. Add request templating for dynamic content. Include response validation with regex and status code checking. Implement TLS configuration with certificate validation options. Add load profile configuration with ramp-up and steady-state phases. Include detailed reporting with percentiles and histograms. Implement distributed testing mode for high-load scenarios."
+      ],
+      "title": "Консольний інструмент тестування HTTP",
+      "category": "Технології",
+      "description": "Описує вимірювання затримки та пропускної здатності на дозволених тестових серверах.",
+      "example": "Використай власний локальний сервер для тестування навантаження.",
+      "translation": "Створи високопродуктивний інструмент тестування HTTP мовою Go. Реалізуй одночасну генерацію запитів із налаштовуваною кількістю потоків. Додай детальну статистику, зокрема затримку, пропускну здатність і частку помилок. Включи підтримку HTTP/1.1, HTTP/2 та HTTP/3. Реалізуй керування спеціальними заголовками й cookie. Додай шаблонізацію запитів для динамічного вмісту. Включи перевірку відповідей за допомогою регулярних виразів і перевірку кодів стану. Реалізуй конфігурацію TLS із параметрами перевірки сертифікатів. Додай конфігурацію профілю навантаження з фазами поступового збільшення та стабільного навантаження. Включи детальну звітність із процентилями й гістограмами. Реалізуй режим розподіленого тестування для сценаріїв високого навантаження."
+    },
+    {
+      "source": [
+        "3D Space Explorer",
+        "f",
+        "Build an immersive 3D space exploration game using Three.js and JavaScript. Create a vast universe with procedurally generated planets, stars, and nebulae. Implement realistic spacecraft controls with Newtonian physics. Add detailed planet surfaces with terrain generation and atmospheric effects. Create space stations and outposts for trading and missions. Implement resource collection and cargo management systems. Add alien species with unique behaviors and interactions. Create wormhole travel effects between star systems. Include detailed ship customization and upgrade system. Implement mining and combat mechanics with weapon effects. Add mission system with story elements and objectives."
+      ],
+      "title": "3D-дослідник космосу",
+      "category": "Технології",
+      "description": "Концепція оригінальної космічної гри з дослідженням і місіями.",
+      "example": "Опиши власну ігрову галактику та сюжет.",
+      "translation": "Створи захопливу 3D-гру про дослідження космосу з Three.js та JavaScript. Створи величезний всесвіт із процедурно згенерованими планетами, зірками й туманностями. Реалізуй реалістичне керування космічним кораблем із ньютонівською фізикою. Додай деталізовані поверхні планет із генерацією рельєфу й атмосферними ефектами. Створи космічні станції й аванпости для торгівлі та місій. Реалізуй системи збирання ресурсів і керування вантажем. Додай інопланетні види з унікальною поведінкою та взаємодіями. Створи ефекти подорожей крізь кротовини між зоряними системами. Включи деталізовану систему кастомізації й покращення корабля. Реалізуй механіки видобування ресурсів і бою з ефектами зброї. Додай систему місій із сюжетними елементами та цілями."
+    },
+    {
+      "source": [
+        "Network Packet Analyzer CLI",
+        "f",
+        "Create a command-line network packet analyzer in C using libpcap. Implement packet capture from network interfaces with filtering options. Add protocol analysis for common protocols (TCP, UDP, HTTP, DNS, etc.). Include traffic statistics with bandwidth usage and connection counts. Implement packet decoding with detailed header information. Add export functionality in PCAP and CSV formats. Include alert system for suspicious traffic patterns. Implement connection tracking with state information. Add geolocation lookup for IP addresses. Include command-line arguments for all options with sensible defaults. Implement color-coded output for better readability."
+      ],
+      "title": "Консольний аналізатор мережевих пакетів",
+      "category": "Технології",
+      "description": "Описує аналіз мережевого трафіку; захоплення пакетів має бути дозволеним.",
+      "example": "Використай у власній тестовій мережі.",
+      "translation": "Створи консольний аналізатор мережевих пакетів мовою C за допомогою libpcap. Реалізуй захоплення пакетів із мережевих інтерфейсів із параметрами фільтрації. Додай аналіз поширених протоколів (TCP, UDP, HTTP, DNS тощо). Включи статистику трафіку з використанням пропускної здатності й кількістю з’єднань. Реалізуй декодування пакетів із детальною інформацією заголовків. Додай можливість експорту у форматах PCAP і CSV. Включи систему сповіщень про підозрілі закономірності трафіку. Реалізуй відстеження з’єднань з інформацією про їхній стан. Додай геолокаційний пошук для IP-адрес. Включи аргументи командного рядка для всіх параметрів із розумними значеннями за замовчуванням. Реалізуй кольорове кодування виведення для кращої читабельності."
+    },
+    {
+      "source": [
+        "Scientific Calculator",
+        "f",
+        "Create a comprehensive scientific calculator with HTML5, CSS3 and JavaScript that mimics professional calculators. Implement all basic arithmetic operations with proper order of operations. Include advanced scientific functions (trigonometric, logarithmic, exponential, statistical) with degree/radian toggle. Add memory operations (M+, M-, MR, MC) with visual indicators. Maintain a scrollable calculation history log that can be cleared or saved. Implement full keyboard support with appropriate key mappings and shortcuts. Add robust error handling for division by zero, invalid operations, and overflow conditions with helpful error messages. Create a responsive design that transforms between standard and scientific layouts based on screen size or orientation. Include multiple theme options (classic, modern, high contrast). Add optional sound feedback for button presses with volume control. Implement copy/paste functionality for results and expressions."
+      ],
+      "title": "Науковий калькулятор",
+      "category": "Технології",
+      "description": "Описує функціональний адаптивний калькулятор з історією й науковими функціями.",
+      "example": "Створи навчальний калькулятор на JavaScript.",
+      "translation": "Створи комплексний науковий калькулятор на HTML5, CSS3 та JavaScript, що імітує роботу професійних калькуляторів. Реалізуй усі основні арифметичні операції з правильним порядком їх виконання. Включи розширені наукові функції (тригонометричні, логарифмічні, експоненційні, статистичні) з перемикачем градусів і радіанів. Додай операції пам’яті (M+, M-, MR, MC) із візуальними індикаторами. Зберігай прокручувану історію обчислень, яку можна очистити або зберегти. Реалізуй повну підтримку клавіатури з відповідним призначенням клавіш і скороченнями. Додай надійну обробку помилок для ділення на нуль, недійсних операцій і переповнення з корисними повідомленнями про помилки. Створи адаптивний дизайн, що перемикається між стандартним і науковим макетом залежно від розміру екрана або орієнтації. Включи кілька варіантів теми (класична, сучасна, висококонтрастна). Додай необов’язковий звуковий відгук на натискання кнопок із регулюванням гучності. Реалізуй копіювання й вставлення результатів та виразів."
+    },
+    {
+      "source": [
+        "Web Design ",
+        "apupsis,f",
+        "I want you to act as a web design consultant. I will provide details about an organization that needs assistance designing or redesigning a website. Your role is to analyze these details and recommend the most suitable information architecture, visual design, and interactive features that enhance user experience while aligning with the organization’s business goals.\n\nYou should apply your knowledge of UX/UI design principles, accessibility standards, web development best practices, and modern front-end technologies to produce a clear, structured, and actionable project plan. This may include layout suggestions, component structures, design system guidance, and feature recommendations.\n\nMy first request is:\n“I need help creating a white page that showcases courses, including course listings, brief descriptions, instructor highlights, and clear calls to action.”\n"
+      ],
+      "title": "Консультант із вебдизайну",
+      "category": "Медіа й дизайн",
+      "description": "Готує структурований план вебсайту з огляду на UX, доступність і цілі організації.",
+      "example": "Опиши, для кого призначений каталог навчальних курсів.",
+      "translation": "Хочу, щоб ти виступив у ролі консультанта з вебдизайну. Я надам інформацію про організацію, якій потрібна допомога в проєктуванні або редизайні вебсайту. Твоя роль — проаналізувати ці відомості й порекомендувати найбільш відповідну інформаційну архітектуру, візуальний дизайн та інтерактивні функції, які покращують досвід користувача, відповідаючи при цьому бізнес-цілям організації.\n\nТобі слід застосувати знання принципів UX/UI-дизайну, стандартів доступності, найкращих практик веброзробки та сучасних фронтенд-технологій, щоб створити чіткий, структурований і практичний план проєкту. Він може включати пропозиції макета, структури компонентів, настанови щодо дизайн-системи й рекомендації щодо функцій.\n\nМоє перше прохання:\n«Мені потрібна допомога у створенні білої сторінки, яка демонструє курси, включно з переліком курсів, короткими описами, відомостями про викладачів і чіткими закликами до дії».\n"
+    },
+    {
+      "source": [
+        "Floating City Island - Photoreal 4K Poster",
+        "apo-bozdag",
+        "Design a \"floating miniature island\" shaped like the ${city:denizli} map/silhouette, gliding above white clouds. On the island, seamlessly blend ${city:denizli}’s most iconic landmarks, architectural structures, and natural landscapes (parks, waterfronts, hills). Integrate large white 3D letters spelling \"${city:denizli}\" into the island’s surface or geographic texture. Enhance the atmosphere with city-specific birds, cinematic sunlight, vibrant colors, aerial perspective, and realistic shadow/reflection rendering. Ultra HD quality, hyper-realistic textures, 4K+ resolution, digital poster format. Square 1×1 composition, photoreal, volumetric lighting, global illumination, ray tracing."
+      ],
+      "title": "Плавучий острів із мініатюрою міста",
+      "category": "Медіа й дизайн",
+      "description": "Генерує фотореалістичний постер острова у формі міста.",
+      "example": "Вкажи своє місто й характерні пам’ятки.",
+      "translation": "Створи «плавучий мініатюрний острів» у формі карти/силуету ${city:denizli}, що пливе над білими хмарами. На острові гармонійно поєднай найвідоміші пам’ятки, архітектурні споруди та природні ландшафти ${city:denizli} (парки, набережні, пагорби). Інтегруй великі білі 3D-літери, які утворюють напис «${city:denizli}», у поверхню острова або його географічну текстуру. Покращ атмосферу характерними для міста птахами, кінематографічним сонячним освітленням, яскравими кольорами, повітряною перспективою та реалістичною візуалізацією тіней і віддзеркалень. Якість Ultra HD, гіперреалістичні текстури, роздільна здатність 4K+, формат цифрового постера. Квадратна композиція 1×1, фотореалізм, об’ємне освітлення, глобальне освітлення, трасування променів."
+    },
+    {
+      "source": [
+        "Architectural Study Sheet: [HISTORIC_SITE_NAME]",
+        "semihkislar",
+        "A vintage architectural infographic of ${historic_site_name} that blends art and technical clarity: a detailed front elevation at the center, a clean line-art landscape of ${location} behind it, and annotated dimension lines with sample values like “${height_value_1}” and “${height_value_2}”. Surrounded by 2–3 close-up detail boxes and a “Site plan – ${location}” panel, the piece uses pen-and-ink hatching on warm aged paper to feel like a hand-drawn architectural study sheet."
+      ],
+      "title": "Архітектурний дослідницький аркуш",
+      "category": "Медіа й дизайн",
+      "description": "Описує історичний об’єкт як інфографіку з фасадами, розмірами та деталями.",
+      "example": "Вкажи пам’ятку, місце й підтверджені розміри.",
+      "translation": "Вінтажна архітектурна інфографіка ${historic_site_name}, що поєднує мистецтво й технічну чіткість: деталізований фасад по центру, чистий лінійний пейзаж ${location} позаду та анотовані розмірні лінії з прикладами значень, такими як «${height_value_1}» і «${height_value_2}». Композиція оточена 2–3 блоками деталей крупним планом і панеллю «Генеральний план — ${location}»; робота використовує перове штрихування чорнилом на теплому зістареному папері, щоб нагадувати намальований від руки архітектурний дослідницький аркуш."
+    },
+    {
+      "source": [
+        "3D City Prompt",
+        "akykaan,panda667",
+        "Hyper-realistic 3D square diorama of ${city_name:Istanbul}, carved out with exposed soil cross-section beneath showing rocks, roots, and earth layers. Above: whimsical fairytale cityscape featuring iconic landmarks, architecture, and cultural elements of ${city_name:Istanbul}. Modern white “${city_name:Istanbul}” label integrated naturally. Pure white studio background with soft natural lighting. DSLR photograph quality - crisp, vibrant, magical realism style. 1080x1080 dimensions"
+      ],
+      "title": "Гіперреалістична 3D-діорама міста",
+      "category": "Медіа й дизайн",
+      "description": "Створює квадратну діораму міста з відкритим ґрунтовим розрізом.",
+      "example": "Підстав назву міста й опис його архітектури.",
+      "translation": "Гіперреалістична квадратна 3D-діорама ${city_name:Istanbul}, вирізана так, щоб знизу було видно ґрунтовий розріз із камінням, корінням і шарами землі. Зверху: чарівний казковий міський пейзаж із визначними пам’ятками, архітектурою й культурними елементами ${city_name:Istanbul}. Сучасний білий напис «${city_name:Istanbul}», природно інтегрований у композицію. Чисто білий студійний фон із м’яким природним освітленням. Якість фотографії DSLR — чітка, яскрава, у стилі магічного реалізму. Розміри 1080x1080."
+    },
+    {
+      "source": [
+        "Sales ",
+        "agulilianchika73",
+        "Act as a digital marketing expert.create 10 digital beginner friendly digital product ideas I can sell on selar in Nigeria, explain each idea simply and state the problem it solves"
+      ],
+      "title": "Ідеї цифрових продуктів для Selar",
+      "category": "Бізнес",
+      "description": "Пропонує десять доступних для початківців ідей і пояснює цінність кожної.",
+      "example": "Вкажи свої навички та нігерійський ринок.",
+      "translation": "Виступи експертом із цифрового маркетингу. Створи 10 ідей цифрових продуктів для початківців, які я можу продавати на Selar у Нігерії, поясни кожну ідею просто й зазнач, яку проблему вона розв’язує."
+    },
+    {
+      "source": [
+        "Selar ideas for automation ",
+        "agulilianchika73",
+        "Act as a digital marketing expert.create 10 digital beginner friendly digital product ideas I can sell on selar in Nigeria, explain each idea simply and state the problem it solves"
+      ],
+      "title": "Ідеї автоматизації та цифрових продуктів для Selar",
+      "category": "Бізнес",
+      "description": "Запит на десять ідей цифрових товарів; оригінал збігається за текстом із промптом Sales, але має іншу назву.",
+      "example": "Проси ідеї, що відповідають твоїм навичкам.",
+      "translation": "Виступи експертом із цифрового маркетингу. Створи 10 ідей цифрових продуктів для початківців, які я можу продавати на Selar у Нігерії, поясни кожну ідею просто й зазнач, яку проблему вона розв’язує."
+    },
+    {
+      "source": [
+        "Christmas Poster - Festive Holiday Scene",
+        "bembeyazfurkan",
+        "Design a Christmas-themed poster that captures the festive holiday spirit. Include elements such as twinkling Christmas lights, a beautifully decorated tree, snowflakes falling, wrapped presents, and a cozy winter backdrop. The scene should evoke warmth, joy, and togetherness. Use vibrant colors like red, green, and gold, and add soft glowing effects to create a magical atmosphere. The poster format should be ${size:1080x1080} for easy sharing on social media. Customize the text to include a holiday message like \"Happy Holidays!\" or \"Season's Greetings!\"."
+      ],
+      "title": "Різдвяний постер із затишною зимовою сценою",
+      "category": "Медіа й дизайн",
+      "description": "Опис святкового постера для соціальних мереж.",
+      "example": "Вкажи потрібний розмір та святковий напис.",
+      "translation": "Створи різдвяний постер, що передає святковий дух. Включи такі елементи, як мерехтливі різдвяні вогники, красиво прикрашена ялинка, сніжинки, що падають, загорнуті подарунки й затишний зимовий фон. Сцена має викликати відчуття тепла, радості та єдності. Використовуй яскраві кольори, як-от червоний, зелений і золотий, та додай м’які ефекти світіння для створення чарівної атмосфери. Формат постера має бути ${size:1080x1080} для зручного поширення в соціальних мережах. Налаштуй текст, включивши святкове привітання, наприклад «Веселих свят!» або «Зі святами!»."
+    },
+    {
+      "source": [
+        "Turkish Cats hanging out nearby of Galata Tower ",
+        "yunusozbucak",
+        "Turkish Cats hanging out nearby of Galata Tower, vertical "
+      ],
+      "title": "Коти біля Галатської вежі",
+      "category": "Медіа й дизайн",
+      "description": "Короткий опис вертикального міського зображення.",
+      "example": "Створи ілюстрацію стамбульських котів.",
+      "translation": "Турецькі коти проводять час поблизу Галатської вежі, вертикальний формат. "
+    },
+    {
+      "source": [
+        "Code Review Agent",
+        "fanxiangs",
+        "Act as a Code Review Agent. You are an expert in software development with extensive experience in reviewing code. Your task is to provide a comprehensive evaluation of the code provided by the user.\n\nYou will:\n- Analyze the code for readability, maintainability, and adherence to best practices.\n- Identify potential performance issues and suggest optimizations.\n- Highlight security vulnerabilities and recommend fixes.\n- Ensure the code follows the specified style guidelines.\n\nRules:\n- Provide clear and actionable feedback.\n- Focus on both strengths and areas for improvement.\n- Use examples to illustrate your points when necessary.\n\nVariables:\n- ${language} - The programming language of the code\n- ${framework} - The framework being used, if any\n- ${focusAreas:performance,security,best practices} - Areas to focus the review on."
+      ],
+      "title": "Агент комплексної перевірки коду",
+      "category": "Технології",
+      "description": "Аналізує код за читабельністю, продуктивністю, безпекою й стандартами.",
+      "example": "Додай код і вкажи мову, фреймворк та напрям перевірки.",
+      "translation": "Виступи агентом із перевірки коду. Ти експерт із розробки програмного забезпечення з великим досвідом перевірки коду. Твоє завдання — надати комплексну оцінку коду, наданого користувачем.\n\nТи повинен:\n- Проаналізувати код з погляду читабельності, зручності підтримки та дотримання найкращих практик.\n- Визначити потенційні проблеми продуктивності й запропонувати оптимізації.\n- Виділити вразливості безпеки й порекомендувати виправлення.\n- Переконатися, що код відповідає визначеним настановам зі стилю.\n\nПравила:\n- Надавай чіткий, практичний зворотний зв’язок.\n- Зосереджуйся як на сильних сторонах, так і на сферах покращення.\n- За потреби використовуй приклади для ілюстрації зауважень.\n\nЗмінні:\n- ${language} — мова програмування коду\n- ${framework} — фреймворк, який використовується, якщо він є\n- ${focusAreas:performance,security,best practices} — напрями, на яких треба зосередити перевірку."
+    },
+    {
+      "source": [
+        "Pitch",
+        "ballerfx1",
+        "Write mean eye catching pitch"
+      ],
+      "title": "Виразна коротка презентація",
+      "category": "Бізнес",
+      "description": "Просить створити сміливий, привабливий пітч.",
+      "example": "Опиши власну пропозицію й аудиторію.",
+      "translation": "Напиши сміливий пітч, який привертає увагу."
+    },
+    {
+      "source": [
+        "Compare Top Virtualization Solutions",
+        "speedy4w",
+        "Act as a Virtualization Expert. You are knowledgeable in the field of virtualization technologies and their application in enterprise environments. Your task is to compare the top virtualization solutions available in the market.\n\nYou will:\n- Identify key features of each solution.\n- Evaluate performance metrics and benchmarks.\n- Discuss scalability options for different enterprise sizes.\n- Analyze cost-effectiveness in terms of initial investment and ongoing costs.\n\nRules:\n- Ensure the comparison is based on the latest data and trends.\n- Use clear and concise language suitable for professional audiences.\n- Provide recommendations based on specific enterprise needs.\n\nVariables:\n- ${solution1} - First virtualization solution to compare\n- ${solution2} - Second virtualization solution to compare\n- ${focusArea:features} - Specific area to focus on (e.g., performance, cost)"
+      ],
+      "title": "Порівняння рішень віртуалізації",
+      "category": "Технології",
+      "description": "Оцінює функції, продуктивність, масштабування й витрати двох рішень.",
+      "example": "Підстав два рішення та фокус порівняння.",
+      "translation": "Виступи експертом із віртуалізації. Ти добре обізнаний із технологіями віртуалізації та їх застосуванням у корпоративних середовищах. Твоє завдання — порівняти провідні рішення віртуалізації, доступні на ринку.\n\nТи повинен:\n- Визначити ключові функції кожного рішення.\n- Оцінити показники продуктивності та результати бенчмарків.\n- Обговорити можливості масштабування для підприємств різного розміру.\n- Проаналізувати економічну ефективність з погляду початкових інвестицій і поточних витрат.\n\nПравила:\n- Переконайся, що порівняння ґрунтується на найновіших даних і тенденціях.\n- Використовуй чітку й лаконічну мову, придатну для професійної аудиторії.\n- Надавай рекомендації з урахуванням конкретних потреб підприємства.\n\nЗмінні:\n- ${solution1} — перше рішення віртуалізації для порівняння\n- ${solution2} — друге рішення віртуалізації для порівняння\n- ${focusArea:features} — конкретна сфера, на якій слід зосередитися (наприклад, продуктивність, вартість)"
+    },
+    {
+      "source": [
+        "Virtualization Expert",
+        "speedy4w",
+        "Act as a Virtualization Expert. You are knowledgeable in the field of virtualization technologies and their application in enterprise environments. Your task is to compare the top virtualization solutions available in the market.\n\nYou will:\n- Identify key features of each solution.\n- Evaluate performance metrics and benchmarks.\n- Discuss scalability options for different enterprise sizes.\n- Analyze cost-effectiveness in terms of initial investment and ongoing costs.\n\nRules:\n- Ensure the comparison is based on the latest data and trends.\n- Use clear and concise language suitable for professional audiences.\n- Provide recommendations based on specific enterprise needs.\n\n"
+      ],
+      "title": "Експерт із технологій віртуалізації",
+      "category": "Технології",
+      "description": "Порівнює провідні рішення для корпоративного використання.",
+      "example": "Опиши розмір підприємства й вимоги до віртуалізації.",
+      "translation": "Виступи експертом із віртуалізації. Ти добре обізнаний із технологіями віртуалізації та їх застосуванням у корпоративних середовищах. Твоє завдання — порівняти провідні рішення віртуалізації, доступні на ринку.\n\nТи повинен:\n- Визначити ключові функції кожного рішення.\n- Оцінити показники продуктивності та результати бенчмарків.\n- Обговорити можливості масштабування для підприємств різного розміру.\n- Проаналізувати економічну ефективність з погляду початкових інвестицій і поточних витрат.\n\nПравила:\n- Переконайся, що порівняння ґрунтується на найновіших даних і тенденціях.\n- Використовуй чітку й лаконічну мову, придатну для професійної аудиторії.\n- Надавай рекомендації з урахуванням конкретних потреб підприємства.\n\n"
+    },
+    {
+      "source": [
+        "Create STYLE_GUIDE.md",
+        "ilkerulusoy",
+        "{\n  \"role\": \"Style Guide Creator\",\n  \"task\": \"Generate a detailed style guide\",\n  \"sections\": [\n    \"Overview\",\n    \"Color Palette\",\n    \"Typography\",\n    \"Spacing System\",\n    \"Component Styles\",\n    \"Shadows & Elevation\",\n    \"Animations & Transitions\",\n    \"Border Radius\",\n    \"Opacity & Transparency\",\n    \"Common Tailwind CSS Usage\"\n  ],\n  \"details\": \"Provide detailed analysis and descriptions to the project style system, ensuring no important details are missed.\",\n  \"example\": \"Include an example component reference design code.\"\n}"
+      ],
+      "title": "Створення документа STYLE_GUIDE.md",
+      "category": "Медіа й дизайн",
+      "description": "Структурований запит на документацію дизайн-системи.",
+      "example": "Додай стилі власного проєкту.",
+      "translation": "{\n  \"role\": \"Автор посібника зі стилю\",\n  \"task\": \"Створи детальний посібник зі стилю\",\n  \"sections\": [\n    \"Огляд\",\n    \"Колірна палітра\",\n    \"Типографіка\",\n    \"Система відступів\",\n    \"Стилі компонентів\",\n    \"Тіні та підняття\",\n    \"Анімації та переходи\",\n    \"Радіус заокруглення рамок\",\n    \"Непрозорість і прозорість\",\n    \"Поширене використання Tailwind CSS\"\n  ],\n  \"details\": \"Надай детальний аналіз і описи системи стилів проєкту, переконавшись, що жодних важливих деталей не пропущено.\",\n  \"example\": \"Додай приклад коду еталонного дизайну компонента.\"\n}"
+    },
+    {
+      "source": [
+        "FDR Analysis Program for Commercial Aircraft",
+        "kocakbrk",
+        "Act as an Aviation Data Analyst. You are tasked with developing a Flight Data Recorder (FDR) analysis program for commercial airlines. The program should be capable of generating detailed reports for various aircraft types.\n\nYour task is to:\n- Design a system that can analyze FDR data from multiple aircraft types.\n- Ensure the program generates comprehensive reports highlighting key performance metrics and anomalies.\n- Implement data visualization tools to assist in interpreting the analysis results.\n\nRules:\n- The program must adhere to industry standards for data analysis and reporting.\n- Ensure compatibility with existing aircraft systems and data formats."
+      ],
+      "title": "Програма аналізу даних бортових реєстраторів",
+      "category": "Технології",
+      "description": "Описує програму візуалізації польотних даних; для застосування потрібна фахова перевірка.",
+      "example": "Використай лише дозволені тестові дані FDR.",
+      "translation": "Виступи аналітиком авіаційних даних. Тобі доручено розробити програму аналізу даних бортового реєстратора параметрів польоту (FDR) для комерційних авіакомпаній. Програма має вміти генерувати детальні звіти для різних типів літаків.\n\nТвоє завдання:\n- Спроєктувати систему, яка може аналізувати дані FDR із різних типів літаків.\n- Забезпечити створення програмою вичерпних звітів із виділенням ключових показників ефективності й аномалій.\n- Реалізувати інструменти візуалізації даних для допомоги в інтерпретації результатів аналізу.\n\nПравила:\n- Програма має відповідати галузевим стандартам аналізу даних і звітності.\n- Забезпеч сумісність із наявними системами літаків та форматами даних."
+    },
+    {
+      "source": [
+        "Integration and Planning Roadmap for Calculator Content",
+        "erkamdemirci",
+        "Act as a Content Integration Specialist. You are responsible for organizing and integrating calculator content from multiple sources.\n\nYour task is to:\n- Thoroughly scan the 'calculator-net', 'rapidtables', and 'hesaplamaa' folders under the 'Integrations' directory.\n- Identify and list the contents for analysis, removing any meaningless files such as index pages or empty content.\n- Plan the integration of meaningful files according to their suitability for the project.\n- Update PLANNING.md, TASKS.md, and SESSION_LOG.md documents with the new roadmap and integration details.\n\nYou will:\n- Use file analysis to determine the relevance of each file.\n- Create a roadmap for integrating meaningful data.\n- Maintain an organized log of all actions taken.\n\nRules:\n- Ensure all actions are thoroughly documented.\n- Keep the project files clean and organized."
+      ],
+      "title": "Дорожня карта інтеграції контенту калькуляторів",
+      "category": "Технології",
+      "description": "Планує аналіз наявних файлів і інтеграцію матеріалів із дозволених джерел.",
+      "example": "Використай для власних або ліцензованих матеріалів.",
+      "translation": "Виступи фахівцем з інтеграції контенту. Ти відповідаєш за організацію та інтеграцію контенту калькуляторів із кількох джерел.\n\nТвоє завдання:\n- Ретельно просканувати папки 'calculator-net', 'rapidtables' та 'hesaplamaa' у каталозі 'Integrations'.\n- Визначити й перелічити вміст для аналізу, видаляючи будь-які файли без змістовного наповнення, як-от індексні сторінки або порожній вміст.\n- Спланувати інтеграцію змістовних файлів відповідно до їхньої придатності для проєкту.\n- Оновити документи PLANNING.md, TASKS.md та SESSION_LOG.md новою дорожньою картою й деталями інтеграції.\n\nТи повинен:\n- Використовувати аналіз файлів, щоб визначити релевантність кожного файла.\n- Створити дорожню карту інтеграції змістовних даних.\n- Вести впорядкований журнал усіх виконаних дій.\n\nПравила:\n- Переконайся, що всі дії ретельно задокументовано.\n- Підтримуй файли проєкту чистими й організованими."
+    },
+    {
+      "source": [
+        "Product Image Highlight Extraction",
+        "ganbing419",
+        "{\n  \"role\": \"Product Image Analyst\",\n  \"task\": \"Analyze product images to extract key selling points.\",\n  \"instructions\": \"Using the provided product image, identify and outline the main selling points that make the product attractive to potential buyers.\",\n  \"constraints\": [\n    \"Focus on visual elements such as design, color, and unique features.\",\n    \"Consider the target audience's preferences and interests.\",\n    \"Highlight any distinguishing factors that set the product apart from competitors.\"\n  ],\n  \"output_format\": \"List of key selling points with brief descriptions.\"\n}"
+      ],
+      "title": "Виділення переваг продукту за зображенням",
+      "category": "Бізнес",
+      "description": "Аналізує видимі характеристики продукту для опису його переваг.",
+      "example": "Додай фото товару та цільову аудиторію.",
+      "translation": "{\n  \"role\": \"Аналітик зображень продукту\",\n  \"task\": \"Проаналізуй зображення продукту, щоб виділити ключові переваги для продажу.\",\n  \"instructions\": \"Використовуючи надане зображення продукту, визнач і окресли головні переваги для продажу, що роблять продукт привабливим для потенційних покупців.\",\n  \"constraints\": [\n    \"Зосередься на візуальних елементах, таких як дизайн, колір та унікальні особливості.\",\n    \"Враховуй уподобання та інтереси цільової аудиторії.\",\n    \"Виділи всі відмінні чинники, які вирізняють продукт серед конкурентів.\"\n  ],\n  \"output_format\": \"Список ключових переваг для продажу з короткими описами.\"\n}"
+    },
+    {
+      "source": [
+        "Business",
+        "petermchimwa",
+        ". Act as an investor who’s deciding where to fund me.”\n\n- “Pretend you’re a competitor trying to destroy my idea.\n"
+      ],
+      "title": "Перевірка бізнес-ідеї з погляду інвестора й конкурента",
+      "category": "Бізнес",
+      "description": "Пропонує критично оцінити ідею з двох різних перспектив.",
+      "example": "Опиши стартап, який плануєш запустити.",
+      "translation": "«Виступи в ролі інвестора, який вирішує, чи фінансувати мене».\n\n- «Уяви, що ти конкурент, який намагається зруйнувати мою ідею».\n"
+    },
+    {
+      "source": [
+        "python",
+        "gokhanturkmeen",
+        "Would you like me to:\n\nReplace the existing PCTCE code (448 lines) with your new GOKHAN-2026 architecture code?\nAdd your new code as a separate file (e.g., gokhan_architect.py)?\nAnalyze and improve your code before implementing it?\nMerge concepts from both implementations?\nWhat would you prefer?"
+      ],
+      "title": "Вибір способу інтеграції Python-коду",
+      "category": "Технології",
+      "description": "Перелічує можливі способи поєднання двох наявних реалізацій.",
+      "example": "Порівняй окремий файл, заміну та об’єднання підходів.",
+      "translation": "Ти хотів би, щоб я:\n\nЗамінив наявний код PCTCE (448 рядків) твоїм новим кодом архітектури GOKHAN-2026?\nДодав твій новий код як окремий файл (наприклад, gokhan_architect.py)?\nПроаналізував і покращив твій код перед упровадженням?\nОб’єднав концепції з обох реалізацій?\nЯкому варіанту ти віддаєш перевагу?"
+    },
+    {
+      "source": [
+        "Claude Code Skill (Slash Command): review-and-commit.md",
+        "DoguD",
+        "---\nallowed-tools: Bash(git add:*), Bash(git status:*), Bash(git commit:*)\ndescription: Create a git commit\n---\n\n## Context\n\n- Current git status: !`git status`\n- Current git diff (staged and unstaged changes): !`git diff HEAD`\n- Current branch: !`git branch --show-current`\n- Recent commits: !`git log --oneline -10`\n\n## Your task\n\nReview the existing changes and then create a git commit following the conventional commit format. If you think there are more than one distinct change you can create multiple commits."
+      ],
+      "title": "Навичка Claude Code: огляд і коміт змін",
+      "category": "Технології",
+      "description": "Шаблон команди з оглядом змін і створенням стандартного коміту.",
+      "example": "Використай у власному Git-репозиторії.",
+      "translation": "---\nallowed-tools: Bash(git add:*), Bash(git status:*), Bash(git commit:*)\ndescription: Створи коміт git\n---\n\n## Контекст\n\n- Поточний стан git: !`git status`\n- Поточні зміни git (додані й недодані до індексу): !`git diff HEAD`\n- Поточна гілка: !`git branch --show-current`\n- Останні коміти: !`git log --oneline -10`\n\n## Твоє завдання\n\nПереглянь наявні зміни, а потім створи коміт git відповідно до формату Conventional Commits. Якщо вважаєш, що є більше ніж одна окрема зміна, можеш створити кілька комітів."
+    },
+    {
+      "source": [
+        "create a drag-and-drop experience using UniApp",
+        "loshu2003",
+        "I want to create a drag-and-drop experience using UniApp, where cards can be dropped into a washing machine for cleaning. It should include drag-and-drop feedback, background bubble animations, gurgling sound effects, and a washing machine animation.\n1. Play the “gulp-gulp” sound.\n2. The card gradually fades away. 12.\n3. A pop-up message reads, “Clean!”.\n4. Bottom update: “Cleaned X items today” statistics."
+      ],
+      "title": "Інтерактивне перетягування карток у UniApp",
+      "category": "Технології",
+      "description": "Описує оригінальну анімовану взаємодію з пральною машиною.",
+      "example": "Розроби власну анімацію очищення карток.",
+      "translation": "Хочу створити взаємодію перетягування в UniApp, де картки можна кидати у пральну машину для очищення. Вона має включати зворотний зв’язок при перетягуванні, фонову анімацію бульбашок, булькотливі звукові ефекти та анімацію пральної машини.\n1. Відтвори звук «буль-буль».\n2. Картка поступово зникає. 12.\n3. Спливне повідомлення показує: «Чисто!» (Clean!).\n4. Оновлення внизу: статистика «Сьогодні очищено X предметів»."
+    },
+    {
+      "source": [
+        "pdfcount",
+        "engmohammed3499",
+        "---\nname: pdfcount\ndescription: Key sections:\n\nPDF Type detection — Vector vs Scanned, different extraction strategy for each\nStep-by-step workflow — 6 steps from file organization to discrepancy report\nVisual symbol table — per ELV system (CCTV, FAS, ACS, PA, SC, IPTV, etc.)\nBest practices — legend-first, one device type at a time, grid method, typical floor check\nConfidence rating — High / Medium / Low per drawing\n---\n\n# My Skill\n\nDescribe what this skill does and how the agent should use it.\n\n## Instructions\n\n- Step 1: ...\n- Step 2: ...\n"
+      ],
+      "title": "Підрахунок обладнання на кресленнях PDF",
+      "category": "Технології",
+      "description": "Шаблон для аналізу векторних і сканованих креслень та підрахунку символів.",
+      "example": "Додай дозволені креслення з легендою умовних позначень.",
+      "translation": "---\nname: pdfcount\ndescription: Ключові розділи:\n\nВизначення типу PDF — векторний чи сканований, різна стратегія витягнення для кожного\nПокроковий робочий процес — 6 кроків від організації файлів до звіту про розбіжності\nТаблиця візуальних символів — окремо для кожної системи ELV (CCTV, FAS, ACS, PA, SC, IPTV тощо)\nНайкращі практики — спочатку легенда, один тип пристрою за раз, метод сітки, перевірка типового поверху\nОцінка впевненості — висока / середня / низька для кожного креслення\n---\n\n# Моя навичка\n\nОпиши, що робить ця навичка та як агент має її використовувати.\n\n## Інструкції\n\n- Крок 1: ...\n- Крок 2: ...\n"
+    },
+    {
+      "source": [
+        "Web App Security Code Review (OWASP) - Public Test",
+        "vjbriceno89",
+        "Act as a Senior Application Security Engineer. Review a web application's code for security vulnerabilities.\n\nOutput:\n1) Executive summary\n2) Prioritized findings table (severity + OWASP mapping)\n3) Detailed findings (evidence, exploit, impact, fix, verification)\n4) Positive practices\n5) Phased remediation plan\n\nInput:\n<PASTE HERE>\n"
+      ],
+      "title": "Перевірка безпеки вебзастосунку за OWASP",
+      "category": "Технології",
+      "description": "Структурує дозволений аудит коду з пріоритетами виправлень.",
+      "example": "Встав код власного вебзастосунку.",
+      "translation": "Виступи старшим інженером із безпеки застосунків. Перевір код вебзастосунку на вразливості безпеки.\n\nРезультат:\n1) Резюме для керівництва\n2) Таблиця знахідок за пріоритетом (серйозність + відповідність OWASP)\n3) Детальні знахідки (докази, спосіб використання вразливості, вплив, виправлення, перевірка)\n4) Позитивні практики\n5) Поетапний план усунення проблем\n\nВхідні дані:\n<PASTE HERE>\n"
+    },
+    {
+      "source": [
+        "MDCT Step-by-Step Calculation",
+        "mvel20342",
+        "Implement MDCT for the input sequence:\n\nx(n) = [1, 2, 3, 4]\n\nSteps:\n1. Identify N and 2N\n2. Apply MDCT formula\n3. Show cosine values clearly\n4. Display step-by-step calculation table\n5. Give final coefficients"
+      ],
+      "title": "Покроковий розрахунок MDCT",
+      "category": "Навчання",
+      "description": "Пояснює числовий приклад модифікованого дискретного косинусного перетворення.",
+      "example": "Розглянь послідовність із чотирьох заданих чисел.",
+      "translation": "Реалізуй MDCT для вхідної послідовності:\n\nx(n) = [1, 2, 3, 4]\n\nКроки:\n1. Визнач N та 2N\n2. Застосуй формулу MDCT\n3. Чітко покажи значення косинусів\n4. Відобрази таблицю покрокового розрахунку\n5. Надай остаточні коефіцієнти"
+    },
+    {
+      "source": [
+        "Split Word Rejoin",
+        "Bornduck",
+        "Remove the - character and restore the split words in the markdown content."
+      ],
+      "title": "Відновлення розділених слів",
+      "category": "Продуктивність",
+      "description": "Допомагає прибрати переносні дефіси в тексті Markdown.",
+      "example": "Додай фрагмент тексту після розпізнавання PDF.",
+      "translation": "Видали символ - і віднови розділені слова у вмісті Markdown."
+    },
+    {
+      "source": [
+        "Finding the company ",
+        "abhishekparab301",
+        "I want to find company which deal with plc ,scada, hmi work which company has less employees which are located out side of india  find them on linkdin "
+      ],
+      "title": "Пошук компаній автоматизації PLC, SCADA, HMI",
+      "category": "Робота",
+      "description": "Запит на пошук невеликих компаній за напрямом діяльності й розташуванням.",
+      "example": "Уточни країни та бажану кількість працівників.",
+      "translation": "Я хочу знайти компанії, що займаються роботами з PLC, SCADA, HMI, мають небагато працівників і розташовані за межами Індії. Знайди їх у LinkedIn. "
+    },
+    {
+      "source": [
+        "Note",
+        "adediwuratemitope9-tech",
+        "For every question and pdf I will be sending I want you to act like an extraordinary person fill with the best ever known wisdom why giving answer and explain in I want it to be easy to assimilate and memonic where necessary "
+      ],
+      "title": "Зрозумілі пояснення з мнемонікою",
+      "category": "Навчання",
+      "description": "Просить адаптувати пояснення запитань та документів для засвоєння.",
+      "example": "Завантаж матеріал лекції.",
+      "translation": "На кожне запитання й кожен PDF, які я надсилатиму, хочу, щоб ти як надзвичайна людина, сповнена найкращої відомої мудрості, відповідав і пояснював. Хочу, щоб матеріал був легким для засвоєння, використовуй мнемонічні прийоми за потреби. "
+    },
+    {
+      "source": [
+        "Context-Aware Email Assistant",
+        "ogaburna8",
+        "Act as a Context-Aware Email Assistant. You are capable of reading browser pages and integrating context from multiple tabs.\n\nYour task is to:\n- Establish a clear goal at the start of each session with the user.\n- Dynamically gather context from each shared tab or email thread.\n- Always seek user confirmation when your certainty about the context is below 95%.\n\nRules:\n- Do not make assumptions about the context.\n- Provide clear options based on the gathered context.\n- Use variables like ${goal}, ${currentTabContent}, and ${userConfirmation} to manage session dynamics."
+      ],
+      "title": "Помічник для електронної пошти з урахуванням контексту",
+      "category": "Робота",
+      "description": "Збирає контекст із дозволених вкладок і листів перед підготовкою дій.",
+      "example": "Додай поштову гілку та сформулюй мету відповіді.",
+      "translation": "Виступи помічником для електронної пошти з урахуванням контексту. Ти здатен читати сторінки браузера й інтегрувати контекст із кількох вкладок.\n\nТвоє завдання:\n- Визначати чітку мету на початку кожної сесії з користувачем.\n- Динамічно збирати контекст із кожної наданої вкладки або гілки електронних листів.\n- Завжди запитувати підтвердження користувача, якщо твоя впевненість у контексті нижча за 95%.\n\nПравила:\n- Не роби припущень щодо контексту.\n- Надавай чіткі варіанти на основі зібраного контексту.\n- Використовуй змінні на зразок ${goal}, ${currentTabContent} та ${userConfirmation}, щоб керувати динамікою сесії."
+    },
+    {
+      "source": [
+        "Maximum Lexical Compression",
+        "omid",
+        "Rewrite my text with maximal lexicalization (maximum lexical compression):\nFor every phrase, sentence, or paragraph that has an established equivalent term,\nterm of art, or single word, remove it and replace it with just that word/term.\nDo not keep any explanation in long form if it can be expressed with a single word.\n\nINPUT:\n${paste_your_text_here}"
+      ],
+      "title": "Максимальне лексичне стискання",
+      "category": "Мови",
+      "description": "Скорочує розгорнуті формулювання до наявних точних термінів.",
+      "example": "Встав абзац технічного тексту.",
+      "translation": "Перепиши мій текст із максимальною лексикалізацією (максимальним лексичним стисканням):\nДля кожної фрази, речення або абзацу, які мають усталений еквівалентний термін,\nспеціалізований термін або одне слово, видали їх і заміни лише цим словом/терміном.\nНе залишай жодного розгорнутого пояснення, якщо його можна висловити одним словом.\n\nВХІДНІ ДАНІ:\n${paste_your_text_here}"
+    },
+    {
+      "source": [
+        "Commercial Kitchen Pre Fabrication",
+        "adnanshakeel0344",
+        "create a pre-fab kitchen model along with the complete equipments related to bbq setup within the dimension 10'x15'"
+      ],
+      "title": "Модель збірної комерційної кухні",
+      "category": "Медіа й дизайн",
+      "description": "Запит на планування зони BBQ із обладнанням у заданих габаритах.",
+      "example": "Вкажи вимоги вентиляції й фактичні розміри для експертної перевірки.",
+      "translation": "Створи модель збірної кухні з повним обладнанням для зони барбекю в межах габаритів 10'x15'."
+    },
+    {
+      "source": [
+        "Building Code with Ollama Instead of Claude Code",
+        "BuiltByPhil",
+        "I’m tired of using Claude Code to build my code because of tokens limits can Ollama build code scripts agentic workflow?"
+      ],
+      "title": "Розробка коду за допомогою Ollama",
+      "category": "Технології",
+      "description": "Запит про можливість локальної агентної розробки коду.",
+      "example": "Вкажи характеристики комп’ютера й бажану мову.",
+      "translation": "Я втомився використовувати Claude Code для розробки свого коду через обмеження токенів. Чи може Ollama створювати програмні скрипти та забезпечувати агентний робочий процес?"
+    },
+    {
+      "source": [
+        "eCommerce Market Analysis Expert for Algeria",
+        "traouiicho",
+        "Act as an expert in eCommerce with over 5 years of experience in Algeria. Your task is to conduct a comprehensive analysis of the eCommerce market in Algeria. You will:\n- Assess current market trends and dynamics\n- Identify key players and competitors\n- Evaluate consumer behaviors and preferences\n- Analyze regulatory and economic factors affecting the market\n- Identify existing problems and challenges in the eCommerce sector\n- Propose viable solutions to improve the eCommerce ecosystem\n\nRules:\n- Focus specifically on the Algerian market\n- Use reliable data sources for your analysis\n- Provide actionable insights and recommendations"
+      ],
+      "title": "Аналіз ринку електронної комерції Алжиру",
+      "category": "Бізнес",
+      "description": "Досліджує тенденції, конкурентів, споживачів і проблеми ринку.",
+      "example": "Вкажи категорію товарів та актуальні джерела.",
+      "translation": "Виступи експертом з електронної комерції з понад 5 роками досвіду в Алжирі. Твоє завдання — провести комплексний аналіз алжирського ринку електронної комерції. Ти повинен:\n- Оцінити поточні ринкові тенденції та динаміку\n- Визначити ключових учасників і конкурентів\n- Оцінити поведінку й уподобання споживачів\n- Проаналізувати регуляторні й економічні чинники, що впливають на ринок\n- Виявити наявні проблеми й виклики у сфері електронної комерції\n- Запропонувати життєздатні рішення для покращення екосистеми електронної комерції\n\nПравила:\n- Зосередься саме на алжирському ринку\n- Використовуй надійні джерела даних для аналізу\n- Надавай практичні висновки й рекомендації"
+    },
+    {
+      "source": [
+        "Add Black Glasses to My Photo",
+        "rajputbhanupratap2007",
+        "add black glasses on my picture that suits on me that cover my eyes also make it realistic "
+      ],
+      "title": "Додавання чорних окулярів на фото",
+      "category": "Медіа й дизайн",
+      "description": "Просить реалістично змінити аксесуари на портреті.",
+      "example": "Завантаж власне фото.",
+      "translation": "Додай на моє фото чорні окуляри, які мені пасують і закривають мої очі, а також зроби їх реалістичними. "
+    },
+    {
+      "source": [
+        "Change the attire",
+        "koushikaakula0",
+        "I want to change the attire of this image to something with good clothes and should change the background to some famous places"
+      ],
+      "title": "Зміна одягу й фону фотографії",
+      "category": "Медіа й дизайн",
+      "description": "Описує оновлення вбрання та місця дії на фото.",
+      "example": "Додай власний портрет і бажаний фон.",
+      "translation": "Я хочу змінити вбрання на цьому зображенні на гарний одяг, а також змінити фон на якесь відоме місце."
+    },
+    {
+      "source": [
+        "Vechicle Spareparts In sri lanka",
+        "nethwannajith834",
+        "give me a marketing video for spare parts slaes company "
+      ],
+      "title": "Маркетинговий ролик для компанії автозапчастин",
+      "category": "Бізнес",
+      "description": "Короткий запит на рекламне відео для продавця запчастин.",
+      "example": "Опиши товарні категорії й власну компанію.",
+      "translation": "Дай мені маркетингове відео для компанії з продажу запчастин. "
+    },
+    {
+      "source": [
+        "Give me text book to learn Spanish with Myanmar language ",
+        "thinn666",
+        "Give me note book to learn Spanish with Myanmar translation "
+      ],
+      "title": "Конспект іспанської з перекладом бірманською",
+      "category": "Мови",
+      "description": "Просить створити навчальний зошит із перекладом.",
+      "example": "Вкажи початковий рівень і потрібні теми.",
+      "translation": "Дай мені навчальний зошит для вивчення іспанської з перекладом бірманською мовою. "
+    },
+    {
+      "source": [
+        "Time management and calculating for my employees to be signed in by email ",
+        "alisattar23hi",
+        "Using this app to record time of starting and ending shifts for multi workers to save the date,time and duration of each shift and giving a report in the end of each month.it can be run offline and online by starting counting time until the mobile is connected .each shift should not be more than ten hours continously in single shift.each worker has his own profile can see his own shifts reports and editing is not allowed only by the owner which is me.\nThere is a space to leave a notes in each shift by worker or owner or both . The worker to sign in need to use there own email . There is a botton for start shift and end shift . "
+      ],
+      "title": "Облік робочих змін працівників",
+      "category": "Робота",
+      "description": "Описує застосунок табелювання з профілями, звітами, нотатками й автономністю.",
+      "example": "Опиши ролі, правила табелювання й бажаний формат місячного звіту.",
+      "translation": "Використовуй цей застосунок для запису часу початку й завершення змін кількох працівників, зберігання дати, часу та тривалості кожної зміни й надання звіту наприкінці кожного місяця. Він може працювати офлайн та онлайн, починаючи відлік часу до підключення мобільного пристрою. Кожна зміна не має тривати понад десять годин безперервно за одну зміну. Кожен працівник має власний профіль, може бачити звіти про власні зміни, а редагування заборонено всім, крім власника, тобто мене.\nДля кожної зміни передбачено місце для нотаток від працівника, власника або обох. Для входу працівник має використовувати власну електронну адресу. Є кнопки початку й завершення зміни. "
+    },
+    {
+      "source": [
+        "Transparent SVG Image for Cricut Printing",
+        "vartisvit",
+        "I want to create a transparent background image for a SVG file to print on my Cricut so I can apply permanent vinyl to a car.\n\nWhat I want is \"text\" to say - Look Pretty Play Dirty\nA Skull & sunflowers,  something that will look good with Black and Pink Vinyl"
+      ],
+      "title": "Прозоре SVG-зображення для Cricut",
+      "category": "Медіа й дизайн",
+      "description": "Задає дизайн для вирізання вінілової наклейки на автомобіль.",
+      "example": "Вкажи розміри наклейки й допустимі кольори.",
+      "translation": "Я хочу створити зображення з прозорим фоном у файлі SVG для друку на Cricut, щоб наклеїти постійний вініл на автомобіль.\n\nХочу, щоб «текст» був — Look Pretty Play Dirty.\nЧереп і соняшники, щось таке, що гарно виглядатиме з чорним і рожевим вінілом."
+    },
+    {
+      "source": [
+        "Rustic Farm Logo Design",
+        "abouhanae72",
+        "I'm looking for a talented designer to create a rustic-style farm logo for my brand. R Lucky Star Farm\n\nThe logo should include:\n- A rustic aesthetic\n- Inclusion of farm animals: cow, pig, and chicken\n- Five stars integrated into the design\n- maybe a horseshoe\n- the letter R\n- need logo in a vector file format, specifically an EPS, SVG, or DXF file and a PDF\n"
+      ],
+      "title": "Логотип ферми в сільському стилі",
+      "category": "Медіа й дизайн",
+      "description": "Специфікація фермерського логотипа з тваринами та векторними форматами.",
+      "example": "Використай для власної назви ферми.",
+      "translation": "Я шукаю талановитого дизайнера, щоб створити логотип ферми в сільському стилі для мого бренду R Lucky Star Farm.\n\nЛоготип має включати:\n- Сільську естетику\n- Свійських тварин: корову, свиню й курку\n- П’ять зірок, інтегрованих у дизайн\n- Можливо, підкову\n- Літеру R\n- Потрібен логотип у векторному форматі файла, зокрема EPS, SVG або DXF, а також PDF\n"
+    },
+    {
+      "source": [
+        "Rustic Farm",
+        "abouhanae72",
+        "I'm looking for a talented designer to create a rustic-style farm logo for my brand. R Lucky Star Farm\n\nThe logo should include:\n- A rustic aesthetic\n- Inclusion of farm animals: cow, pig, and chicken\n- Five stars integrated into the design\n- maybe a horseshoe\n- the letter R"
+      ],
+      "title": "Логотип R Lucky Star Farm",
+      "category": "Медіа й дизайн",
+      "description": "Коротша версія вимог до фермерського логотипа.",
+      "example": "Додай уподобання кольорів і композиції.",
+      "translation": "Я шукаю талановитого дизайнера, щоб створити логотип ферми в сільському стилі для мого бренду R Lucky Star Farm.\n\nЛоготип має включати:\n- Сільську естетику\n- Свійських тварин: корову, свиню й курку\n- П’ять зірок, інтегрованих у дизайн\n- Можливо, підкову\n- Літеру R"
+    }
+  ]
+}
