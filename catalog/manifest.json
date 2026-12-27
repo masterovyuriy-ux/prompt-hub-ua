@@ -1,0 +1,174 @@
+{
+  "version": 1,
+  "source": "https://github.com/f/prompts.chat/blob/main/prompts.csv",
+  "license": "CC0-1.0",
+  "sourceBlobSha": "109ae069df617a758c7c3888f2e52dc85b5aa5d4",
+  "importDate": "2026-12-26",
+  "columns": [
+    "act",
+    "prompt",
+    "for_devs",
+    "type",
+    "contributor"
+  ],
+  "rowCount": 3259,
+  "types": {
+    "TEXT": 2844,
+    "STRUCTURED": 394,
+    "IMAGE": 21
+  },
+  "parts": [
+    {
+      "path": "catalog/part-001.json",
+      "count": 398
+    },
+    {
+      "path": "catalog/part-002.json",
+      "count": 215
+    },
+    {
+      "path": "catalog/part-003.json",
+      "count": 131
+    },
+    {
+      "path": "catalog/part-004.json",
+      "count": 158
+    },
+    {
+      "path": "catalog/part-005.json",
+      "count": 58
+    },
+    {
+      "path": "catalog/part-006.json",
+      "count": 91
+    },
+    {
+      "path": "catalog/part-007.json",
+      "count": 65
+    },
+    {
+      "path": "catalog/part-008.json",
+      "count": 67
+    },
+    {
+      "path": "catalog/part-009.json",
+      "count": 107
+    },
+    {
+      "path": "catalog/part-010.json",
+      "count": 91
+    },
+    {
+      "path": "catalog/part-011.json",
+      "count": 26
+    },
+    {
+      "path": "catalog/part-012.json",
+      "count": 21
+    },
+    {
+      "path": "catalog/part-013.json",
+      "count": 98
+    },
+    {
+      "path": "catalog/part-014.json",
+      "count": 140
+    },
+    {
+      "path": "catalog/part-015.json",
+      "count": 198
+    },
+    {
+      "path": "catalog/part-016.json",
+      "count": 131
+    },
+    {
+      "path": "catalog/part-017.json",
+      "count": 102
+    },
+    {
+      "path": "catalog/part-018.json",
+      "count": 132
+    },
+    {
+      "path": "catalog/part-019.json",
+      "count": 111
+    },
+    {
+      "path": "catalog/part-020.json",
+      "count": 54
+    },
+    {
+      "path": "catalog/part-021.json",
+      "count": 61
+    },
+    {
+      "path": "catalog/part-022.json",
+      "count": 63
+    },
+    {
+      "path": "catalog/part-023.json",
+      "count": 55
+    },
+    {
+      "path": "catalog/part-024.json",
+      "count": 51
+    },
+    {
+      "path": "catalog/part-025.json",
+      "count": 36
+    },
+    {
+      "path": "catalog/part-026.json",
+      "count": 41
+    },
+    {
+      "path": "catalog/part-027.json",
+      "count": 59
+    },
+    {
+      "path": "catalog/part-028.json",
+      "count": 23
+    },
+    {
+      "path": "catalog/part-029.json",
+      "count": 23
+    },
+    {
+      "path": "catalog/part-030.json",
+      "count": 41
+    },
+    {
+      "path": "catalog/part-031.json",
+      "count": 22
+    },
+    {
+      "path": "catalog/part-032.json",
+      "count": 36
+    },
+    {
+      "path": "catalog/part-033.json",
+      "count": 114
+    },
+    {
+      "path": "catalog/part-034.json",
+      "count": 89
+    },
+    {
+      "path": "catalog/part-035.json",
+      "count": 48
+    },
+    {
+      "path": "catalog/part-036.json",
+      "count": 49
+    },
+    {
+      "path": "catalog/part-037.json",
+      "count": 23
+    },
+    {
+      "path": "catalog/part-038.json",
+      "count": 31
+    }
+  ]
+}

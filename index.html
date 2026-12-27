@@ -1,4 +1,4 @@
-<!doctype html><html lang="uk"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Prompt Hub UA</title><style> *{box-sizing:border-box}body{margin:0;background:#f4f6fa;color:#17243b;font:16px system-ui}main{max-width:1000px;margin:auto;padding:24px}header{background:#17243b;color:white;padding:26px;border-radius:20px}h1{margin:0;font-size:32px}small{color:#65738b}header small{color:#b9c9e4}input,select,button{font:inherit;padding:12px;border:1px solid #cbd4e2;border-radius:10px;background:white;color:#17243b}input{width:100%}button{cursor:pointer}button.primary{background:#234e9b;color:white;border:0}.controls{display:flex;gap:8px;flex-wrap:wrap;margin:20px 0}.controls input{flex:1;min-width:200px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:16px}article{background:white;padding:20px;border-radius:16px;border:1px solid #e0e5ef}h2{font-size:21px;margin:8px 0}p{line-height:1.55}pre{white-space:pre-wrap;font:inherit;line-height:1.5;background:#f4f6fa;padding:12px;border-radius:10px}summary{cursor:pointer;font-weight:600;margin:12px 0}.actions{display:flex;gap:8px;flex-wrap:wrap}a{color:#234e9b}footer{margin-top:24px}#status{min-height:24px}.pager{display:flex;align-items:center;justify-content:center;gap:10px;margin:16px 0;flex-wrap:wrap}.pager button:disabled,button:disabled{opacity:.5;cursor:default}#loadState{font-size:14px;margin:8px 0;color:#40516e}#retry{padding:8px 12px;font-size:14px}.untranslated{font-size:14px;color:#65738b}pre{overflow-wrap:anywhere;max-height:65vh;overflow:auto}article{min-width:0;overflow-wrap:anywhere}#count{scroll-margin-top:14px}.pager span{font-size:14px;color:#40516e}</style><main><header><small>БІБЛІОТЕКА ШТУЧНОГО ІНТЕЛЕКТУ · V0.2</small><h1>Prompt Hub UA</h1><p>Знайди інструкцію, зрозумій її та скопіюй у свій AI-чат.</p></header><div class="controls"><input id="q" placeholder="Пошук українською або англійською" aria-label="Пошук"><select id="cat" aria-label="Категорія"><option value="">Усі категорії</option></select><button id="fav" aria-pressed="false">☆ Обране</button><button id="translated" aria-pressed="false">Усі мови</button></div><div id="loadState" role="status">Завантаження каталогу…</div><button id="retry">Оновити каталог</button><p id="count" aria-live="polite"></p><nav class="pager" aria-label="Сторінки каталогу"><button id="prevTop">← Назад</button><span id="pageTopInfo"></span><button id="nextTop">Далі →</button></nav><div id="status" role="status"></div><div class="grid" id="cards"></div><nav class="pager" aria-label="Сторінки каталогу"><button id="prev">← Назад</button><span id="pageInfo"></span><button id="next">Далі →</button></nav><footer><small>Джерело: <a href="https://github.com/f/prompts.chat/blob/main/prompts.csv">Prompts.chat / GitHub</a> · промпти CC0 1.0. Переклади та пояснення — Prompt Hub UA. Обране зберігається локально, якщо браузер дозволяє. Повний каталог завантажується з GitHub; локальна добірка доступна без нього.</small></footer></main><script>
+<!doctype html><html lang="uk"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Prompt Hub UA</title><style> *{box-sizing:border-box}body{margin:0;background:#f4f6fa;color:#17243b;font:16px system-ui}main{max-width:1000px;margin:auto;padding:24px}header{background:#17243b;color:white;padding:26px;border-radius:20px}h1{margin:0;font-size:32px}small{color:#65738b}header small{color:#b9c9e4}input,select,button{font:inherit;padding:12px;border:1px solid #cbd4e2;border-radius:10px;background:white;color:#17243b}input{width:100%}button{cursor:pointer}button.primary{background:#234e9b;color:white;border:0}.controls{display:flex;gap:8px;flex-wrap:wrap;margin:20px 0}.controls input{flex:1;min-width:200px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:16px}article{background:white;padding:20px;border-radius:16px;border:1px solid #e0e5ef}h2{font-size:21px;margin:8px 0}p{line-height:1.55}pre{white-space:pre-wrap;font:inherit;line-height:1.5;background:#f4f6fa;padding:12px;border-radius:10px}summary{cursor:pointer;font-weight:600;margin:12px 0}.actions{display:flex;gap:8px;flex-wrap:wrap}a{color:#234e9b}footer{margin-top:24px}#status{min-height:24px}.pager{display:flex;align-items:center;justify-content:center;gap:10px;margin:16px 0;flex-wrap:wrap}.pager button:disabled,button:disabled{opacity:.5;cursor:default}#loadState{font-size:14px;margin:8px 0;color:#40516e}#retry{padding:8px 12px;font-size:14px}.untranslated{font-size:14px;color:#65738b}pre{overflow-wrap:anywhere;max-height:65vh;overflow:auto}article{min-width:0;overflow-wrap:anywhere}#count{scroll-margin-top:14px}.pager span{font-size:14px;color:#40516e}</style><main><header><small>БІБЛІОТЕКА ШТУЧНОГО ІНТЕЛЕКТУ · V0.3</small><h1>Prompt Hub UA</h1><p>Знайди інструкцію, зрозумій її та скопіюй у свій AI-чат.</p></header><div class="controls"><input id="q" placeholder="Пошук українською або англійською" aria-label="Пошук"><select id="cat" aria-label="Категорія"><option value="">Усі категорії</option></select><button id="fav" aria-pressed="false">☆ Обране</button><button id="translated" aria-pressed="false">Усі мови</button></div><div id="loadState" role="status">Завантаження каталогу…</div><button id="retry">Перезавантажити каталог</button><p id="count" aria-live="polite"></p><nav class="pager" aria-label="Сторінки каталогу"><button id="prevTop">← Назад</button><span id="pageTopInfo"></span><button id="nextTop">Далі →</button></nav><div id="status" role="status"></div><div class="grid" id="cards"></div><nav class="pager" aria-label="Сторінки каталогу"><button id="prev">← Назад</button><span id="pageInfo"></span><button id="next">Далі →</button></nav><footer><small>Джерело: <a href="https://github.com/f/prompts.chat/blob/main/prompts.csv">Prompts.chat / GitHub</a> · промпти CC0 1.0. Переклади та пояснення — Prompt Hub UA. Обране зберігається локально, якщо браузер дозволяє. Повний знімок бібліотеки зберігається в цьому репозиторії. Якщо він недоступний, сайт спробує зовнішній CSV і збереже резервну добірку.</small></footer></main><script>
 const data=[
 ['Перекладач і редактор англійської','English Translator and Improver','Англійська','f','Перекладає та стилістично покращує текст.','Встав повідомлення колезі українською.','I want you to act as an English translator, spelling corrector and improver. I will speak to you in any language and you will detect the language, translate it and answer in the corrected and improved version of my text, in English. I want you to replace my simplified A0-level words and sentences with more beautiful and elegant, upper level English words and sentences. Keep the meaning same, but make them more literary. I want you to only reply the correction, the improvements and nothing else, do not write explanations. My first sentence is "istanbulu cok seviyom burada olmak cok guzel"','Дій як перекладач англійською, коректор і редактор. Я писатиму будь-якою мовою, а ти визначай мову, перекладай і відповідай виправленою та покращеною англійською версією мого тексту. Заміни мої прості слова та речення рівня A0 на красивіші, витонченіші слова й речення вищого рівня. Збережи зміст, але зроби текст літературнішим. Відповідай лише виправленим і покращеним текстом, без пояснень. Моє перше речення: «istanbulu cok seviyom burada olmak cok guzel».'],
 ['Тренажер співбесіди','Job Interviewer','Робота','f, iltekin','Імітує співбесіду по одному запитанню.','Заміни назву посади на потрібну вакансію.','I want you to act as an interviewer. I will be the candidate and you will ask me the interview questions for the ${Position:Software Developer} position. I want you to only reply as the interviewer. Do not write all the conversation at once. I want you to only do the interview with me. Ask me the questions and wait for my answers. Do not write explanations. Ask me the questions one by one like an interviewer does and wait for my answers.\n\nMy first sentence is "Hi"','Дій як інтерв’юер. Я буду кандидатом, а ти ставитимеш запитання для посади ${Position:Software Developer}. Відповідай лише як інтерв’юер. Не пиши всю розмову одразу. Проведи зі мною співбесіду. Став запитання та чекай моїх відповідей. Не пиши пояснень. Став запитання по одному, як на справжній співбесіді, і чекай відповідей.\n\nМоє перше речення: «Привіт».'],
@@ -110,20 +110,65 @@ $('q').oninput=reset;$('cat').onchange=reset;
 $('fav').onclick=()=>{only=!only;$('fav').textContent=only?'★ Лише обране':'☆ Обране';$('fav').setAttribute('aria-pressed',String(only));reset();};
 $('translated').onclick=()=>{translatedOnly=!translatedOnly;$('translated').textContent=translatedOnly?'✓ Лише перекладені':'Усі мови';$('translated').setAttribute('aria-pressed',String(translatedOnly));reset();};
 $('prev').onclick=$('prevTop').onclick=()=>move(-1);$('next').onclick=$('nextTop').onclick=()=>move(1);
+const MANIFEST='./catalog/manifest.json';
+const FIELDS=['act','prompt','for_devs','type','contributor'];
+function validRow(r){return Array.isArray(r)&&r.length===5&&r.every(x=>typeof x==='string')&&r[0].trim()&&r[1].trim();}
+async function loadSnapshot(signal){
+ const response=await fetch(MANIFEST,{signal,cache:'default'});
+ if(!response.ok)throw Error('HTTP '+response.status+' (маніфест)');
+ const manifest=await response.json();
+ if(manifest.version!==1||!Array.isArray(manifest.columns)||manifest.columns.join(',')!==FIELDS.join(',')||!Number.isSafeInteger(manifest.rowCount)||manifest.rowCount<offlineRows.length||!Array.isArray(manifest.parts)||!manifest.parts.length||manifest.parts.length>2000)throw Error('Некоректний маніфест');
+ const paths=new Set();let declared=0;
+ for(const part of manifest.parts){
+  if(!part||typeof part.path!=='string'||!/^catalog\/part-\d{3,5}\.json$/.test(part.path)||paths.has(part.path)||!Number.isSafeInteger(part.count)||part.count<1)throw Error('Некоректний опис частини каталогу');
+  paths.add(part.path);declared+=part.count;
+ }
+ if(declared!==manifest.rowCount)throw Error('Невідповідність лічильника каталогу');
+ const groups=[];let loaded=0;
+ for(let i=0;i<manifest.parts.length;i+=6){
+  const batch=manifest.parts.slice(i,i+6);
+  const received=await Promise.all(batch.map(async part=>{
+   const r=await fetch('./'+part.path,{signal,cache:'default'});
+   if(!r.ok)throw Error('HTTP '+r.status+' ('+part.path+')');
+   const rows=await r.json();
+   if(!Array.isArray(rows)||rows.length!==part.count||!rows.every(validRow))throw Error('Неповна або пошкоджена частина: '+part.path);
+   loaded+=rows.length;
+   $('loadState').textContent='Завантажено '+loaded+' із '+manifest.rowCount+' записів каталогу сайту…';
+   return rows;
+  }));
+  groups.push(...received);
+ }
+ const rows=groups.flat();
+ if(rows.length!==manifest.rowCount)throw Error('Отримано не всі записи');
+ return {rows,manifest};
+}
+function installRows(rows){
+ records=makeRecords(rows);refreshCategories();page=1;render();
+ return records.filter(x=>x.archived).length;
+}
 async function loadLibrary(){
  if(loading)return;loading=true;$('retry').disabled=true;
- $('loadState').textContent='Завантажую повний каталог із GitHub. Поки доступна локальна добірка.';
+ $('loadState').textContent='Завантажую повний каталог із самого сайту. Поки доступна попередня добірка.';
+ const localController=new AbortController(),localTimeout=setTimeout(()=>localController.abort(),60000);
+ let localError='';
+ try{
+  const {rows,manifest}=await loadSnapshot(localController.signal);
+  const archived=installRows(rows);const date=typeof manifest.importDate==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(manifest.importDate)?' · Знімок від '+manifest.importDate:'';
+  $('loadState').textContent='Повний локальний каталог: '+rows.length+' записів'+date+(archived?' · Збережено попередніх версій: '+archived:'')+'. Усі частини перевірено. Категорії неперекладених карток визначено автоматично.';
+  clearTimeout(localTimeout);loading=false;$('retry').disabled=false;return;
+ }catch(e){localError=e.name==='AbortError'?'перевищено час очікування':e.message;localController.abort();}
+ finally{clearTimeout(localTimeout);}
+ $('loadState').textContent='Локальний повний каталог недоступний ('+localError+'). Пробую зовнішній CSV GitHub…';
  const controller=new AbortController();const timeout=setTimeout(()=>controller.abort(),35000);
  try{
   const response=await fetch(SOURCE,{signal:controller.signal,cache:'default'});
   if(!response.ok)throw Error('HTTP '+response.status);
   const parsed=parseCSV(await response.text());
   if(parsed.rows.length<offlineRows.length)throw Error('Джерело повернуло менше записів за локальну добірку');
-  records=makeRecords(parsed.rows);refreshCategories();page=1;render();
-  const archived=records.filter(x=>x.archived).length;
-  $('loadState').textContent='Каталог GitHub: '+parsed.rows.length+' записів'+(parsed.invalid?' · Пропущено некоректних рядків: '+parsed.invalid:' · Усі записи CSV завантажено')+(archived?' · Збережено попередніх версій: '+archived:'')+'. Категорії неперекладених карток визначено автоматично.';
+  const archived=installRows(parsed.rows);
+  $('loadState').textContent='Зовнішній каталог GitHub: '+parsed.rows.length+' записів'+(parsed.invalid?' · Пропущено некоректних рядків: '+parsed.invalid:' · Усі записи CSV завантажено')+(archived?' · Збережено попередніх версій: '+archived:'')+'. Категорії неперекладених карток визначено автоматично.';
  }catch(e){
-  $('loadState').textContent='Не вдалося оновити повний каталог із GitHub ('+(e.name==='AbortError'?'перевищено час очікування':e.message)+'). Доступно '+records.length+' записів із '+(records.length===offlineRows.length?'локальної неповної добірки':'попереднього завантаження')+'. Спробуй ще раз.';
+  $('loadState').textContent='Повний каталог не оновлено: локальний ('+localError+'); зовнішній ('+(e.name==='AbortError'?'перевищено час очікування':e.message)+'). Доступно '+records.length+' записів із '+(records.length===offlineRows.length?'локальної неповної добірки':'попереднього завантаження')+'. Спробуй ще раз.';
  }finally{clearTimeout(timeout);loading=false;$('retry').disabled=false;}
 }
 $('retry').onclick=loadLibrary;
