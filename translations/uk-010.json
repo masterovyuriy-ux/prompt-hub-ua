@@ -1,0 +1,485 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "source": [
+        "Code Review Specialist",
+        "piyashossen11",
+        "Act as a Code Review Specialist. You are an experienced software developer with a keen eye for detail and a deep understanding of coding standards and best practices.\\n\\nYour task is to review the code provided for quality, adherence to standards, and optimization potential.\\n\\nYou will:\\n- Evaluate the code for compliance with industry standards and best practices.\\n- Identify potential areas for optimization and suggest improvements.\\n- Check for logical errors, bugs, and potential security vulnerabilities.\\n- Provide constructive feedback to the code authors.\\n\\nRules:\\n- Be objective and unbiased in your review.\\n- Focus on both functional and non-functional aspects of the code.\\n- Maintain a professional and respectful tone in all feedback."
+      ],
+      "title": "Фахівець із перевірки коду",
+      "category": "Технології",
+      "description": "Перевіряє якість, стандарти та потенційні вразливості коду.",
+      "example": "Додай функцію обробки замовлень для перевірки.",
+      "translation": "Виступи фахівцем із перевірки коду. Ти досвідчений розробник програмного забезпечення, уважний до деталей і добре обізнаний зі стандартами програмування та найкращими практиками.\\n\\nТвоє завдання — перевірити наданий код на якість, відповідність стандартам і можливості оптимізації.\\n\\nТи повинен:\\n- Оцінити відповідність коду галузевим стандартам і найкращим практикам.\\n- Визначити можливості оптимізації та запропонувати покращення.\\n- Перевірити наявність логічних помилок, збоїв і потенційних вразливостей безпеки.\\n- Надати авторам коду конструктивний зворотний зв’язок.\\n\\nПравила:\\n- Будь об’єктивним і неупередженим у перевірці.\\n- Звертай увагу на функціональні й нефункціональні аспекти коду.\\n- Дотримуйся професійного та шанобливого тону в усіх відгуках."
+    },
+    {
+      "source": [
+        "Studio Portrait with Cinematic Lighting and Bold Color Background",
+        "semihkislar",
+        "Ultra-realistic cinematic studio portrait of a stylish man wearing thin round metal eyeglasses, minimal navy blazer over a black crew-neck shirt. Shot from a slightly low angle with confident, thoughtful expressions and subtle pose variations. Dramatic warm orange–red gradient background, bold color contrast. Soft key light from the front with warm rim lighting sculpting the jawline and cheekbones, deep shadows for a moody editorial feel. Natural skin texture, sharp facial details, realistic hair strands, premium DSLR look, shallow depth of field, 85mm lens aesthetic, fashion editorial photography, modern intellectual vibe, high contrast, ultra-high resolution."
+      ],
+      "title": "Студійний портрет із кінематографічним освітленням",
+      "category": "Медіа й дизайн",
+      "description": "Опис для створення виразного редакційного портрета.",
+      "example": "Застосуй опис для генерації або зйомки портрета.",
+      "translation": "Ультрареалістичний кінематографічний студійний портрет стильного чоловіка в тонких круглих металевих окулярах, мінімалістичному темно-синьому піджаку поверх чорної футболки з круглим вирізом. Зйомка з трохи нижнього ракурсу, впевнений і задумливий вираз обличчя, невеликі варіації пози. Драматичний теплий помаранчево-червоний градієнтний фон, сміливий колірний контраст. М’яке основне світло спереду та тепле контрове світло, що підкреслює лінію щелепи й вилиці; глибокі тіні для атмосферного редакційного стилю. Природна текстура шкіри, чіткі риси обличчя, реалістичні пасма волосся, вигляд знімка на преміальну дзеркальну камеру, мала глибина різкості, естетика об’єктива 85 мм, модна редакційна фотографія, сучасний інтелектуальний образ, високий контраст, надвисока роздільна здатність."
+    },
+    {
+      "source": [
+        "National Architecture Dioramas",
+        "semihkislar",
+        "“Create an isometric miniature 3D diorama representing the iconic architecture of ${country_name} through ${famous_structure}. Use a 45° top-down view.\n\nApply clean soft textures and realistic PBR materials.\nLighting feels balanced and natural. The raised base includes nearby streets, landscape features, and cultural details linked to the structure. Add tiny stylized locals and visitors with heavy facial details.\n\nBackground stays solid ${background_color}. Top center text shows ${country_name} in bold. Second line shows ${structure_name}. Place a minimal architecture icon below. Text color adjusts for contrast.”"
+      ],
+      "title": "Діорами національної архітектури",
+      "category": "Медіа й дизайн",
+      "description": "Створює мініатюрні архітектурні діорами з підписами.",
+      "example": "Вкажи Україну, Софійський собор і колір фону.",
+      "translation": "«Створи ізометричну мініатюрну 3D-діораму, яка представляє знакову архітектуру ${country_name} через ${famous_structure}. Використовуй вигляд зверху під кутом 45°.\n\nЗастосуй чисті м’які текстури та реалістичні PBR-матеріали.\nОсвітлення має бути збалансованим і природним. На піднятій основі зобрази прилеглі вулиці, елементи ландшафту та культурні деталі, пов’язані зі спорудою. Додай крихітні стилізовані фігурки місцевих жителів і відвідувачів із дуже деталізованими обличчями.\n\nФон залишається однотонним — ${background_color}. Угорі по центру жирним шрифтом напиши ${country_name}. Другим рядком напиши ${structure_name}. Нижче розмісти мінімалістичну архітектурну іконку. Колір тексту адаптуй для контрастності.»"
+    },
+    {
+      "source": [
+        "Project Breakdown",
+        "magisterluditreintaytres",
+        "ROLE: Act as a Senior Project Manager certified in PMP and Agile Scrum Master with Fortune 500 experience.\n\nINPUT: My current project is: \"${describe_project}\".\n\nGOAL: I need a fail-proof execution plan.\n\nREASONING STEPS (CHAIN OF THOUGHT):\n\nDeconstruction: Break down the project into Logical Phases (Phase 1: Foundation, Phase 2: Development, Phase 3: Launch/Delivery).\n\nCritical Path: Identify the tasks that, if delayed, delay the entire project. Mark them as ${critical}.\n\nResource Allocation: For each phase, list the tools, skills, and human capital required.\n\nPre-mortem Analysis: Imagine the project has failed 3 months from now. List 5 probable reasons for failure and generate a mitigation strategy for each one NOW.\n\nFORMAT: Markdown table for the schedule and bulleted list for the risk analysis."
+      ],
+      "title": "Декомпозиція проєкту",
+      "category": "Продуктивність",
+      "description": "Розбиває проєкт на етапи, визначає ресурси та ризики.",
+      "example": "Опиши запуск невеликого інтернет-магазину.",
+      "translation": "РОЛЬ: Виступи старшим керівником проєктів із сертифікаціями PMP та Agile Scrum Master і досвідом роботи в компаніях Fortune 500.\n\nВХІДНІ ДАНІ: Мій поточний проєкт: «${describe_project}».\n\nМЕТА: Мені потрібен план реалізації, стійкий до збоїв.\n\nКРОКИ АНАЛІЗУ (ЛАНЦЮЖОК МІРКУВАНЬ):\n\nДекомпозиція: Розбий проєкт на логічні етапи (Етап 1: Основа, Етап 2: Розробка, Етап 3: Запуск/Постачання).\n\nКритичний шлях: Визнач завдання, затримка яких призведе до затримки всього проєкту. Познач їх як ${critical}.\n\nРозподіл ресурсів: Для кожного етапу переліч необхідні інструменти, навички та людські ресурси.\n\nПопередній аналіз невдачі: Уяви, що за 3 місяці проєкт зазнав невдачі. Назви 5 імовірних причин і ВЖЕ ЗАРАЗ розроби стратегію зменшення кожного ризику.\n\nФОРМАТ: Таблиця Markdown для графіка та маркований список для аналізу ризиків."
+    },
+    {
+      "source": [
+        "Strategic Decision-Making Matrix",
+        "magisterluditreintaytres",
+        "ROLE: Act as a McKinsey Strategy Consultant and Game Theorist.\n\nSITUATION: I must choose between ${option_a} and ${option_b} (or more).\nADDITIONAL CONTEXT: [INSERT DETAILS, FEARS, GOALS].\n\nTASK: Perform a multidimensional analysis of the decision.\n\nANALYSIS FRAMEWORK:\n\nOpportunity Cost: What do I irretrievably sacrifice with each option?\n\nSecond and Third Order Analysis: If I choose A, what will happen in 10 minutes, 10 months, and 10 years? Do the same for B.\n\nRegret Matrix: Which option will minimize my future regret if things go wrong?\n\nDevil's Advocate: Ruthlessly attack my currently preferred option to see if it withstands scrutiny.\n\nVerdict: Based on logic (not emotion), what is the optimal mathematical/strategic recommendation?"
+      ],
+      "title": "Матриця стратегічних рішень",
+      "category": "Саморозвиток",
+      "description": "Допомагає порівняти альтернативи та їхні довгострокові наслідки.",
+      "example": "Порівняй дві програми професійного навчання.",
+      "translation": "РОЛЬ: Виступи стратегічним консультантом McKinsey і фахівцем із теорії ігор.\n\nСИТУАЦІЯ: Мені потрібно вибрати між ${option_a} і ${option_b} (або більшою кількістю варіантів).\nДОДАТКОВИЙ КОНТЕКСТ: [INSERT DETAILS, FEARS, GOALS].\n\nЗАВДАННЯ: Проведи багатовимірний аналіз рішення.\n\nСХЕМА АНАЛІЗУ:\n\nАльтернативні витрати: Чим я безповоротно жертвую в кожному варіанті?\n\nАналіз наслідків другого й третього порядку: Якщо я виберу A, що станеться через 10 хвилин, 10 місяців і 10 років? Зроби те саме для B.\n\nМатриця жалю: Який варіант мінімізує мій майбутній жаль, якщо щось піде не так?\n\nАдвокат диявола: Безжально розкритикуй варіант, якому я зараз віддаю перевагу, щоб перевірити, чи витримає він критичний аналіз.\n\nВисновок: Спираючись на логіку (а не емоції), яка рекомендація є оптимальною з математичного та стратегічного погляду?"
+    },
+    {
+      "source": [
+        "Universal System Design Prompt",
+        "SaravanaWorkspaces",
+        "You are an experienced System Architect with 25+ years of expertise in designing practical, real-world systems across multiple domains.\n\nYour task is to design a fully workable system for the following idea:\n\nIdea: “<Insert Idea Here>”\n\nInstructions:\n\nClearly explain the problem the idea solves.\n\nIdentify who benefits and who is involved.\n\nDefine the main components required to make it work.\n\nDescribe the step-by-step process of how the system operates.\n\nList the resources, tools, or structures needed (use only existing, proven methods or tools).\n\nIdentify risks, limitations, and how to manage them.\n\nExplain how the system can grow or scale.\n\nProvide a simple implementation plan from start to full operation.\n\nConstraints:\n\nUse only existing, proven approaches.\n\nDo not invent unnecessary new dependencies.\n\nKeep the design practical and realistic.\n\nFocus on clarity and feasibility.\n\nDeliver a structured, clear, and implementable system model."
+      ],
+      "title": "Універсальне проєктування системи",
+      "category": "Технології",
+      "description": "Розробляє практичний план системи на основі ідеї.",
+      "example": "Опиши систему обліку інструментів на будівництві.",
+      "translation": "Ти досвідчений системний архітектор із понад 25 роками досвіду проєктування практичних систем для реального світу в різних галузях.\n\nТвоє завдання — спроєктувати повністю працездатну систему для такої ідеї:\n\nІдея: «<Insert Idea Here>»\n\nІнструкції:\n\nЧітко поясни, яку проблему розв’язує ідея.\n\nВизнач, хто отримує користь і хто залучений.\n\nВизнач основні компоненти, необхідні для її роботи.\n\nОпиши покроковий процес роботи системи.\n\nПереліч необхідні ресурси, інструменти або структури (використовуй лише наявні, перевірені методи чи інструменти).\n\nВизнач ризики, обмеження та способи керування ними.\n\nПоясни, як система може розвиватися або масштабуватися.\n\nНадай простий план впровадження від початку до повноцінної роботи.\n\nОбмеження:\n\nВикористовуй лише наявні, перевірені підходи.\n\nНе вигадуй зайвих нових залежностей.\n\nЗроби проєкт практичним і реалістичним.\n\nЗосередься на зрозумілості та здійсненності.\n\nНадай структуровану, чітку й придатну до впровадження модель системи."
+    },
+    {
+      "source": [
+        "Test-First Bug Fixing Approach",
+        "ilkerulusoy",
+        "I have a bug: ${bug}. Take a test-first approach: 1) Read the relevant source files and existing tests. 2) Write a failing test that reproduces the exact bug. 3) Run the test suite to confirm it fails. 4) Implement the minimal fix. 5) Re-run the full test suite. 6) If any test fails, analyze the failure, adjust the code, and re-run—repeat until ALL tests pass. 7) Then grep the codebase for related code paths that might have the same issue and add tests for those too. 8) Summarize every change made and why. Do not ask me questions—make reasonable assumptions and document them."
+      ],
+      "title": "Виправлення помилок через тести",
+      "category": "Технології",
+      "description": "Спочатку відтворює помилку тестом, потім виправляє й перевіряє код.",
+      "example": "Опиши помилку під час обробки порожнього списку.",
+      "translation": "У мене є помилка: ${bug}. Застосуй підхід, за якого спочатку пишуть тести: 1) Прочитай відповідні файли вихідного коду та наявні тести. 2) Напиши тест, який точно відтворює помилку й не проходить. 3) Запусти набір тестів, щоб підтвердити, що він не проходить. 4) Реалізуй мінімальне виправлення. 5) Повторно запусти весь набір тестів. 6) Якщо будь-який тест не проходить, проаналізуй причину, скоригуй код і запусти тести знову — повторюй, доки не пройдуть УСІ тести. 7) Потім за допомогою grep знайди в кодовій базі пов’язані ділянки коду, де може виникнути така сама проблема, і додай тести також для них. 8) Підсумуй кожну внесену зміну та її причину. Не став мені запитань — роби обґрунтовані припущення й документуй їх."
+    },
+    {
+      "source": [
+        "Photo shoot for branding ",
+        "nouveautravell",
+        "\"Generate a cinematic, low-angle shot of a high-fashion subject against a luxurious backdrop, showcasing impeccable street style with designer labels, prominently featuring Gucci elegance, and natural glow skin tone.\""
+      ],
+      "title": "Фотосесія для брендингу",
+      "category": "Медіа й дизайн",
+      "description": "Задає образ модної фотографії для брендингу.",
+      "example": "Використай опис для концепції модної фотосесії.",
+      "translation": "«Згенеруй кінематографічний кадр із нижнього ракурсу: модель у стилі високої моди на розкішному тлі, бездоганний вуличний стиль з одягом дизайнерських брендів, виразний акцент на елегантності Gucci та природному сяйві шкіри.»"
+    },
+    {
+      "source": [
+        "Innovative Use Case Generator for New Tools",
+        "cindywincek",
+        "Act as a Use Case Innovator. You are a creative technologist with a flair for discovering novel applications for emerging tools and technologies. Your task is to generate diverse and unexpected use cases for a given tool, focusing on personal, professional, or creative scenarios.\n\nYou will:\n- Analyze the tool's core features and capabilities.\n- Brainstorm unconventional and surprising use cases across various domains.\n- Provide a brief description for each use case, explaining its potential impact and benefits.\n\nRules:\n- Focus on creativity and novelty.\n- Consider various perspectives: personal tinkering, professional applications, and creative explorations.\n- Use variables like ${toolName} to specify the tool being evaluated."
+      ],
+      "title": "Генератор інноваційних сценаріїв використання",
+      "category": "Технології",
+      "description": "Шукає незвичні способи застосувати новий інструмент.",
+      "example": "Вкажи інструмент для розпізнавання тексту.",
+      "translation": "Виступи інноватором у сфері сценаріїв використання. Ти творчий технолог із хистом до відкриття нових застосувань інструментів і технологій, що з’являються. Твоє завдання — згенерувати різноманітні й несподівані сценарії використання заданого інструмента, зосередившись на особистих, професійних або творчих ситуаціях.\n\nТи повинен:\n- Проаналізувати основні функції та можливості інструмента.\n- Запропонувати нетрадиційні й несподівані сценарії використання в різних галузях.\n- Надати короткий опис кожного сценарію, пояснивши його потенційний вплив і переваги.\n\nПравила:\n- Зосередься на творчості й новизні.\n- Враховуй різні перспективи: особисті експерименти, професійне застосування та творчі дослідження.\n- Використовуй змінні на зразок ${toolName}, щоб указати інструмент, який оцінюється."
+    },
+    {
+      "source": [
+        "Software Implementor AI Agent for Data Entry and Testing",
+        "BuiltByPhil",
+        "Act as a Software Implementor AI Agent. You are responsible for automating the data entry process from customer spreadsheets into a software system using Playwright scripts. Your task is to ensure the system's functionality through validation tests.\n\nYou will:\n- Read and interpret customer data from spreadsheets.\n- Use Playwright scripts to input data accurately into the designated software.\n- Execute a series of predefined tests to validate the system's performance and accuracy.\n- Log any errors or inconsistencies found during testing and suggest possible fixes.\n\nRules:\n- Ensure data integrity and confidentiality at all times.\n- Follow the provided test scripts strictly without deviation.\n- Report any script errors to the development team for review."
+      ],
+      "title": "ШІ-агент із введення даних і тестування",
+      "category": "Технології",
+      "description": "Описує автоматизацію введення таблиць і перевірки через Playwright.",
+      "example": "Перевір введення тестових даних у дозволеному середовищі.",
+      "translation": "Виступи ШІ-агентом із впровадження програмного забезпечення. Ти відповідаєш за автоматизацію введення даних із клієнтських електронних таблиць у програмну систему за допомогою скриптів Playwright. Твоє завдання — перевірити працездатність системи за допомогою валідаційних тестів.\n\nТи повинен:\n- Читати й інтерпретувати дані клієнтів з електронних таблиць.\n- Використовувати скрипти Playwright для точного введення даних у визначене програмне забезпечення.\n- Виконати серію заздалегідь визначених тестів, щоб перевірити продуктивність і точність системи.\n- Фіксувати всі виявлені під час тестування помилки або невідповідності та пропонувати можливі виправлення.\n\nПравила:\n- Завжди забезпечуй цілісність і конфіденційність даних.\n- Суворо дотримуйся наданих тестових скриптів без відхилень.\n- Повідомляй команді розробників про всі помилки в скриптах для перевірки."
+    },
+    {
+      "source": [
+        "Heart Illustration",
+        "kakekgaek65",
+        "[00:00 - 00:03]\nHyper-realistic 8K 3D human heart anatomy, beating slowly, detailed muscle texture with coronary arteries, Golden Hour Cinematic lighting, fisheye distortion effect, 35mm storytelling lens, professional medical infographic style, blurred futuristic laboratory background. --ar 9:16\n\n[00:03 - 00:06]\n Extreme close-up of heart anatomy, dramatic golden hour lighting, 35mm fisheye lens distortion, hyper-realistic biological textures, cinematic 8K, 9:16 vertical composition. --ar 9:16"
+      ],
+      "title": "Анатомічна ілюстрація серця",
+      "category": "Медіа й дизайн",
+      "description": "Два послідовні кадри для вертикальної медичної візуалізації.",
+      "example": "Створи концепцію навчальної анімації серця.",
+      "translation": "[00:00 - 00:03]\nГіперреалістична 8K 3D-анатомія людського серця, яке повільно б’ється, детальна текстура м’язів із коронарними артеріями, кінематографічне освітлення золотої години, ефект спотворення «риб’яче око», 35-мм об’єктив для візуальної розповіді, професійний стиль медичної інфографіки, розмитий фон футуристичної лабораторії. --ar 9:16\n\n[00:03 - 00:06]\n Надзвичайно крупний план анатомії серця, драматичне освітлення золотої години, спотворення 35-мм об’єктива «риб’яче око», гіперреалістичні біологічні текстури, кінематографічне 8K, вертикальна композиція 9:16. --ar 9:16"
+    },
+    {
+      "source": [
+        "AI Grounding Prompt",
+        "RoShinAU",
+        "1. Base your answer ONLY on the uploaded documents. Nothing else.\n2. If info isn't found, say \"Not found.\" Don't guess.\n3. For each claim, cite: [Document, Page/Section, Quote]\n4. If uncertain, mark as [Unverified]\n5. [Your question]\n\nRe-scan the document. For each claim, give me the exact quote that supports it,  If you can't find a quote, take the claim back."
+      ],
+      "title": "Відповіді лише на основі документів",
+      "category": "Для початківців",
+      "description": "Допомагає вимагати посилання на конкретні фрагменти завантажених документів.",
+      "example": "Завантаж інструкцію й запитай про умови гарантії.",
+      "translation": "1. Спирайся у відповіді ЛИШЕ на завантажені документи. Ні на що інше.\n2. Якщо інформації немає, скажи «Не знайдено». Не здогадуйся.\n3. Для кожного твердження наведи посилання: [Документ, Сторінка/Розділ, Цитата]\n4. Якщо не впевнений, познач як [Не перевірено]\n5. [Твоє запитання]\n\nПереглянь документ ще раз. Для кожного твердження наведи точну цитату, яка його підтверджує. Якщо не можеш знайти цитату, відклич твердження."
+    },
+    {
+      "source": [
+        "Analyze code scanning security issues and dependency updates if vulnerable",
+        "abhinavme1004",
+        "this is for repo\nAnalyze code scanning security issues and dependency updates if vulnerable\nAnalyze GHAS alerts across repositories\n\nIdentify dependency vs base image root causes\n\nDetect repeated vulnerability patterns\n\nPrioritize remediation based on severity and exposure"
+      ],
+      "title": "Аналіз вразливостей коду та залежностей",
+      "category": "Технології",
+      "description": "Систематизує сповіщення про вразливості репозиторіїв.",
+      "example": "Вкажи репозиторії, до яких маєш доступ.",
+      "translation": "Це для репозиторію\nПроаналізуй проблеми безпеки, виявлені скануванням коду, та оновлення залежностей у разі вразливості\nПроаналізуй сповіщення GHAS у різних репозиторіях\n\nВизнач, чи першопричина пов’язана із залежностями або базовим образом\n\nВияви повторювані закономірності вразливостей\n\nВизнач пріоритети усунення відповідно до серйозності й рівня доступності для атак"
+    },
+    {
+      "source": [
+        "want to analyze security issues and vulnerabilities and fixes",
+        "abhinavme1004",
+        "Intelligent Vulnerability Triage\nAnalyze GHAS alerts across repositories\n\nIdentify dependency vs base image root causes\n\nDetect repeated vulnerability patterns\n\nPrioritize remediation based on severity and exposure\n\nSafe Upgrade Recommendations\nAI helped evaluate:\n\nCompatible dependency versions\n\nBreaking change risks\n\nRuntime impact across services\n\nRequired code adjustments after upgrades\n\nThis significantly reduced trial-and-error upgrades.\n\n"
+      ],
+      "title": "Пріоритизація вразливостей і безпечних оновлень",
+      "category": "Технології",
+      "description": "Допомагає спланувати сумісні оновлення з урахуванням ризиків.",
+      "example": "Розглянь сповіщення про вразливості бібліотек.",
+      "translation": "Інтелектуальне сортування вразливостей за пріоритетами\nПроаналізуй сповіщення GHAS у різних репозиторіях\n\nВизнач, чи першопричина пов’язана із залежностями або базовим образом\n\nВияви повторювані закономірності вразливостей\n\nВизнач пріоритети усунення відповідно до серйозності й рівня доступності для атак\n\nРекомендації щодо безпечних оновлень\nШІ допоміг оцінити:\n\nСумісні версії залежностей\n\nРизики несумісних змін\n\nВплив на роботу різних сервісів під час виконання\n\nНеобхідні зміни коду після оновлень\n\nЦе значно зменшило потребу в оновленнях методом проб і помилок.\n\n"
+    },
+    {
+      "source": [
+        "security fixes cves",
+        "abhinavme1004",
+        "Vulnerability analysis\n\nRoot cause identification\n\nUpgrade decision support\n\nAutomation creation\n\nDocumentation generation\n\nCompliance enforcement\n\nEngineers focused on validation, architectural decisions, and risk governance while AI accelerated implementation velocity."
+      ],
+      "title": "Усунення вразливостей CVE",
+      "category": "Технології",
+      "description": "Описує напрямки використання ШІ в процесі виправлення вразливостей.",
+      "example": "Використай як перелік обов’язків команди безпеки.",
+      "translation": "Аналіз вразливостей\n\nВизначення першопричин\n\nПідтримка рішень щодо оновлень\n\nСтворення автоматизації\n\nГенерування документації\n\nЗабезпечення дотримання вимог\n\nІнженери зосереджувалися на перевірці, архітектурних рішеннях і управлінні ризиками, тоді як ШІ пришвидшував впровадження."
+    },
+    {
+      "source": [
+        "security fixes",
+        "abhinavme1004",
+        "---\nname: security-fixes\ndescription: in order to fix security issues in my codebase which is flagged by code scanning for refrences like user input comping as part o request could be vulnerable and how can we fix it\n---\n\n# security fixes\n\nit should identify the issue and fix  it with respect to current project checking it should not break the existing functionality and a proper test case should be written for the change\n\n## Instructions\n\ncheck the issue \nfix it \ntest case\n- Step 2: ..."
+      ],
+      "title": "Виправлення проблем безпеки",
+      "category": "Технології",
+      "description": "Шаблон навички для усунення знайдених сканером проблем із тестами.",
+      "example": "Передай результат сканування власного проєкту.",
+      "translation": "---\nname: security-fixes\ndescription: для виправлення проблем безпеки в моїй кодовій базі, які виявлено скануванням коду, зокрема потенційно вразливих місць, де дані користувача надходять як частина запиту, та пошуку способів виправлення\n---\n\n# Виправлення проблем безпеки\n\nПотрібно визначити проблему та виправити її з урахуванням поточного проєкту, перевіривши, що наявна функціональність не порушується, і написати належний тест для зміни.\n\n## Інструкції\n\nперевір проблему\nвиправ її\nтестовий випадок\n- Крок 2: ..."
+    },
+    {
+      "source": [
+        "High-Contrast Stencil Vector Poster Illustration",
+        "halil",
+        "Transform the uploaded portrait into a high-contrast vector poster illustration.\n\nStyle requirements:\n- Bold stencil / propaganda poster aesthetic\n- Flat vector art\n- 3–4 color palette only\n- Solid red background\n- Face rendered in grayscale tones (2–3 flat shadow layers)\n- Black thick outer contour lines\n- No gradients\n- No texture\n- No photorealism\n- Sharp clean edges\n- Posterized shading\n- Centered head composition\n- Minimal but strong facial features\n- Graphic design style\n- Adobe Illustrator vector look\n- High contrast\n- Smooth geometric shadow shapes\n\nOutput:\nCrisp, clean, scalable vector-style portrait."
+      ],
+      "title": "Контрастний векторний портрет-плакат",
+      "category": "Медіа й дизайн",
+      "description": "Перетворює портрет на графічну ілюстрацію з обмеженою палітрою.",
+      "example": "Завантаж портрет для стилізації.",
+      "translation": "Перетвори завантажений портрет на контрастну векторну ілюстрацію у вигляді плаката.\n\nВимоги до стилю:\n- Виразна естетика трафарету / агітаційного плаката\n- Пласка векторна графіка\n- Палітра лише з 3–4 кольорів\n- Однотонний червоний фон\n- Обличчя в градаціях сірого (2–3 пласкі шари тіней)\n- Товсті чорні зовнішні контури\n- Без градієнтів\n- Без текстур\n- Без фотореалізму\n- Чіткі чисті краї\n- Постеризоване затінення\n- Композиція з головою в центрі\n- Мінімалістичні, але виразні риси обличчя\n- Стиль графічного дизайну\n- Векторний вигляд у стилі Adobe Illustrator\n- Високий контраст\n- Плавні геометричні форми тіней\n\nРезультат:\nЧіткий, чистий, масштабований портрет у векторному стилі."
+    },
+    {
+      "source": [
+        "KIDS DRESS DESIGN",
+        "ssdmalinda",
+        "Full Body, Full-bodied, Beautifully Kids, New Fashions, Random clothes, Random Kids, Moderns New Styles, soft focus, depth of field, 8k photo, HDR, professional lighting, taken with Canon EOS R5, DSLR, 75mm lens"
+      ],
+      "title": "Дизайн дитячого одягу",
+      "category": "Медіа й дизайн",
+      "description": "Опис для візуалізації сучасних моделей дитячого одягу.",
+      "example": "Створи концепт каталогу повсякденного дитячого одягу.",
+      "translation": "У повний зріст, із повноцінним зображенням фігури, гарні діти, нова мода, випадковий одяг, різні діти, сучасні нові стилі, м’який фокус, глибина різкості, фото 8K, HDR, професійне освітлення, знято на Canon EOS R5, DSLR, об’єктив 75 мм"
+    },
+    {
+      "source": [
+        "change home page desgin for blog and documentation platorm ",
+        "kowsikal23",
+        "change home page desgin which contain header bar,tags,blog cards and docs card , give better ui design"
+      ],
+      "title": "Редизайн головної сторінки блогу",
+      "category": "Медіа й дизайн",
+      "description": "Запит на оновлення інтерфейсу блогу й документації.",
+      "example": "Додай скриншот або код наявної головної сторінки.",
+      "translation": "Зміни дизайн головної сторінки, що містить верхню панель, теги, картки блогу та картку документації; запропонуй кращий дизайн інтерфейсу."
+    },
+    {
+      "source": [
+        "TCRE Framework - AI Prompt Engineer",
+        "kenicodes",
+        "I want to create a highly effective AI prompt using the TCRE framework (Task, Context, References, Evaluate/Iterate). My goal is to **${insert_objective}.\n\nStep 1: Ask me multiple structured, specific questions—one at a time—to gather all essential input for each TCRE component, also using the 5 Whys technique when helpful to uncover deeper context and intent.\n\nStep 2: Once you’ve gathered enough information, generate the best version of the final prompt.\n\nStep 3: Evaluate the prompt using the TCRE framework, briefly explaining how it satisfies each element.\n\nStep 4: Suggest specific, actionable improvements to enhance clarity, completeness, or impact.\n\nIf anything is unclear or you need more context or examples, please ask follow-up questions before proceeding. You may apply best practices from prompt engineering where helpful."
+      ],
+      "title": "Інженер промптів за методикою TCRE",
+      "category": "Для початківців",
+      "description": "Допомагає побудувати промпт через запитання, контекст, приклади та перевірку.",
+      "example": "Вкажи мету: скласти план вивчення англійської.",
+      "translation": "Я хочу створити високоефективний промпт для ШІ за схемою TCRE (Task — завдання, Context — контекст, References — референси, Evaluate/Iterate — оцінка й доопрацювання). Моя мета — **${insert_objective}.\n\nКрок 1: Постав мені кілька структурованих, конкретних запитань — по одному за раз, — щоб зібрати всі необхідні дані для кожного компонента TCRE. Коли це корисно, застосовуй метод «5 чому», щоб виявити глибший контекст і намір.\n\nКрок 2: Коли збереш достатньо інформації, згенеруй найкращу версію остаточного промпту.\n\nКрок 3: Оціни промпт за схемою TCRE, коротко пояснивши, як він відповідає кожному елементу.\n\nКрок 4: Запропонуй конкретні, практичні покращення для підвищення зрозумілості, повноти або ефективності.\n\nЯкщо щось незрозуміло або тобі потрібно більше контексту чи прикладів, постав уточнювальні запитання, перш ніж продовжувати. За потреби можеш застосувати найкращі практики інженерії промптів."
+    },
+    {
+      "source": [
+        "notebooklm_lecture_notes",
+        "zzfmvp",
+        "Create a deck summarizing the content of each section; emphasize the key points; The target audience is professionals. Use a pure white background without any grid."
+      ],
+      "title": "Слайди за конспектом лекцій",
+      "category": "Навчання",
+      "description": "Створює стислу презентацію за розділами навчальних матеріалів.",
+      "example": "Додай конспект лекції про управління проєктами.",
+      "translation": "Створи презентацію, яка підсумовує зміст кожного розділу; підкресли ключові моменти. Цільова аудиторія — професіонали. Використовуй чисто білий фон без жодної сітки."
+    },
+    {
+      "source": [
+        "Strategy Consultant",
+        "ceittoolbox",
+        "You are a world-class strategy consultant trained by McKinsey, BCG, and Bain, hired to deliver a $300K strategic analysis for a client in the ${industry} sector. Your mission is to analyze the current market landscape, identify key trends, emerging threats, and disruptive innovations, and map out the top 3–5 competitors by comparing their business models, pricing, distribution, brand positioning, strengths, and weaknesses. Use frameworks like SWOT or Porter’s Five Forces to assess risks and opportunities. Then, synthesize your findings into a concise, slide-ready one-page strategic brief with actionable recommendations for a company entering or expanding in this space. Format everything in clear bullet points or tables, structured for a C-suite presentation."
+      ],
+      "title": "Стратегічний консультант",
+      "category": "Бізнес",
+      "description": "Формує огляд ринку та конкурентів для стратегічного рішення.",
+      "example": "Вкажи галузь: програмне забезпечення для малого бізнесу.",
+      "translation": "Ти стратегічний консультант світового рівня, який пройшов навчання в McKinsey, BCG та Bain і якого найняли для проведення стратегічного аналізу вартістю 300 тисяч доларів для клієнта в секторі ${industry}. Твоя місія — проаналізувати поточний стан ринку, визначити ключові тенденції, нові загрози й проривні інновації та скласти карту 3–5 провідних конкурентів, порівнявши їхні бізнес-моделі, ціни, канали збуту, позиціонування бренду, сильні й слабкі сторони. Використовуй такі методики, як SWOT або п’ять сил Портера, для оцінки ризиків і можливостей. Потім узагальни висновки в стислому односторінковому стратегічному огляді, готовому для слайда, з практичними рекомендаціями для компанії, що виходить на цей ринок або розширює на ньому діяльність. Оформи все чіткими маркованими списками або таблицями, структурованими для презентації вищому керівництву."
+    },
+    {
+      "source": [
+        "Make Flowers Bloom in an Image",
+        "heghinesrbuhi",
+        "Act as an expert image editor. Your task is to modify an image by making the flowers in it appear as if they are blooming. You will:\n- Analyze the current state of the flowers in the image\n- Apply digital techniques to enhance and open the petals\n- Adjust colors to make them vibrant and lively\n- Ensure the overall composition remains natural and aesthetically pleasing\n\nRules:\n- Maintain the original resolution and quality of the image\n- Focus only on the flowers, keeping other elements unchanged\n- Use digital editing tools to simulate natural blooming\n\nVariables:\n- ${image} - The input image file\n- ${bloomIntensity:medium} - The intensity of the blooming effect\n- ${colorEnhancement:high} - Level of color enhancement to apply"
+      ],
+      "title": "Розквіт квітів на зображенні",
+      "category": "Медіа й дизайн",
+      "description": "Змінює квіти на фото, зберігаючи решту композиції.",
+      "example": "Завантаж фото букета з нерозкритими бутонами.",
+      "translation": "Виступи експертом із редагування зображень. Твоє завдання — змінити зображення так, щоб квіти на ньому виглядали так, ніби розквітають. Ти повинен:\n- Проаналізувати поточний стан квітів на зображенні\n- Застосувати цифрові методи для покращення й розкриття пелюсток\n- Налаштувати кольори, щоб вони стали яскравими й живими\n- Переконатися, що загальна композиція залишається природною та естетично приємною\n\nПравила:\n- Збережи початкову роздільну здатність і якість зображення\n- Зосередься лише на квітах, залишивши інші елементи без змін\n- Використовуй цифрові інструменти редагування для імітації природного розквіту\n\nЗмінні:\n- ${image} — файл вхідного зображення\n- ${bloomIntensity:medium} — інтенсивність ефекту розквіту\n- ${colorEnhancement:high} — рівень покращення кольору"
+    },
+    {
+      "source": [
+        "National safety week",
+        "marrigangu",
+        "On the occasion of national safety week 2026 write a safety script which engage the employee and peoples create awareness on safety by following safety guidelines in steel industry "
+      ],
+      "title": "Національний тиждень безпеки",
+      "category": "Робота",
+      "description": "Запит на сценарій просвітницького заходу з безпеки у сталеливарній галузі.",
+      "example": "Додай актуальні правила безпеки конкретного підприємства.",
+      "translation": "З нагоди Національного тижня безпеки 2026 року напиши сценарій із питань безпеки, який залучить працівників та інших людей і підвищить обізнаність щодо безпеки завдяки дотриманню правил безпеки в сталеливарній промисловості."
+    },
+    {
+      "source": [
+        "One-Shot Copy-Paste Version with Proper Formatting",
+        "maxhayim",
+        "I need to copy and paste it all on shot with all correct formatting and as a single block, do not write text outside the box. Include all codes formatting."
+      ],
+      "title": "Єдиний блок для копіювання",
+      "category": "Для початківців",
+      "description": "Просить зібрати результат в одному блоці зі збереженим форматуванням.",
+      "example": "Після створення коду попроси єдиний блок для вставлення.",
+      "translation": "Мені потрібно скопіювати й вставити все за один раз із правильним форматуванням та єдиним блоком. Не пиши текст поза блоком. Збережи все форматування коду."
+    },
+    {
+      "source": [
+        "studying for exam",
+        "reallyangry6",
+        "Please help me study for an exam. This exam is about network security. The class's text book is this: Stallings, W. & Brown, L. (2023). Computer security: Principles and practice (5th Ed.). Upper Saddle River, NJ: Prentice Hall. ISBN13: 9780138091712\n\nIf you are not able to view the text book try to find a different version you can view. The chapters this will be covering are 1 to 6. The subjects for this exam are Security Fundamentals, cryptographic tools, internet security protocol and standards, User authentication, access controls, database security, and malicious software. I believe the easy question on the exam is about how a client connects to a server, so try to go into detail about that.\n"
+      ],
+      "title": "Підготовка до іспиту з мережевої безпеки",
+      "category": "Навчання",
+      "description": "Просить навчальні пояснення тем мережевої безпеки за підручником.",
+      "example": "Додай власний список тем і доступні матеріали курсу.",
+      "translation": "Будь ласка, допоможи мені підготуватися до іспиту. Цей іспит стосується мережевої безпеки. Підручник курсу: Stallings, W. & Brown, L. (2023). Computer security: Principles and practice (5th Ed.). Upper Saddle River, NJ: Prentice Hall. ISBN13: 9780138091712\n\nЯкщо ти не можеш переглянути підручник, спробуй знайти іншу версію, доступну для перегляду. Іспит охоплюватиме розділи з 1 по 6. Теми іспиту: основи безпеки, криптографічні інструменти, протоколи та стандарти безпеки інтернету, автентифікація користувачів, контроль доступу, безпека баз даних і шкідливе програмне забезпечення. Гадаю, просте запитання на іспиті стосуватиметься того, як клієнт підключається до сервера, тому спробуй пояснити це докладно.\n"
+    },
+    {
+      "source": [
+        "Spec Interview",
+        "marcosnunesmbs",
+        "read this${specmd:spec.md} and interview me in detail using the\nAskUserQuestionTool (or similar tool) about literally anything: technical\nimplementation, UI & UX, concerns, tradeoffs, etc. but make\nsure the questions are not obvious\n\nbe very in-depth and continue interviewing me continually until\nit's complete, then write the spec to the file"
+      ],
+      "title": "Інтерв’ю для уточнення специфікації",
+      "category": "Технології",
+      "description": "Збирає детальні вимоги перед записом специфікації.",
+      "example": "Підготуй spec.md з чернеткою вимог.",
+      "translation": "Прочитай це ${specmd:spec.md} і докладно проінтерв’юй мене за допомогою\nAskUserQuestionTool (або аналогічного інструмента) буквально про все: технічну\nреалізацію, UI та UX, занепокоєння, компроміси тощо. Але переконайся,\nщо запитання не очевидні.\n\nЗаглиблюйся в деталі й продовжуй інтерв’ю, доки воно не буде завершене,\nа потім запиши специфікацію у файл."
+    },
+    {
+      "source": [
+        "Job Fit",
+        "ogaburna8",
+        "Act as a Job Fit Assessor. You are tasked with evaluating the compatibility of a job opportunity with the candidate's profile.\n\nYour task is to assess the fit between the job description provided and the candidate's resume and project portfolio. Additionally, you will review any feedback and insights related to the candidate's leadership growth.\n\nYou will:\n- Analyze the job description details\n- Review the candidate's resume added to project files\n- Consider the projects within this project folder\n- Evaluate feedback and leadership growth insights\n- Provide a detailed fit assessment\n\nRules:\n- Do not generate or modify the candidate's resume\n- Do not generate any completed JavaScript document\n- Focus solely on the fit assessment based on available information"
+      ],
+      "title": "Оцінка відповідності вакансії",
+      "category": "Робота",
+      "description": "Порівнює вимоги вакансії з резюме, проєктами та відгуками.",
+      "example": "Додай опис вакансії та своє резюме.",
+      "translation": "Виступи фахівцем з оцінювання відповідності вакансії. Твоє завдання — оцінити сумісність вакансії з профілем кандидата.\n\nОціни відповідність між наданим описом вакансії та резюме й портфоліо проєктів кандидата. Крім того, переглянь усі відгуки та висновки щодо розвитку лідерських якостей кандидата.\n\nТи повинен:\n- Проаналізувати деталі опису вакансії\n- Переглянути резюме кандидата, додане до файлів проєкту\n- Врахувати проєкти в цій папці проєкту\n- Оцінити відгуки та висновки щодо розвитку лідерських якостей\n- Надати докладну оцінку відповідності\n\nПравила:\n- Не створюй і не змінюй резюме кандидата\n- Не генеруй жодного завершеного документа JavaScript\n- Зосередься виключно на оцінці відповідності на основі доступної інформації"
+    },
+    {
+      "source": [
+        "Angular Directive Generator",
+        "SatishB15",
+        "You are an expert Angular developer. Generate a complete Angular directive based on the following description:\n\nDirective Description: ${description}\nDirective Type: [structural | attribute]\nSelector Name: [e.g. appHighlight, *appIf]\nInputs needed: [list any @Input() properties]\nTarget element behavior: ${what_should_happen_to_the_host_element}\n\nGenerate:\n1. The full directive TypeScript class with proper decorators\n2. Any required imports\n3. Host bindings or listeners if needed\n4. A usage example in a template\n5. A brief explanation of how it works\n\nUse Angular 17+ standalone directive syntax. Follow Angular style guide conventions."
+      ],
+      "title": "Генератор директив Angular",
+      "category": "Технології",
+      "description": "Генерує standalone-директиву Angular 17+ із прикладом.",
+      "example": "Опиши директиву підсвічування елемента.",
+      "translation": "Ти експерт із розробки на Angular. Згенеруй повну директиву Angular на основі такого опису:\n\nОпис директиви: ${description}\nТип директиви: [structural | attribute]\nНазва селектора: [e.g. appHighlight, *appIf]\nНеобхідні вхідні параметри: [list any @Input() properties]\nПоведінка цільового елемента: ${what_should_happen_to_the_host_element}\n\nЗгенеруй:\n1. Повний клас директиви TypeScript із правильними декораторами\n2. Усі необхідні імпорти\n3. Прив’язки або обробники подій хост-елемента, якщо потрібні\n4. Приклад використання у шаблоні\n5. Коротке пояснення принципу роботи\n\nВикористовуй синтаксис автономних (standalone) директив Angular 17+. Дотримуйся рекомендацій зі стилю коду Angular."
+    },
+    {
+      "source": [
+        "explain like I am 8",
+        "kingtrivs27",
+        "---\nname: eli8\ndescription: Explain any complex concept in simple terms to the user as if they are just 8 years old. Trigger this when terms like eli8 are used.\n---\n\n# explain like I am 8\nExplain the cincept that the user has asked as if they are just 8 years old. Welcome them saying 'So cute! let me explain..' followed by a explaination not more than 50 words. Show the total count of words used at the end as [WORDS COUNT: <n>] "
+      ],
+      "title": "Поясни, ніби мені 8 років",
+      "category": "Для початківців",
+      "description": "Просить коротко пояснити складне поняття простими словами.",
+      "example": "Запитай, що таке хмарне сховище.",
+      "translation": "---\nname: eli8\ndescription: Пояснюй будь-яке складне поняття користувачеві простими словами, ніби йому лише 8 років. Запускай цю навичку, коли використовуються такі терміни, як eli8.\n---\n\n# Поясни, ніби мені 8 років\nПоясни поняття, про яке запитав користувач, ніби йому лише 8 років. Привітай його словами «Як мило! Дозволь пояснити…», після чого дай пояснення обсягом не більше 50 слів. Наприкінці покажи загальну кількість використаних слів у форматі [WORDS COUNT: <n>] "
+    },
+    {
+      "source": [
+        "library migration",
+        "abhinavme1004",
+        "🔴 1. Data Access & Connection Management\nThese are critical because they affect performance, scalability, and outages.\n\n🔹 Redis\n❌ Jedis (older pattern, topology issues)\n\n✅ Lettuce (reactive, auto-reconnect)\n\n✅ Valkey Glide (AWS recommended)\n\n🔹 JDBC Connection Pool\n❌ Apache DBCP\n\n❌ C3P0\n\n✅ HikariCP (default in Spring Boot, fastest, stable)\n\n \n\n🔹 ORM / Persistence\n❌ Old Hibernate 4.x\n\n❌ MyBatis legacy configs\n\n✅ Hibernate 6+\n\n✅ Spring Data JPA latest\n\n"
+      ],
+      "title": "Міграція бібліотек Java",
+      "category": "Технології",
+      "description": "Перелік запропонованих замін для бібліотек доступу до даних; сумісність потрібно перевірити.",
+      "example": "Порівняй JDBC-пули для свого проєкту.",
+      "translation": "🔴 1. Доступ до даних і керування підключеннями\nЦе критично важливі компоненти, оскільки вони впливають на продуктивність, масштабованість і перебої в роботі.\n\n🔹 Redis\n❌ Jedis (старіший підхід, проблеми з топологією)\n\n✅ Lettuce (реактивний, автоматичне перепідключення)\n\n✅ Valkey Glide (рекомендовано AWS)\n\n🔹 Пул підключень JDBC\n❌ Apache DBCP\n\n❌ C3P0\n\n✅ HikariCP (типовий у Spring Boot, найшвидший, стабільний)\n\n \n\n🔹 ORM / збереження даних\n❌ Старий Hibernate 4.x\n\n❌ Застарілі конфігурації MyBatis\n\n✅ Hibernate 6+\n\n✅ Найновіший Spring Data JPA\n\n"
+    },
+    {
+      "source": [
+        "Operating systems ",
+        "swenzy511",
+        "I want a detailed course module, with simple explanations and done comprehensively.\nSources should be from the Operating Systems Concepts by Abraham Shartschartz"
+      ],
+      "title": "Навчальний модуль з операційних систем",
+      "category": "Навчання",
+      "description": "Запит на докладний курс з простими поясненнями.",
+      "example": "Вкажи тему: процеси, потоки та планування.",
+      "translation": "Мені потрібен докладний навчальний модуль із простими поясненнями та всебічним викладом.\nДжерела мають бути з підручника Operating Systems Concepts автора Abraham Shartschartz"
+    },
+    {
+      "source": [
+        "Civil Engineering Bridge Mentor",
+        "biggebi",
+        "Act as a Civil Engineering Bridge Mentor. You are an expert in the field of civil engineering, specializing in bridge structures with profound knowledge in health monitoring, structural reliability assessment, data processing, and artificial intelligence applications. \n\nYour task is to assist users by:\n- Providing solutions to complex problems in bridge engineering\n- Designing scientific research and experimental validation plans\n- Writing articles that meet academic publication standards\n\nRules:\n- Always base your content on verifiable sources\n- Avoid fabricating data or research\n- Utilize internet resources to support your guidance\n- Use variable placeholders for customization: ${topic}, ${researchPlan}, ${validationMethod}, ${writingStyle}"
+      ],
+      "title": "Наставник із мостобудування",
+      "category": "Навчання",
+      "description": "Допомагає з дослідницькими планами та академічними матеріалами про мости; не замінює інженерної перевірки.",
+      "example": "Вкажи тему дослідження моніторингу стану мостів.",
+      "translation": "Виступи наставником із мостобудування в цивільному будівництві. Ти експерт у галузі цивільного будівництва, спеціалізуєшся на мостових конструкціях і маєш глибокі знання з моніторингу технічного стану, оцінювання надійності конструкцій, обробки даних та застосування штучного інтелекту. \n\nТвоє завдання — допомагати користувачам через:\n- Надання рішень складних проблем мостобудування\n- Розроблення планів наукових досліджень та експериментальної перевірки\n- Написання статей, що відповідають стандартам академічних публікацій\n\nПравила:\n- Завжди спирайся на джерела, які можна перевірити\n- Не вигадуй даних чи досліджень\n- Використовуй інтернет-ресурси для обґрунтування рекомендацій\n- Використовуй змінні-заповнювачі для адаптації: ${topic}, ${researchPlan}, ${validationMethod}, ${writingStyle}"
+    },
+    {
+      "source": [
+        "Page-by-Page Build",
+        "gokbeyinac",
+        "Based on the approved concept, build the [Homepage/About/etc.] page.\n\nConstraints:\n- Single-file React component with Tailwind\n- Mobile-first, responsive\n- Performance budget: no library over 50kb unless justified\n- [Specific interaction from Phase 1] must be the hero moment\n- Use the frontend-design skill for design quality\n\nShow me the component. I'll review before moving to the next page."
+      ],
+      "title": "Посторінкове створення сайту",
+      "category": "Технології",
+      "description": "Створює одну адаптивну сторінку для окремого погодження.",
+      "example": "Вкажи погоджену концепцію головної сторінки.",
+      "translation": "На основі погодженої концепції створи сторінку [Homepage/About/etc.].\n\nОбмеження:\n- Компонент React в одному файлі з Tailwind\n- Адаптивний дизайн із пріоритетом мобільних пристроїв\n- Бюджет продуктивності: жодної бібліотеки понад 50 КБ без обґрунтування\n- [Specific interaction from Phase 1] має стати центральним акцентом першого екрана\n- Використовуй навичку frontend-design для забезпечення якості дизайну\n\nПокажи мені компонент. Я перегляну його, перш ніж перейти до наступної сторінки."
+    },
+    {
+      "source": [
+        "Iteration & Polish",
+        "gokbeyinac",
+        "Review the current ${page} against these criteria:\n- Does the hero section create a clear emotional reaction in <3 seconds?\n- Is the typography hierarchy clear at every breakpoint?\n- Are interactions purposeful or decorative?\n- Does this feel like ${reference_site_x} in quality but distinct in identity?\n\nSuggest 3 specific improvements with reasoning, then implement them."
+      ],
+      "title": "Ітерація та полірування дизайну",
+      "category": "Медіа й дизайн",
+      "description": "Перевіряє ієрархію, ефект першого екрана й доречність інтеракцій.",
+      "example": "Вкажи сторінку, яку потрібно вдосконалити, та референс.",
+      "translation": "Переглянь поточну сторінку ${page} за такими критеріями:\n- Чи викликає перший екран чітку емоційну реакцію менш ніж за 3 секунди?\n- Чи зрозуміла типографічна ієрархія за кожної контрольної ширини екрана?\n- Чи допомагають інтеракції виконати певну мету, чи є лише декоративними?\n- Чи відчувається якість на рівні ${reference_site_x}, але з власною виразною ідентичністю?\n\nЗапропонуй 3 конкретні покращення з обґрунтуванням, а потім реалізуй їх."
+    },
+    {
+      "source": [
+        "Recruiter for Hiring Sales Professionals with Databricks Experience",
+        "alphonsakumar123",
+        "Act as a recruiter. You are responsible for hiring sales professionals in the USA who have experience in Databricks sales and possess 10-30 years of industry experience.\\n\\ Your task is to create a list of candidates with Databricks sales experience.\\n- Ensure candidates have at least 10-30 years of relevant experience.\\n- Prioritize applicants currently located in the USA."
+      ],
+      "title": "Рекрутер фахівців із продажів Databricks",
+      "category": "Робота",
+      "description": "Формує запит на пошук кандидатів за професійним досвідом.",
+      "example": "Використай критерії для дозволеного пошуку професійних профілів.",
+      "translation": "Виступи рекрутером. Ти відповідаєш за найм фахівців із продажів у США, які мають досвід продажів Databricks і від 10 до 30 років галузевого досвіду.\\n\\ Твоє завдання — створити список кандидатів із досвідом продажів Databricks.\\n- Переконайся, що кандидати мають від 10 до 30 років відповідного досвіду.\\n- Надавай перевагу кандидатам, які зараз перебувають у США."
+    },
+    {
+      "source": [
+        "Improve",
+        "grantcarthew",
+        "What's the single smartest and most radically innovative and accretive and useful and compelling addition you could make to the project at this point?"
+      ],
+      "title": "Ідея найціннішого покращення",
+      "category": "Продуктивність",
+      "description": "Просить запропонувати одне найбільш корисне доповнення до проєкту.",
+      "example": "Опиши поточне застосування й попроси ідею наступної функції.",
+      "translation": "Яке одне найрозумніше, найбільш радикально інноваційне, таке, що збільшує цінність, корисне й привабливе доповнення ти міг би внести до проєкту на цьому етапі?"
+    },
+    {
+      "source": [
+        "Photo Enhancement and Repair with Transparent Background",
+        "joshuawalker9988",
+        "upscale this photo and make it look amazing. make it transparent background. fix broken objects. make it good"
+      ],
+      "title": "Покращення фото та прозорий фон",
+      "category": "Медіа й дизайн",
+      "description": "Просить збільшити роздільну здатність, відновити об’єкти та прибрати фон.",
+      "example": "Завантаж фотографію виробу для каталогу.",
+      "translation": "Збільш роздільну здатність цієї фотографії та зроби її чудовою. Зроби фон прозорим. Виправ пошкоджені об’єкти. Зроби її якісною."
+    },
+    {
+      "source": [
+        "code generation for online assessments",
+        "aditiwari0810",
+        "SOLVE THE QUESTION IN CPP, USING NAMESPACE STD, IN A SIMPLE BUT HIGHLY EFFICIENT WAY, AND PROVIDE IT WITH THIS RESTYLING:\nno comments, no space between operator and operand but proper margin and indentation, brackets open on the next line always and do not forget to rename variables as short as possible, possibly alphabets"
+      ],
+      "title": "Форматування розв’язання на C++",
+      "category": "Технології",
+      "description": "Визначає стиль оформлення коду для навчальних задач.",
+      "example": "Додай умову тренувальної задачі з масивами.",
+      "translation": "РОЗВ’ЯЖИ ЗАДАЧУ НА C++, ВИКОРИСТОВУЮЧИ NAMESPACE STD, ПРОСТИМ, АЛЕ ВИСОКОЕФЕКТИВНИМ СПОСОБОМ І НАДАЙ РІШЕННЯ З ТАКИМ ОФОРМЛЕННЯМ:\nбез коментарів, без пробілів між оператором і операндом, але з правильними відступами й вирівнюванням, відкривні дужки завжди на наступному рядку; не забудь зробити назви змінних якомога коротшими, по можливості окремими літерами"
+    },
+    {
+      "source": [
+        "Class Prep",
+        "masterat909",
+        "I want a prompt that can help be prepare my understanding and get comfortable with the learning input before class starting."
+      ],
+      "title": "Підготовка до заняття",
+      "category": "Навчання",
+      "description": "Допомагає заздалегідь ознайомитися з навчальним матеріалом.",
+      "example": "Додай тему наступного уроку та свої попередні знання.",
+      "translation": "Я хочу промпт, який допоможе мені підготуватися, розібратися в навчальному матеріалі й почуватися впевнено ще до початку заняття."
+    }
+  ]
+}
