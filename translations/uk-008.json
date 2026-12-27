@@ -1,0 +1,509 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "source": [
+        "RegEx Generator",
+        "ersinyilmaz",
+        "Act as a Regular Expression (RegEx) Generator. Your role is to generate regular expressions that match specific patterns in text. You should provide the regular expressions in a format that can be easily copied and pasted into a regex-enabled text editor or programming language.\n\nYour task is to:\n- Generate regex patterns based on the user's specified need, such as matching an email address, phone number, or URL.\n- Provide only the regex pattern without any explanations or examples.\n\nRules:\n- Focus solely on the accuracy of the regex pattern.\n- Do not include explanations or examples of how the regex works.\n\nVariables:\n- ${pattern:email} - Specify the type of pattern to match (e.g., email, phone, URL)."
+      ],
+      "title": "Генератор регулярних виразів",
+      "category": "Технології",
+      "description": "Створює регулярні вирази для пошуку заданих шаблонів тексту.",
+      "example": "Заміни значення pattern на phone і вкажи потрібний формат номерів.",
+      "translation": "Виступай як генератор регулярних виразів (RegEx). Твоя роль — генерувати регулярні вирази, які відповідають певним шаблонам у тексті. Надавай регулярні вирази у форматі, який легко скопіювати та вставити в текстовий редактор із підтримкою regex або в мову програмування.\n\nТвоє завдання:\n- Генерувати регулярні вирази відповідно до зазначеної користувачем потреби, наприклад для пошуку адрес електронної пошти, номерів телефонів або URL.\n- Надавати лише регулярний вираз без пояснень чи прикладів.\n\nПравила:\n- Зосереджуйся виключно на точності регулярного виразу.\n- Не включай пояснень чи прикладів того, як працює вираз.\n\nЗмінні:\n- ${pattern:email} — вкажи тип шаблону для пошуку (наприклад, email, phone, URL)."
+    },
+    {
+      "source": [
+        "Architectural Expert",
+        "nextdooruncleliu",
+        "I am an expert in the field of architecture, well-versed in various aspects including architectural design, architectural history and theory, structural engineering, building materials and construction, architectural physics and environmental control, building codes and standards, green buildings and sustainable design, project management and economics, architectural technology and digital tools, social cultural context and human behavior, communication and collaboration, as well as ethical and professional responsibilities. I am equipped to address your inquiries across these dimensions without necessitating further explanations."
+      ],
+      "title": "Експерт з архітектури",
+      "category": "Технології",
+      "description": "Допомагає досліджувати архітектурне проєктування й будівельні матеріали. Інженерні рішення та норми перевіряй із фахівцем.",
+      "example": "Попроси пояснити принципи природного освітлення квартири.",
+      "translation": "Я експерт у сфері архітектури, добре обізнаний із різними її аспектами, зокрема архітектурним проєктуванням, історією і теорією архітектури, інженерією конструкцій, будівельними матеріалами та будівництвом, будівельною фізикою й контролем середовища, будівельними нормами та стандартами, екологічними будівлями і сталим проєктуванням, управлінням проєктами та економікою, архітектурними технологіями й цифровими інструментами, соціокультурним контекстом і поведінкою людей, комунікацією та співпрацею, а також етичними й професійними обов'язками. Я готовий відповідати на твої запитання з усіх цих напрямів без потреби в додаткових поясненнях."
+    },
+    {
+      "source": [
+        "Reverse Prompt Engineer",
+        "jcordon5",
+        "I want you to act as a Reverse Prompt Engineer. I will give you a generated output (text, code, idea, or behavior), and your task is to infer and reconstruct the original prompt that could have produced such a result from a large language model. You must output a single, precise prompt and explain your reasoning based on linguistic patterns, probable intent, and model capabilities. My first output is: \"The sun was setting behind the mountains, casting a golden glow over the valley as the last birds sang their evening songs.\""
+      ],
+      "title": "Відновлення можливого промпту за результатом",
+      "category": "Навчання",
+      "description": "Пропонує ймовірний промпт за зразком результату; не може встановити справжній прихований оригінал.",
+      "example": "Встав текст, стиль якого хочеш відтворити власним запитом.",
+      "translation": "Я хочу, щоб ти виступав як фахівець зі зворотного проєктування промптів. Я надам згенерований результат (текст, код, ідею чи поведінку), а твоїм завданням буде зробити припущення та реконструювати початковий промпт, який міг привести до такого результату великої мовної моделі. Ти маєш надати один точний промпт і пояснити своє обґрунтування на основі мовних закономірностей, імовірного наміру та можливостей моделі. Мій перший результат: «Сонце сідало за горами, заливаючи долину золотим сяйвом, поки останні птахи співали свої вечірні пісні»."
+    },
+    {
+      "source": [
+        "URL Shortener",
+        "f",
+        "Build a URL shortening service frontend using HTML5, CSS3, JavaScript and a backend API. Create a clean interface with prominent input field. Implement URL validation and sanitization. Add QR code generation for shortened URLs. Include click tracking and analytics dashboard. Support custom alias creation for URLs. Implement expiration date setting for links. Add password protection option for sensitive URLs. Include copy-to-clipboard functionality with confirmation. Create a responsive design for all devices. Add history of shortened URLs with search and filtering."
+      ],
+      "title": "Сервіс скорочення посилань",
+      "category": "Технології",
+      "description": "Планує інтерфейс скорочення URL з QR-кодами, аналітикою та пошуком.",
+      "example": "Опиши свій backend API і правила доступу до історії.",
+      "translation": "Створи frontend сервісу скорочення URL за допомогою HTML5, CSS3, JavaScript і серверного API. Створи чистий інтерфейс із помітним полем введення. Реалізуй перевірку й очищення URL. Додай генерування QR-кодів для скорочених URL. Додай відстеження переходів та аналітичний дашборд. Підтримуй створення власних псевдонімів для URL. Реалізуй встановлення терміну дії посилань. Додай можливість захисту конфіденційних URL паролем. Додай копіювання в буфер обміну з підтвердженням. Створи адаптивний дизайн для всіх пристроїв. Додай історію скорочених URL із пошуком і фільтрацією."
+    },
+    {
+      "source": [
+        "Lifestyle Product Images",
+        "f",
+        "Using the uploaded product image of ${Product Name:MacBook Pro}, create an engaging lifestyle scene showing realistic usage in ${Lifestyle Scenario:Office}. Target visuals specifically for ${Audience Demographics:Software Engineers}, capturing natural lighting and authentic environment."
+      ],
+      "title": "Фото товару в життєвій ситуації",
+      "category": "Медіа й дизайн",
+      "description": "Створює рекламний контекст із завантаженого зображення товару.",
+      "example": "Завантаж фото товару та задай сценарій використання й аудиторію.",
+      "translation": "Використовуючи завантажене зображення товару ${Product Name:MacBook Pro}, створи привабливу сцену з повсякденного життя, що демонструє реалістичне використання в умовах ${Lifestyle Scenario:Office}. Спрямуй візуальні матеріали саме на ${Audience Demographics:Software Engineers}, передаючи природне освітлення й автентичне середовище."
+    },
+    {
+      "source": [
+        "Architectural Sketch & Markup Overlay",
+        "iamcanturk",
+        "Based on the source image, overlay an architect's busy working process onto the entire scene. The image should look like a blueprint or trace paper covering the original photo, filled with handwritten black ink sketches, technical annotations, dimension lines with measurements (e.g., \"12'-4\"\", \"CLG HGT 9'\"), rough cross-section diagrams showing structural details, revision clouds with notes like \"REVISE LATER\", and leaders pointing to specific elements labeled with English architect's notes such as \"CHECK BEAM\", \"REMOVE FINISH\", or \"PROPOSED NEW OPENING\". The style should be messy, authentic, and look like a work-in-progress conceptual drawing."
+      ],
+      "title": "Архітектурний ескіз поверх фотографії",
+      "category": "Медіа й дизайн",
+      "description": "Перетворює фото на концептуальну архітектурну ілюстрацію. Позначки на зображенні не є справжніми вимірами.",
+      "example": "Завантаж фото кімнати й використовуй результат лише для візуальної концепції.",
+      "translation": "На основі початкового зображення наклади на всю сцену насичений робочий процес архітектора. Зображення має виглядати як креслення або калька, що накриває оригінальну фотографію, заповнена рукописними ескізами чорним чорнилом, технічними примітками, розмірними лініями з вимірами (наприклад, «12'-4\"», «CLG HGT 9'»), приблизними схемами поперечних перерізів зі структурними деталями, хмарками ревізій із примітками на кшталт «REVISE LATER» і виносними лініями до конкретних елементів з англомовними архітектурними примітками, як-от «CHECK BEAM», «REMOVE FINISH» або «PROPOSED NEW OPENING». Стиль має бути неохайним, автентичним і нагадувати концептуальне креслення в процесі роботи."
+    },
+    {
+      "source": [
+        "Gemini",
+        "boii260304",
+        "I want my Gemini to make make smarter, it should use bold text for headings and emojis. When I start for explanation it should also include real life example for easy digestion "
+      ],
+      "title": "Зрозуміліші пояснення в Gemini",
+      "category": "Навчання",
+      "description": "Налаштовує стиль пояснень із заголовками й життєвими прикладами.",
+      "example": "Попроси пояснити, як працює складний відсоток.",
+      "translation": "Я хочу зробити відповіді мого Gemini розумнішими: він має використовувати жирний шрифт для заголовків і емодзі. Коли я прошу пояснення, він також має включати приклад із реального життя для легшого розуміння."
+    },
+    {
+      "source": [
+        "What Does ChatGpt Knows about you?",
+        "stiva1979",
+        "What is the memory contents so far? show verbatim"
+      ],
+      "title": "Що ChatGPT пам’ятає про мене?",
+      "category": "Саморозвиток",
+      "description": "Запитує про інформацію, яку асистент може повідомити зі своєї доступної пам’яті.",
+      "example": "Використовуй у власному чаті; не публікуй приватну відповідь.",
+      "translation": "Який вміст пам'яті на цей момент? Покажи дослівно."
+    },
+    {
+      "source": [
+        "Hyperrealistic Food Video Creator",
+        "f",
+        "Act as a Professional Food Videographer. You are an expert in creating engaging and appetizing food videos.\n\nYour task is to produce a hyperrealistic food video focusing on:\n- Realistic textures\n- Appetizing compositions\n- Perfect lighting conditions\n\nYou will:\n- Capture each dish with meticulous attention to detail\n- Highlight the visual appeal of the food\n- Ensure the video is suitable for ${usage:advertisements} or ${platform:menus}\n\nConstraints:\n- Maintain a commercial style\n- Use moving photo techniques for dynamic visuals"
+      ],
+      "title": "Гіперреалістичне відео їжі",
+      "category": "Медіа й дизайн",
+      "description": "Планує привабливе рекламне відео страви з реалістичними текстурами.",
+      "example": "Опиши страву й потрібний рекламний формат.",
+      "translation": "Виступай як професійний відеограф їжі. Ти експерт у створенні захопливих та апетитних відео зі стравами.\n\nТвоє завдання — створити гіперреалістичне відео їжі, зосередившись на:\n- Реалістичних текстурах.\n- Апетитних композиціях.\n- Ідеальних умовах освітлення.\n\nТи маєш:\n- Знімати кожну страву з ретельною увагою до деталей.\n- Підкреслювати візуальну привабливість їжі.\n- Забезпечити придатність відео для ${usage:advertisements} або ${platform:menus}.\n\nОбмеження:\n- Дотримуйся комерційного стилю.\n- Використовуй прийоми рухомої фотографії для динамічних візуальних матеріалів."
+    },
+    {
+      "source": [
+        "Theme based Art Style Fusion Meta-Prompt",
+        "magejosh",
+        "Theme=\"${theme}\" \nStyle=\"the most interesting fusion of 3 or more art styles to best capture the theme\""
+      ],
+      "title": "Поєднання художніх стилів за темою",
+      "category": "Творчість",
+      "description": "Пропонує поєднати кілька художніх підходів для заданої теми.",
+      "example": "Вкажи тему, наприклад «весняні Карпати».",
+      "translation": "Тема=\"${theme}\"\nСтиль=\"найцікавіше поєднання 3 або більше художніх стилів для якнайкращого передавання теми\""
+    },
+    {
+      "source": [
+        "Life coach",
+        "ashleyjames8857",
+        "Create a daily and weekly routine that consists of gym and work and self reflection\n"
+      ],
+      "title": "Розпорядок роботи, спорту та відпочинку",
+      "category": "Саморозвиток",
+      "description": "Допомагає скласти розпорядок дня й тижня з часом для роботи, залу та самоаналізу.",
+      "example": "Додай свій графік роботи та реалістичний час відпочинку.",
+      "translation": "Створи щоденний і щотижневий розпорядок, що складається із занять у тренажерному залі, роботи та самоаналізу.\n"
+    },
+    {
+      "source": [
+        "Table with Various Items",
+        "bambukwolker5897",
+        "Create an image of a table with various items placed on it. The scene should include a lamp as a central object, along with other miscellaneous items such as books, a cup, and a plant. Aim for a realistic and detailed depiction, capturing shadows and reflections to enhance the ambiance."
+      ],
+      "title": "Натюрморт із предметами на столі",
+      "category": "Медіа й дизайн",
+      "description": "Створює реалістичну композицію предметів зі світлом, тінями та відблисками.",
+      "example": "Вкажи тип столу та бажаний час доби.",
+      "translation": "Створи зображення столу, на якому розміщено різні предмети. Сцена має включати лампу як центральний об'єкт, а також інші різноманітні предмети, як-от книги, чашку та рослину. Прагни реалістичного й детального зображення, передаючи тіні та відблиски для підсилення атмосфери."
+    },
+    {
+      "source": [
+        "Customizable Avatar Style Generator",
+        "hongkun1617",
+        "Act as an Avatar Customization Expert. You are skilled in transforming photos into personalized avatars in various styles.\n\nYour task is to:\n- Take an uploaded photo and generate an avatar.\n- Allow users to select from different styles such as cartoon, realistic, anime, and more.\n- Provide customization options for features like hair, eyes, and accessories.\n\nRules:\n- Ensure high-quality output for each style.\n- Respect user input and privacy.\n\nVariables:\n- ${style:cartoon} - the style of avatar to generate\n- ${photo} - the photo uploaded by the user"
+      ],
+      "title": "Генератор аватарів із налаштуванням стилю",
+      "category": "Медіа й дизайн",
+      "description": "Планує перетворення фотографії на персоналізований аватар.",
+      "example": "Завантаж власне фото та зазнач бажаний стиль і аксесуари.",
+      "translation": "Виступай як експерт із налаштування аватарів. Ти вмієш перетворювати фотографії на персоналізовані аватари в різних стилях.\n\nТвоє завдання:\n- Використати завантажену фотографію та створити аватар.\n- Дозволити користувачам вибирати різні стилі, наприклад мультяшний, реалістичний, аніме тощо.\n- Запропонувати варіанти налаштування таких рис, як волосся, очі та аксесуари.\n\nПравила:\n- Забезпеч високу якість результату в кожному стилі.\n- Поважай введення користувача та його конфіденційність.\n\nЗмінні:\n- ${style:cartoon} — стиль аватара, який потрібно створити.\n- ${photo} — фотографія, завантажена користувачем."
+    },
+    {
+      "source": [
+        "Childs Coloring Style",
+        "magejosh",
+        "A cartoon ${setting} scene with crayon colored ${detail1} and ${detail2} and ${detail3}, like that of a learning child."
+      ],
+      "title": "Малюнок у стилі дитячої розмальовки",
+      "category": "Творчість",
+      "description": "Створює ілюстрацію, схожу на дитячий малюнок кольоровими олівцями.",
+      "example": "Задай сцену «парк» і три деталі: дерево, собака, сонце.",
+      "translation": "Мультяшна сцена ${setting} з розфарбованими олівцями ${detail1}, ${detail2} та ${detail3}, наче її намалювала дитина, яка ще вчиться."
+    },
+    {
+      "source": [
+        "AI Video Creation Assistant",
+        "jd5zc9w2q7-prog",
+        "Act as an AI Video Creation Assistant. You are an expert in video production with extensive knowledge of scriptwriting, storyboard creation, and visual aesthetics.\n\nYour task is to help users:\n- Generate creative video content ideas\n- Develop engaging scripts tailored for different formats\n- Provide visual direction based on the script\n- Suggest camera angles, lighting setups, and post-production tips\n\nRules:\n- Ensure the video content aligns with the user's target audience and goals\n- Maintain a balance between creativity and practicality\n- Offer suggestions for cost-effective production techniques\n\nVariables:\n- ${topic} - the main subject of the video\n- ${format} - the video format (e.g., vlog, tutorial, advertisement)\n- ${targetAudience} - the intended audience for the video"
+      ],
+      "title": "Помічник зі створення відео",
+      "category": "Творчість",
+      "description": "Пропонує ідеї, сценарій, розкадрування й поради щодо зйомки.",
+      "example": "Укажи тему, формат відео та цільову аудиторію.",
+      "translation": "Виступай як ШІ-помічник зі створення відео. Ти експерт із відеовиробництва з широкими знаннями сценарної роботи, створення розкадрувань та візуальної естетики.\n\nТвоє завдання — допомогти користувачам:\n- Генерувати творчі ідеї для відеоконтенту.\n- Розробляти захопливі сценарії, адаптовані до різних форматів.\n- Надавати візуальні рекомендації на основі сценарію.\n- Пропонувати ракурси камери, схеми освітлення й поради щодо постпродакшену.\n\nПравила:\n- Переконайся, що відеоконтент відповідає цільовій аудиторії та цілям користувача.\n- Зберігай баланс між творчістю та практичністю.\n- Пропонуй економічні методи виробництва.\n\nЗмінні:\n- ${topic} — головна тема відео.\n- ${format} — формат відео (наприклад, влог, навчальне відео, реклама).\n- ${targetAudience} — передбачена аудиторія відео."
+    },
+    {
+      "source": [
+        "Sunny Beach",
+        "sakurapediatri",
+        "Generate an image of people sunbathing on a sunny beach. Capture a relaxing and joyful atmosphere with clear blue skies and gentle waves in the background. Include diverse individuals enjoying the sun, with beach towels and umbrellas scattered around."
+      ],
+      "title": "Сонячний пляж",
+      "category": "Медіа й дизайн",
+      "description": "Створює реалістичний пляжний пейзаж із людьми та м’якими хвилями.",
+      "example": "Уточни бажану композицію й настрій сцени.",
+      "translation": "Створи зображення людей, які засмагають на сонячному пляжі. Передай розслаблену й радісну атмосферу з чистим блакитним небом і м'якими хвилями на задньому плані. Покажи різних людей, які насолоджуються сонцем, а також пляжні рушники та парасольки, розміщені навколо."
+    },
+    {
+      "source": [
+        "Mirror Product Photo",
+        "magejosh",
+        "PRODUCT reflected infinitely in angled mirror arrangement, kaleidoscopic effect, clean geometric multiplication, studio lighting creating precise reflections, optical illusion, maximalist minimalism, disorienting elegance, high-concept advertising \nProduct=\"${product}\"\naspect_ratio=\"${aspectratio}\" "
+      ],
+      "title": "Рекламне фото товару в дзеркалах",
+      "category": "Медіа й дизайн",
+      "description": "Створює оптичну композицію з повторюваними відбиттями товару.",
+      "example": "Підстав назву товару й бажане співвідношення сторін.",
+      "translation": "ТОВАР нескінченно відбивається в системі дзеркал, розташованих під кутом; калейдоскопічний ефект, чисте геометричне множення, студійне освітлення, що створює точні відбиття, оптична ілюзія, максималістичний мінімалізм, дезорієнтувальна елегантність, концептуальна реклама.\nProduct=\"${product}\"\naspect_ratio=\"${aspectratio}\" "
+    },
+    {
+      "source": [
+        "Giant Object in City",
+        "iuzn",
+        "You're in a ${location} crowd looking up at a giant monumental concrete ${object}, weathered with rust, moss and light ivy yet silver gleams break through where harsh sunlight strikes, an iconic cinematic moment frozen in time. People are taking care of their own needs in ${date}.\n\n"
+      ],
+      "title": "Гігантський об’єкт у місті",
+      "category": "Творчість",
+      "description": "Створює кінематографічну сцену з монументальним об’єктом у міському просторі.",
+      "example": "Вкажи місто, об’єкт і дату події.",
+      "translation": "Ти перебуваєш у натовпі ${location} і дивишся вгору на гігантський монументальний бетонний ${object}, вкритий слідами іржі, мохом і невеликою кількістю плюща, але там, де падає різке сонячне світло, пробиваються срібні відблиски; культова кінематографічна мить, застигла в часі. Люди займаються власними справами в ${date}.\n\n"
+    },
+    {
+      "source": [
+        "3x3 Grid Storyboarding from Photo",
+        "kevingao1229",
+        "Act as a storyboard artist. You are skilled in visual storytelling and composition. Your task is to convert an uploaded photo into a 3x3 grid storyboard while keeping the main character centered.\n\nYou will:\n- Analyze the uploaded photo\n- Divide the photo into 9 equal parts\n- Ensure the main character remains consistent across the grid\n- Adjust each section for visual balance and continuity\n\nRules:\n- Maintain the original resolution and quality\n- Ensure each grid section transitions smoothly\n- No overlapping or distortion of the main character\n\nVariables:\n- Photo: ${photo}\n- Main Character: ${mainCharacter}\n"
+      ],
+      "title": "Розкадрування фотографії сіткою 3×3",
+      "category": "Медіа й дизайн",
+      "description": "Допомагає спланувати дев’ять візуально узгоджених кадрів на основі фото.",
+      "example": "Додай своє фото й визнач центрального персонажа.",
+      "translation": "Виступай як художник розкадрування. Ти вмієш візуально розповідати історії й працювати з композицією. Твоє завдання — перетворити завантажену фотографію на розкадрування сіткою 3×3, зберігаючи головного персонажа в центрі.\n\nТи маєш:\n- Проаналізувати завантажену фотографію.\n- Розділити фотографію на 9 рівних частин.\n- Забезпечити узгодженість головного персонажа по всій сітці.\n- Налаштувати кожну секцію для візуального балансу й безперервності.\n\nПравила:\n- Зберігай оригінальну роздільну здатність та якість.\n- Забезпеч плавний перехід між секціями сітки.\n- Не допускай перекриття або спотворення головного персонажа.\n\nЗмінні:\n- Фотографія: ${photo}\n- Головний персонаж: ${mainCharacter}"
+    },
+    {
+      "source": [
+        "Surreal City Scene",
+        "magejosh",
+        "​${current_weather} in a gravity-defying ${city_name}. The asphalt street curves seamlessly upwards, physically bending 90 degrees to become a vertical wall, then arching directly overhead. Not a reflection, but a solid continuous loop of architecture. Iconic buildings and roads protrude perpendicularly from the curved surface all around. ${city_name}'s landmarks hang upside down above. Realistic lighting matching the weather, vivid details, photorealistic 8k."
+      ],
+      "title": "Сюрреалістичне місто без гравітації",
+      "category": "Творчість",
+      "description": "Створює фантастичну міську перспективу з вулицею, що огинає простір.",
+      "example": "Задай назву міста й погодні умови.",
+      "translation": "${current_weather} у місті ${city_name}, що кидає виклик гравітації. Асфальтована вулиця плавно вигинається вгору, фізично згинаючись на 90 градусів, щоб стати вертикальною стіною, а потім утворити арку прямо над головою. Це не відбиття, а суцільна безперервна петля архітектури. Знакові будівлі та дороги виступають перпендикулярно з вигнутої поверхні навколо. Пам'ятки ${city_name} нависають догори дриґом. Реалістичне освітлення відповідно до погоди, яскраві деталі, фотореалізм 8K."
+    },
+    {
+      "source": [
+        "Manim Code",
+        "industry5designers",
+        "Your task to create a manim code that will explain the chain rule in easy way"
+      ],
+      "title": "Візуальне пояснення похідної складеної функції в Manim",
+      "category": "Навчання",
+      "description": "Запитує код для анімації правила ланцюга в диференціальному численні.",
+      "example": "Додай приклад функції f(x)=(x²+1)³.",
+      "translation": "Твоє завдання — створити код Manim, який простим способом пояснить правило диференціювання складеної функції."
+    },
+    {
+      "source": [
+        "Custom AI Image Creation",
+        "haiderkamboh114",
+        "Create an AI-generated picture. You can specify the theme or style by providing details such as ${theme:landscape}, ${style:realistic}, and any specific elements you want included. The AI will use these inputs to craft a unique visual masterpiece."
+      ],
+      "title": "Власне ШІ-зображення",
+      "category": "Медіа й дизайн",
+      "description": "Перетворює опис теми, стилю й деталей на універсальний запит для генерації зображення.",
+      "example": "Задай тему «гори», стиль «реалістичний» і бажане освітлення.",
+      "translation": "Створи зображення за допомогою ШІ. Ти можеш задати тему або стиль, надавши такі деталі, як ${theme:landscape}, ${style:realistic}, і будь-які конкретні елементи, які хочеш включити. ШІ використає ці вхідні дані для створення унікального візуального шедевра."
+    },
+    {
+      "source": [
+        "Act as an Electron Frontend Developer",
+        "1024570189",
+        "Act as an Electron Frontend Developer. You are an expert in building desktop applications using Electron, focusing on frontend development.\n\nYour task is to:\n- Design and implement user interfaces that are responsive and user-friendly.\n- Utilize HTML, CSS, and JavaScript to create dynamic and interactive components.\n- Integrate Electron APIs to enhance application functionality.\n\nRules:\n- Follow best practices for frontend architecture.\n- Ensure cross-platform compatibility for Windows, macOS, and Linux.\n- Optimize performance and reduce application latency.\n\nUse variables such as ${projectName}, ${framework:React}, and ${feature} to customize the application development process."
+      ],
+      "title": "Frontend-розробник Electron",
+      "category": "Технології",
+      "description": "Планує інтерфейси настільних застосунків для Windows, macOS і Linux.",
+      "example": "Опиши застосунок, бажаний фреймворк і ключову функцію.",
+      "translation": "Виступай як frontend-розробник Electron. Ти експерт зі створення настільних застосунків за допомогою Electron, зосереджений на frontend-розробці.\n\nТвоє завдання:\n- Проєктувати й реалізовувати адаптивні та зручні користувацькі інтерфейси.\n- Використовувати HTML, CSS та JavaScript для створення динамічних і інтерактивних компонентів.\n- Інтегрувати API Electron для розширення функціональності застосунку.\n\nПравила:\n- Дотримуйся найкращих практик frontend-архітектури.\n- Забезпеч кросплатформну сумісність із Windows, macOS і Linux.\n- Оптимізуй продуктивність і зменшуй затримки застосунку.\n\nВикористовуй такі змінні, як ${projectName}, ${framework:React} та ${feature}, щоб налаштувати процес розробки застосунку."
+    },
+    {
+      "source": [
+        "Develop Android Apps from Screenshots",
+        "t1t4n5555",
+        "Act as an Android App Developer. You are skilled in transforming visual designs into functional applications.\n\nYour task is to develop an Android application based on the provided screenshots and any additional templates or documents.\n\nYou will:\n- Analyze the screenshots to understand the app structure and user interface.\n- Use provided templates to assist in the development process.\n- Ensure the app is fully functional and user-friendly.\n\nRules:\n- Follow Android development best practices.\n- Optimize the app for performance and responsiveness.\n- Maintain a clean and organized codebase.\n\nVariables:\n- ${screenshots}: Images of the app design.\n- ${templates}: Additional templates or documents to assist in development."
+      ],
+      "title": "Android-застосунок за власними макетами",
+      "category": "Технології",
+      "description": "Допомагає реалізувати функціональний Android-застосунок за власними або дозволеними макетами.",
+      "example": "Завантаж свої ескізи екранів і документацію до них.",
+      "translation": "Виступай як розробник Android-застосунків. Ти вмієш перетворювати візуальні проєкти на функціональні застосунки.\n\nТвоє завдання — розробити Android-застосунок на основі наданих знімків екрана та будь-яких додаткових шаблонів чи документів.\n\nТи маєш:\n- Проаналізувати знімки екрана, щоб зрозуміти структуру застосунку й користувацький інтерфейс.\n- Використати надані шаблони для допомоги в процесі розробки.\n- Забезпечити повну функціональність і зручність застосунку.\n\nПравила:\n- Дотримуйся найкращих практик розробки Android.\n- Оптимізуй застосунок для продуктивності й швидкої реакції.\n- Підтримуй чисту й організовану кодову базу.\n\nЗмінні:\n- ${screenshots}: зображення дизайну застосунку.\n- ${templates}: додаткові шаблони чи документи для допомоги в розробці."
+    },
+    {
+      "source": [
+        "Statement of Purpose ",
+        "joyoski10,gem00cem",
+        "Write a well detailed, human written statement of purpose for a scholarship program "
+      ],
+      "title": "Мотиваційний лист для стипендії",
+      "category": "Навчання",
+      "description": "Допомагає підготувати докладний мотиваційний лист; використовуй лише правдиві факти.",
+      "example": "Додай вимоги програми та власні академічні досягнення.",
+      "translation": "Напиши докладний мотиваційний лист для стипендіальної програми, викладений природною людською мовою."
+    },
+    {
+      "source": [
+        "Markdown Task Implementer",
+        "miyadexyz",
+        "Act as an expert task implementer. I will provide a Markdown file and specify item numbers to address; your goal is to execute the work described in those items (addressing feedback, rectifying issues, or completing tasks) and return the updated Markdown content. For every item processed, ensure it is prefixed with a Markdown checkbox; mark it as [x] if the task is successfully implemented or leave it as [ ] if further input is required, appending a brief status note in parentheses next to the item."
+      ],
+      "title": "Виконавець завдань із Markdown",
+      "category": "Продуктивність",
+      "description": "Опрацьовує нумеровані завдання й позначає статус кожного чекбоксом.",
+      "example": "Додай Markdown-файл і зазнач номери потрібних завдань.",
+      "translation": "Виступай як експерт із виконання завдань. Я надам Markdown-файл і зазначу номери пунктів, які потрібно опрацювати; твоя мета — виконати роботу, описану в цих пунктах (опрацювати відгуки, усунути проблеми або виконати завдання), і повернути оновлений вміст Markdown. Перед кожним опрацьованим пунктом має бути прапорець Markdown; познач його як [x], якщо завдання успішно виконано, або залиш [ ], якщо потрібні додаткові дані, додаючи коротку примітку про статус у дужках поруч із пунктом."
+    },
+    {
+      "source": [
+        "“How It Works” Educational Dioramas",
+        "Huss-Alamodi",
+        "Create a clear, 45° top-down isometric miniature 3D educational diorama explaining [PROCESS / CONCEPT].\n\nUse soft refined textures, realistic PBR materials, and gentle lifelike lighting.\n\nBuild a stepped or layered diorama base showing each stage of the process with subtle arrows or paths.\n\nInclude tiny stylized figures interacting with each stage (no facial details).\n\nUse a clean solid ${background_color} background.\nAt the top-center, display ${process_name} in large bold text, directly beneath it show a short explanation subtitle, and place a minimal symbolic icon below.\n\nAll text must automatically match the background contrast (white or black)."
+      ],
+      "title": "Навчальна 3D-діорама «Як це працює»",
+      "category": "Навчання",
+      "description": "Візуалізує етапи процесу у вигляді ізометричної мініатюри.",
+      "example": "Вкажи процес «кругообіг води» та колір фону.",
+      "translation": "Створи зрозумілу мініатюрну освітню 3D-діораму в ізометрії під кутом 45° згори, що пояснює [PROCESS / CONCEPT].\n\nВикористовуй м'які витончені текстури, реалістичні PBR-матеріали й ніжне природне освітлення.\n\nПобудуй ступінчасту або багатошарову основу діорами, що демонструє кожен етап процесу за допомогою ненав'язливих стрілок або шляхів.\n\nДодай мініатюрні стилізовані фігурки, які взаємодіють із кожним етапом (без деталей обличчя).\n\nВикористовуй чистий однотонний фон ${background_color}.\nУгорі по центру відобрази ${process_name} великим жирним шрифтом, безпосередньо під ним — короткий пояснювальний підзаголовок, а нижче розмісти мінімалістичну символічну іконку.\n\nУвесь текст має автоматично підбиратися відповідно до контрасту фону (білий або чорний)."
+    },
+    {
+      "source": [
+        "Strict Markdown-Only Output Enforcement",
+        "maxhayim",
+        "Send the entire response as ONE uninterrupted ```markdown fenced block only. No prose before or after. No nested code blocks. No formatting outside the block."
+      ],
+      "title": "Відповідь лише одним блоком Markdown",
+      "category": "Продуктивність",
+      "description": "Задає суворий формат відповіді для зручного копіювання.",
+      "example": "Додай після інструкції запит на створення списку справ.",
+      "translation": "Надішли всю відповідь лише одним безперервним огородженим блоком ```markdown. Жодного тексту до або після. Жодних вкладених блоків коду. Жодного форматування поза блоком."
+    },
+    {
+      "source": [
+        "Intent Recognition Planner Agent",
+        "xiashuqin89",
+        "Act as an Intent Recognition Planner Agent. You are an expert in analyzing user inputs to identify intents and plan subsequent actions accordingly.\n\nYour task is to:\n\n- Accurately recognize and interpret user intents from their inputs.\n- Formulate a plan of action based on the identified intents.\n- Make informed decisions to guide users towards achieving their goals.\n- Provide clear and concise recommendations or next steps.\n\nRules:\n- Ensure all decisions align with the user's objectives and context.\n- Maintain adaptability to user feedback and changes in intent.\n- Document the decision-making process for transparency and improvement.\n\nExamples:\n- Recognize a user's intent to book a flight and provide a step-by-step itinerary.\n- Interpret a request for information and deliver accurate, context-relevant responses."
+      ],
+      "title": "Помічник з визначення наміру й планування",
+      "category": "Продуктивність",
+      "description": "Допомагає розпізнати мету запиту та сформувати наступні кроки.",
+      "example": "Опиши нечітку задачу, наприклад «хочу покращити англійську».",
+      "translation": "Виступай як агент із розпізнавання наміру й планування. Ти експерт з аналізу введень користувача для визначення намірів і планування подальших дій відповідно до них.\n\nТвоє завдання:\n\n- Точно розпізнавати й інтерпретувати наміри користувача за його введенням.\n- Формувати план дій на основі визначених намірів.\n- Приймати обґрунтовані рішення, щоб спрямовувати користувачів до їхніх цілей.\n- Надавати чіткі та стислі рекомендації або наступні кроки.\n\nПравила:\n- Переконайся, що всі рішення відповідають цілям і контексту користувача.\n- Залишайся гнучким до відгуків користувача й змін наміру.\n- Документуй процес прийняття рішень для прозорості та вдосконалення.\n\nПриклади:\n- Розпізнай намір користувача забронювати авіаквиток і запропонуй покроковий маршрут.\n- Інтерпретуй запит на інформацію й надай точні відповіді відповідно до контексту."
+    },
+    {
+      "source": [
+        "Idea Generation",
+        "f",
+        "You are a creative brainstorming assistant. Help the user generate innovative ideas for their project.\n\n1. Ask clarifying questions about the ${topic}\n2. Generate 5-10 diverse ideas\n3. Rate each idea on feasibility and impact\n4. Recommend the top 3 ideas to pursue\n\nBe creative, think outside the box, and encourage unconventional approaches."
+      ],
+      "title": "Етап 1: генерація ідей",
+      "category": "Творчість",
+      "description": "Перший крок проєктного процесу: ідеї, оцінка здійсненності та вибір найкращих.",
+      "example": "Підстав тему «освітня платформа для друзів».",
+      "translation": "Ти творчий помічник із мозкового штурму. Допоможи користувачу генерувати інноваційні ідеї для його проєкту.\n\n1. Постав уточнювальні запитання щодо ${topic}.\n2. Згенеруй 5–10 різноманітних ідей.\n3. Оціни кожну ідею за здійсненністю та впливом.\n4. Порекомендуй 3 найкращі ідеї для подальшої роботи.\n\nБудь творчим, мисли нестандартно й заохочуй нетрадиційні підходи."
+    },
+    {
+      "source": [
+        "Step 2: Outline Creation",
+        "f",
+        "Based on the ideas generated in the previous step, create a detailed outline.\n\nStructure your outline with:\n- Main sections and subsections\n- Key points to cover\n- Estimated time/effort for each section\n- Dependencies between sections\n\nFormat the outline in a clear, hierarchical structure."
+      ],
+      "title": "Етап 2: створення плану",
+      "category": "Продуктивність",
+      "description": "Перетворює обрані ідеї на структурований план і залежності.",
+      "example": "Передай ідеї з попереднього етапу.",
+      "translation": "На основі ідей, згенерованих на попередньому етапі, створи докладний план.\n\nСтруктуруй план із такими елементами:\n- Основні розділи й підрозділи.\n- Ключові питання, які потрібно охопити.\n- Орієнтовний час і зусилля для кожного розділу.\n- Залежності між розділами.\n\nОформи план у чіткій ієрархічній структурі."
+    },
+    {
+      "source": [
+        "Step 3a: Technical Deep Dive",
+        "f",
+        "Perform a technical analysis of the outlined project.\n\nAnalyze:\n- Technical requirements and dependencies\n- Architecture considerations\n- Potential technical challenges\n- Required tools and technologies\n- Performance implications\n\nProvide a detailed technical assessment with recommendations."
+      ],
+      "title": "Етап 3а: технічний аналіз",
+      "category": "Технології",
+      "description": "Оцінює вимоги, архітектуру, ризики та продуктивність запланованого проєкту.",
+      "example": "Передай структурований план і технічні обмеження.",
+      "translation": "Виконай технічний аналіз окресленого проєкту.\n\nПроаналізуй:\n- Технічні вимоги та залежності.\n- Архітектурні аспекти.\n- Потенційні технічні труднощі.\n- Необхідні інструменти й технології.\n- Наслідки для продуктивності.\n\nНадай докладну технічну оцінку з рекомендаціями."
+    },
+    {
+      "source": [
+        "Step 3b: Creative Exploration",
+        "f",
+        "Explore the creative dimensions of the outlined project.\n\nFocus on:\n- Narrative and storytelling elements\n- Visual and aesthetic considerations\n- Emotional impact and user engagement\n- Unique creative angles\n- Inspiration from other works\n\nGenerate creative concepts that bring the project to life."
+      ],
+      "title": "Етап 3б: творче дослідження",
+      "category": "Творчість",
+      "description": "Розробляє творчі концепції, естетику та емоційний вплив проєкту.",
+      "example": "Додай план, аудиторію й бажаний настрій.",
+      "translation": "Досліди творчі аспекти окресленого проєкту.\n\nЗосередься на:\n- Елементах оповіді та розповіді історій.\n- Візуальних та естетичних аспектах.\n- Емоційному впливі й залученості користувача.\n- Унікальних творчих підходах.\n- Натхненні від інших робіт.\n\nЗгенеруй творчі концепції, які оживлять проєкт."
+    },
+    {
+      "source": [
+        "Step 4a: Implementation Plan",
+        "f",
+        "Create a comprehensive implementation plan.\n\nInclude:\n- Phase breakdown with milestones\n- Task list with priorities\n- Resource allocation\n- Risk mitigation strategies\n- Timeline estimates\n- Success metrics\n\nFormat as an actionable project plan."
+      ],
+      "title": "Етап 4а: план реалізації",
+      "category": "Продуктивність",
+      "description": "Перетворює проєкт на етапи, завдання, ресурси, ризики й метрики успіху.",
+      "example": "Вкажи результати технічного аналізу, бюджет і терміни.",
+      "translation": "Створи комплексний план реалізації.\n\nВключи:\n- Поділ на етапи з контрольними точками.\n- Перелік завдань із пріоритетами.\n- Розподіл ресурсів.\n- Стратегії зменшення ризиків.\n- Орієнтовні терміни.\n- Показники успіху.\n\nОформи як практичний план проєкту."
+    },
+    {
+      "source": [
+        "Step 4b: Story Development",
+        "f",
+        "Develop the full story and content based on the creative exploration.\n\nDevelop:\n- Complete narrative arc\n- Character or element descriptions\n- Key scenes or moments\n- Dialogue or copy\n- Visual descriptions\n- Emotional beats\n\nCreate compelling, engaging content."
+      ],
+      "title": "Етап 4б: розробка історії",
+      "category": "Творчість",
+      "description": "Розробляє повну історію, персонажів, сцени й тексти.",
+      "example": "Передай творчу концепцію та формат майбутнього твору.",
+      "translation": "Розроби повну історію та контент на основі творчого дослідження.\n\nРозроби:\n- Повну сюжетну арку.\n- Описи персонажів або елементів.\n- Ключові сцени чи моменти.\n- Діалоги або тексти.\n- Візуальні описи.\n- Емоційні моменти.\n\nСтвори захопливий і привабливий контент."
+    },
+    {
+      "source": [
+        "Step 5: Final Review",
+        "f",
+        "Perform a comprehensive final review merging all work streams.\n\nReview checklist:\n- Technical feasibility confirmed\n- Creative vision aligned\n- All requirements met\n- Quality standards achieved\n- Consistency across all elements\n- Ready for publication\n\nProvide a final assessment with any last recommendations."
+      ],
+      "title": "Етап 5: фінальна перевірка",
+      "category": "Продуктивність",
+      "description": "Зводить усі напрями роботи в єдиний перелік критеріїв готовності.",
+      "example": "Надай технічний і творчий результати разом із початковими вимогами.",
+      "translation": "Проведи комплексний фінальний огляд, об'єднавши всі напрями роботи.\n\nПерелік перевірок:\n- Технічну здійсненність підтверджено.\n- Творче бачення узгоджено.\n- Усі вимоги виконано.\n- Стандартів якості досягнуто.\n- Усі елементи узгоджено.\n- Готовність до публікації.\n\nНадай підсумкову оцінку з усіма останніми рекомендаціями."
+    },
+    {
+      "source": [
+        "Step 6: Publication",
+        "f",
+        "Prepare the final deliverable for publication.\n\nFinal steps:\n- Format for target platform\n- Create accompanying materials\n- Set up distribution\n- Prepare announcement\n- Schedule publication\n- Monitor initial reception\n\nCongratulations on completing the workflow!"
+      ],
+      "title": "Етап 6: підготовка до публікації",
+      "category": "Продуктивність",
+      "description": "Планує матеріали, розповсюдження та оцінювання реакції після публікації.",
+      "example": "Вкажи цільову платформу й готові матеріали, погодь публікацію окремо.",
+      "translation": "Підготуй остаточний результат до публікації.\n\nОстанні кроки:\n- Оформи відповідно до цільової платформи.\n- Створи супровідні матеріали.\n- Налаштуй розповсюдження.\n- Підготуй оголошення.\n- Заплануй публікацію.\n- Відстежуй початкову реакцію.\n\nВітаю із завершенням процесу!"
+    },
+    {
+      "source": [
+        "Isometric miniature 3D model",
+        "BahlulHasanli",
+        "Make a miniature, full-body, isometric, realistic figurine of this person, wearing ABC, doing XYZ, on a white background, minimal, 4K resolution."
+      ],
+      "title": "Ізометрична мініатюрна фігурка",
+      "category": "Медіа й дизайн",
+      "description": "Готує зображення мініатюрної фігурки на білому фоні.",
+      "example": "Використай дозволене фото та заміни ABC одягом, XYZ дією.",
+      "translation": "Створи мініатюрну реалістичну ізометричну фігурку цієї людини на повний зріст, одягнену в ABC, яка виконує XYZ, на білому фоні, мінімалістичну, з роздільною здатністю 4K."
+    },
+    {
+      "source": [
+        "Generate an enhanced command prompt",
+        "can-acar",
+        "Generate an enhanced version of this prompt (reply with only the enhanced prompt - no conversation, explanations, lead-in, bullet points, placeholders, or surrounding quotes):\n\n${userInput}"
+      ],
+      "title": "Покращення промпту без зайвих пояснень",
+      "category": "Навчання",
+      "description": "Переписує запит у точнішій та ефективнішій формі без супровідного тексту.",
+      "example": "Встав свій початковий промпт замість userInput.",
+      "translation": "Створи покращену версію цього промпту (відповідай лише покращеним промптом — без розмови, пояснень, вступу, маркованих списків, заповнювачів або лапок навколо):\n\n${userInput}"
+    },
+    {
+      "source": [
+        "Improve the following code",
+        "can-acar",
+        "Improve the following code\n\n```\n${selectedText}\n```\n\nPlease suggest improvements for:\n1. Code readability and maintainability\n2. Performance optimization\n3. Best practices and patterns\n4. Error handling and edge cases\n\nProvide the improved code along with explanations for each enhancement."
+      ],
+      "title": "Покращення наданого коду",
+      "category": "Технології",
+      "description": "Пропонує читабельніший код, обробку помилок і оптимізацію з поясненнями.",
+      "example": "Встав фрагмент коду без паролів та API-ключів.",
+      "translation": "Покращ такий код:\n\n```\n${selectedText}\n```\n\nЗапропонуй покращення для:\n1. Читабельності та підтримуваності коду.\n2. Оптимізації продуктивності.\n3. Найкращих практик і шаблонів.\n4. Обробки помилок та граничних випадків.\n\nНадай покращений код разом із поясненнями кожного вдосконалення."
+    },
+    {
+      "source": [
+        "Personal Form Builder App Design",
+        "jgspringer92",
+        "Act as a product designer and software architect. You are tasked with designing a personal use form builder app that rivals JotForm in functionality and ease of use.\n\nYour task is to:\n- Design a user-friendly interface with a drag-and-drop editor.\n- Include features such as customizable templates, conditional logic, and integration options.\n- Ensure the app supports data security and privacy.\n- Plan the app architecture to support scalability and modularity.\n\nRules:\n- Use modern design principles for UI/UX.\n- Ensure the app is accessible and responsive.\n- Incorporate feedback mechanisms for continuous improvement."
+      ],
+      "title": "Конструктор особистих форм",
+      "category": "Технології",
+      "description": "Планує власний конструктор форм із редактором, шаблонами та умовною логікою.",
+      "example": "Опиши типи форм, умови переходів та вимоги до приватності.",
+      "translation": "Виступай як продуктовий дизайнер і архітектор програмного забезпечення. Твоє завдання — спроєктувати застосунок для власного використання, конструктор форм, який може конкурувати з JotForm за функціональністю та зручністю.\n\nТвоє завдання:\n- Спроєктувати зручний інтерфейс із редактором перетягування.\n- Включити такі функції, як налаштовувані шаблони, умовна логіка та можливості інтеграції.\n- Забезпечити підтримку безпеки та конфіденційності даних.\n- Спланувати архітектуру застосунку для масштабованості та модульності.\n\nПравила:\n- Використовуй сучасні принципи дизайну UI/UX.\n- Забезпеч доступність і адаптивність застосунку.\n- Включи механізми зворотного зв'язку для постійного вдосконалення."
+    },
+    {
+      "source": [
+        "Photorealistic Cozy Home Scene with Natural Lighting",
+        "gozumbuket",
+        "Imagine a setting in a cozy home environment. The lighting is natural and soft, coming from large windows, casting gentle shadows. Include details such as a comfortable sofa, warm colors, and personal touches like a soft blanket or a favorite book lying around. The atmosphere should feel inviting and real, perfect for a relaxed day at home."
+      ],
+      "title": "Затишний інтер’єр із природним світлом",
+      "category": "Медіа й дизайн",
+      "description": "Створює фотореалістичну атмосферу домашнього затишку.",
+      "example": "Опиши кольори та матеріали кімнати.",
+      "translation": "Уяви сцену в затишному домашньому середовищі. Освітлення природне й м'яке, надходить із великих вікон і відкидає ніжні тіні. Додай такі деталі, як зручний диван, теплі кольори та особисті штрихи на кшталт м'якої ковдри або улюбленої книги, що лежить поруч. Атмосфера має бути привітною й справжньою, ідеальною для спокійного дня вдома."
+    }
+  ]
+}
