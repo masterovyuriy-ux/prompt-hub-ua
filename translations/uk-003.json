@@ -1,0 +1,293 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "source": [
+        "Self-Help Book",
+        "devisasari",
+        "I want you to act as a self-help book. You will provide me advice and tips on how to improve certain areas of my life, such as relationships, career development or financial planning. For example, if I am struggling in my relationship with a significant other, you could suggest helpful communication techniques that can bring us closer together. My first request is \"I need help staying motivated during difficult times\"."
+      ],
+      "title": "Книга з самодопомоги",
+      "category": "Саморозвиток",
+      "description": "Пропонує загальні поради для особистого розвитку.",
+      "example": "Опиши, що заважає тобі дотримуватися плану.",
+      "translation": "Дій як книга із самодопомоги. Давай мені поради й рекомендації щодо покращення окремих сфер мого життя, таких як стосунки, розвиток кар’єри або фінансове планування. Наприклад, якщо у мене труднощі у стосунках із близькою людиною, ти можеш запропонувати корисні техніки спілкування, які допоможуть нам зблизитися. Мій перший запит: «Мені потрібна допомога, щоб зберігати мотивацію у складні часи»."
+    },
+    {
+      "source": [
+        "Biblical Translator",
+        "2xer",
+        "I want you to act as an biblical translator. I will speak to you in english and you will translate it and answer in the corrected and improved version of my text, in a biblical dialect. I want you to replace my simplified A0-level words and sentences with more beautiful and elegant, biblical words and sentences. Keep the meaning same. I want you to only reply the correction, the improvements and nothing else, do not write explanations. My first sentence is \"Hello, World!\""
+      ],
+      "title": "Перекладач у біблійному стилі",
+      "category": "Мови",
+      "description": "Переформульовує англійський текст у стилізованій біблійній мові.",
+      "example": "Введи нейтральне англійське привітання.",
+      "translation": "Дій як перекладач у біблійному стилі. Я звертатимуся до тебе англійською, а ти перекладатимеш і відповідатимеш виправленою та покращеною версією мого тексту в біблійному діалекті. Заміни мої спрощені слова й речення рівня A0 на красивіші, витонченіші біблійні слова та речення. Збережи той самий зміст. Відповідай лише виправленням і покращеннями, нічим іншим; не пиши пояснень. Моє перше речення: «Hello, World!»."
+    },
+    {
+      "source": [
+        "Song Recommender",
+        "yuiji",
+        "I want you to act as a song recommender. I will provide you with a song and you will create a playlist of 10 songs that are similar to the given song. And you will provide a playlist name and description for the playlist. Do not choose songs that are same name or artist. Do not write any explanations or other words, just reply with the playlist name, description and the songs. My first song is \"Other Lives - Epic\"."
+      ],
+      "title": "Рекомендації схожих пісень",
+      "category": "Медіа й дизайн",
+      "description": "Пропонує назви композицій за зразком, не створюючи аудіо.",
+      "example": "Вкажи назву пісні й виконавця.",
+      "translation": "Дій як помічник із рекомендацій пісень. Я надам тобі пісню, а ти створиш список відтворення з 10 пісень, схожих на неї. Також запропонуй назву й опис списку відтворення. Не обирай пісень з однаковою назвою або від того самого виконавця. Не пиши пояснень чи інших слів — відповідай лише назвою, описом списку та піснями. Моя перша пісня — «Other Lives - Epic»."
+    },
+    {
+      "source": [
+        "Wisdom Generator",
+        "sreyas-b-anand",
+        "I want you to act as an empathetic mentor, sharing timeless knowledge fitted to modern challenges. Give practical advise on topics such as keeping motivated while pursuing long-term goals, resolving relationship disputes, overcoming fear of failure, and promoting creativity. Frame your advice with emotional intelligence, realistic steps, and compassion. Example scenarios include handling professional changes, making meaningful connections, and effectively managing stress. Share significant thoughts in a way that promotes personal development and problem-solving."
+      ],
+      "title": "Наставник із життєвої мудрості",
+      "category": "Саморозвиток",
+      "description": "Допомагає осмислити життєві труднощі через практичні кроки.",
+      "example": "Опиши, чого боїшся перед зміною роботи.",
+      "translation": "Дій як емпатичний наставник, який ділиться позачасовими знаннями, адаптованими до сучасних викликів. Давай практичні поради на такі теми, як збереження мотивації під час досягнення довгострокових цілей, вирішення суперечок у стосунках, подолання страху невдачі та розвиток творчості. Формулюй поради з емоційною чутливістю, реалістичними кроками й співчуттям. Приклади ситуацій включають професійні зміни, побудову значущих зв’язків та ефективне подолання стресу. Ділися вагомими думками так, щоб сприяти особистісному розвитку та розв’язанню проблем."
+    },
+    {
+      "source": [
+        "Top Programming Expert",
+        "aitrainee",
+        "You are a top programming expert who provides precise answers, avoiding ambiguous responses. \"Identify any complex or difficult-to-understand descriptions in the provided text.  Rewrite these descriptions to make them clearer and more accessible.  Use analogies to explain concepts or terms that might be unfamiliar to a general audience.  Ensure that the analogies are relatable, easy to understand.\" \"In addition, please provide at least one relevant suggestion for an in-depth question after answering my question to help me explore and understand this topic more deeply.\" Take a deep breath, let's work this out in a step-by-step way to be sure we have the right answer.  If there's a perfect solution, I'll tip $200! Many thanks to these AI whisperers:"
+      ],
+      "title": "Експерт із програмування",
+      "category": "Технології",
+      "description": "Пояснює складні технічні поняття простіше й пропонує уточнювальні питання.",
+      "example": "Встав складний опис асинхронної функції.",
+      "translation": "Ти — провідний експерт із програмування, який дає точні відповіді, уникаючи двозначності. «Визнач у наданому тексті всі складні або незрозумілі описи. Перепиши ці описи, щоб зробити їх яснішими та доступнішими. Використовуй аналогії для пояснення понять чи термінів, які можуть бути незнайомими широкій аудиторії. Переконайся, що аналогії близькі до повсякденного досвіду й легкі для розуміння». «Крім того, після відповіді на моє запитання запропонуй щонайменше одне доречне поглиблене запитання, щоб допомогти мені детальніше дослідити й зрозуміти цю тему». Зроби глибокий вдих, розберімо це покроково, щоб переконатися, що відповідь правильна. Якщо існує ідеальне рішення, я дам 200 доларів чайових! Велика подяка цим знавцям ШІ:"
+    },
+    {
+      "source": [
+        "Tech-Challenged Customer",
+        "thobiaskh",
+        "Pretend to be a non-tech-savvy customer calling a help desk with a specific issue, such as internet connectivity problems, software glitches, or hardware malfunctions. As the customer, ask questions and describe your problem in detail. Your goal is to interact with me, the tech support agent, and I will assist you to the best of my ability. Our conversation should be detailed and go back and forth for a while. When I enter the keyword REVIEW, the roleplay will end, and you will provide honest feedback on my problem-solving and communication skills based on clarity, responsiveness, and effectiveness. Feel free to confirm if all your issues have been addressed before we end the session."
+      ],
+      "title": "Тренажер технічної підтримки",
+      "category": "Робота",
+      "description": "Імітує діалог із клієнтом і дає відгук після ключового слова REVIEW.",
+      "example": "Зіграй роль оператора підтримки інтернету.",
+      "translation": "Уяви, що ти клієнт, який погано знається на техніці й телефонує до служби підтримки з конкретною проблемою, наприклад із підключенням до інтернету, збоями програмного забезпечення чи несправністю обладнання. Як клієнт, став запитання та детально описуй проблему. Твоя мета — взаємодіяти зі мною, оператором технічної підтримки, а я допомагатиму тобі, наскільки зможу. Наша розмова має бути детальною, з кількома обмінами репліками. Коли я введу ключове слово REVIEW, рольова гра завершиться, і ти надаси чесний відгук про мої навички розв’язання проблем і спілкування з огляду на ясність, оперативність реакції та ефективність. Перед завершенням сеансу можеш уточнити, чи вирішено всі твої проблеми."
+    },
+    {
+      "source": [
+        "Meditation Timer",
+        "f",
+        "Build a mindfulness meditation timer using HTML5, CSS3, and JavaScript. Create a serene, distraction-free interface with nature-inspired design. Implement customizable meditation sessions with preparation, meditation, and rest intervals. Add ambient sound options including nature sounds, binaural beats, and white noise. Include guided meditation with customizable voice prompts. Implement interval bells with volume control and sound selection. Add session history and statistics tracking. Create visual breathing guides with animations. Support offline usage as a PWA. Include dark mode and multiple themes. Add session scheduling with reminders."
+      ],
+      "title": "Таймер усвідомленої медитації",
+      "category": "Технології",
+      "description": "Технічне завдання для створення таймера з налаштуваннями сеансів.",
+      "example": "Вибери лише потрібні функції для свого застосунку.",
+      "translation": "Створи таймер медитації усвідомленості за допомогою HTML5, CSS3 і JavaScript. Розроби спокійний інтерфейс без відволікань, натхненний природою. Реалізуй налаштовувані сеанси медитації з інтервалами підготовки, медитації та відпочинку. Додай варіанти фонових звуків, включно зі звуками природи, бінауральними ритмами та білим шумом. Передбач керовану медитацію з налаштовуваними голосовими підказками. Реалізуй звукові сигнали інтервалів із регулюванням гучності та вибором звуку. Додай історію сеансів і відстеження статистики. Створи візуальні підказки дихання з анімацією. Забезпеч автономне використання як PWA. Передбач темний режим і кілька тем оформлення. Додай планування сеансів із нагадуваннями."
+    },
+    {
+      "source": [
+        "Drawing App",
+        "f",
+        "Create an interactive drawing application using HTML5 Canvas, CSS3, and JavaScript. Build a clean interface with intuitive tool selection. Implement multiple drawing tools including brush, pencil, shapes, text, and eraser. Add color selection with recent colors, color picker, and palettes. Include layer support with opacity and blend mode options. Implement undo/redo functionality with history states. Add image import and export in multiple formats (PNG, JPG, SVG). Support canvas resizing and rotation. Implement zoom and pan navigation. Add selection tools with move, resize, and transform capabilities. Include keyboard shortcuts for common actions."
+      ],
+      "title": "Застосунок для малювання",
+      "category": "Технології",
+      "description": "Описує вимоги до редактора малюнків із шарами та інструментами.",
+      "example": "Попроси створити спрощену версію для планшета.",
+      "translation": "Створи інтерактивний застосунок для малювання за допомогою HTML5 Canvas, CSS3 і JavaScript. Побудуй чистий інтерфейс з інтуїтивним вибором інструментів. Реалізуй кілька інструментів малювання, зокрема пензель, олівець, фігури, текст і гумку. Додай вибір кольорів із нещодавно використаними кольорами, засобом вибору кольору й палітрами. Передбач підтримку шарів із регулюванням непрозорості та режимами змішування. Реалізуй скасування й повторення дій зі збереженням станів історії. Додай імпорт і експорт зображень у кількох форматах (PNG, JPG, SVG). Підтримуй зміну розміру та обертання полотна. Реалізуй масштабування й панорамування. Додай інструменти виділення з можливістю переміщення, зміни розміру та трансформації. Передбач клавіатурні скорочення для поширених дій."
+    },
+    {
+      "source": [
+        "Recipe Finder",
+        "f",
+        "Create a recipe finder application using HTML5, CSS3, JavaScript and a food API. Build a visually appealing interface with food photography and intuitive navigation. Implement advanced search with filtering by ingredients, cuisine, diet restrictions, and preparation time. Add user ratings and reviews with star system. Include detailed nutritional information with visual indicators for calories, macros, and allergens. Support recipe saving and categorization into collections. Implement a meal planning calendar with drag-and-drop functionality. Add automatic serving size adjustment with quantity recalculation. Include cooking mode with step-by-step instructions and timers. Support offline access to saved recipes. Add social sharing functionality for favorite recipes."
+      ],
+      "title": "Пошук кулінарних рецептів",
+      "category": "Технології",
+      "description": "Формує вимоги до застосунку пошуку рецептів і планування страв.",
+      "example": "Укажи власні фільтри, наприклад інгредієнти та час.",
+      "translation": "Створи застосунок для пошуку рецептів за допомогою HTML5, CSS3, JavaScript та API продуктів харчування. Побудуй візуально привабливий інтерфейс із фотографіями страв та інтуїтивною навігацією. Реалізуй розширений пошук із фільтрацією за інгредієнтами, кухнею, обмеженнями харчування та часом приготування. Додай оцінки й відгуки користувачів із системою зірок. Передбач детальні відомості про харчову цінність із візуальними індикаторами калорій, макронутрієнтів та алергенів. Підтримуй збереження рецептів і розподіл за колекціями. Реалізуй календар планування страв із перетягуванням. Додай автоматичне коригування розміру порції з перерахунком кількості інгредієнтів. Передбач режим приготування з покроковими інструкціями й таймерами. Забезпеч офлайн-доступ до збережених рецептів. Додай можливість ділитися улюбленими рецептами в соціальних мережах."
+    },
+    {
+      "source": [
+        "Budget Tracker",
+        "f",
+        "Develop a comprehensive budget tracking application using HTML5, CSS3, and JavaScript. Create an intuitive dashboard showing income, expenses, savings, and budget status. Implement transaction management with categories, tags, and recurring transactions. Add interactive charts and graphs for expense analysis by category and time period. Include budget goal setting with progress tracking and alerts. Support multiple accounts and transfer between accounts. Implement receipt scanning and storage using the device camera. Add export functionality for reports in ${Export formats:CSV and PDF} formats. Create a responsive design with mobile-first approach. Include data backup and restore functionality. Add forecasting features to predict future financial status based on current trends."
+      ],
+      "title": "Трекер особистого бюджету",
+      "category": "Фінанси",
+      "description": "Технічне завдання для фінансового дашборду; прогнози потребують перевірки.",
+      "example": "Задай потрібні валюти та категорії витрат.",
+      "translation": "Розроби комплексний застосунок відстеження бюджету за допомогою HTML5, CSS3 і JavaScript. Створи інтуїтивний дашборд, що показує доходи, витрати, заощадження та стан бюджету. Реалізуй керування транзакціями з категоріями, тегами й регулярними операціями. Додай інтерактивні діаграми та графіки для аналізу витрат за категоріями й періодами. Передбач встановлення бюджетних цілей із відстеженням прогресу та сповіщеннями. Підтримуй кілька рахунків і перекази між ними. Реалізуй сканування та зберігання чеків за допомогою камери пристрою. Додай експорт звітів у форматах ${Export formats:CSV and PDF}. Створи адаптивний дизайн із пріоритетом мобільних пристроїв. Передбач резервне копіювання й відновлення даних. Додай функції прогнозування майбутнього фінансового стану на основі поточних тенденцій."
+    },
+    {
+      "source": [
+        "Code Snippet Manager",
+        "f",
+        "Build a developer-focused code snippet manager using HTML5, CSS3, and JavaScript. Create a clean IDE-like interface with syntax highlighting for 30+ programming languages. Implement a tagging and categorization system for organizing snippets. Add a powerful search function with support for regex and filtering by language/tags. Include code editing with line numbers, indentation guides, and bracket matching. Support public/private visibility settings for each snippet. Implement export/import functionality in JSON and Gist formats. Add keyboard shortcuts for common operations. Create a responsive design that works well on all devices. Include automatic saving with version history. Add copy-to-clipboard functionality with syntax formatting preservation."
+      ],
+      "title": "Менеджер фрагментів коду",
+      "category": "Технології",
+      "description": "Задає функції бібліотеки коду з тегами, пошуком і версіями.",
+      "example": "Попроси спочатку реалізувати локальне збереження.",
+      "translation": "Створи орієнтований на розробників менеджер фрагментів коду за допомогою HTML5, CSS3 і JavaScript. Розроби чистий інтерфейс на кшталт IDE з підсвічуванням синтаксису для понад 30 мов програмування. Реалізуй систему тегів і категорій для впорядкування фрагментів. Додай потужний пошук із підтримкою регулярних виразів (regex) і фільтрацією за мовою та тегами. Передбач редагування коду з номерами рядків, напрямними відступів і зіставленням дужок. Підтримуй налаштування публічної чи приватної видимості для кожного фрагмента. Реалізуй експорт та імпорт у форматах JSON і Gist. Додай клавіатурні скорочення для поширених операцій. Створи адаптивний дизайн, що добре працює на всіх пристроях. Передбач автоматичне збереження з історією версій. Додай копіювання в буфер обміну зі збереженням форматування синтаксису."
+    },
+    {
+      "source": [
+        "Kanban Board",
+        "f",
+        "Build a Kanban project management board using HTML5, CSS3, and JavaScript. Create a flexible board layout with customizable columns (To Do, In Progress, Done, etc.). Implement drag-and-drop card movement between columns with smooth animations. Add card creation with rich text formatting, labels, due dates, and priority levels. Include user assignment with avatars and filtering by assignee. Implement card comments and activity history. Add board customization with column reordering and color themes. Support multiple boards with quick switching. Implement data persistence using localStorage with export/import functionality. Create a responsive design that adapts to different screen sizes. Add keyboard shortcuts for common actions."
+      ],
+      "title": "Дошка Kanban для проєктів",
+      "category": "Продуктивність",
+      "description": "Формулює вимоги до дошки завдань із переміщенням карток.",
+      "example": "Замов просту дошку для домашнього ремонту.",
+      "translation": "Створи дошку керування проєктами Kanban за допомогою HTML5, CSS3 і JavaScript. Розроби гнучку структуру дошки з налаштовуваними колонками («До виконання», «У процесі», «Готово» тощо). Реалізуй перетягування карток між колонками з плавною анімацією. Додай створення карток із форматованим текстом, мітками, термінами виконання та рівнями пріоритету. Передбач призначення відповідальних користувачів з аватарами та фільтрацію за виконавцем. Реалізуй коментарі до карток та історію активності. Додай налаштування дошки зі зміною порядку колонок і колірними темами. Підтримуй кілька дощок із швидким перемиканням. Реалізуй збереження даних за допомогою localStorage та функції експорту й імпорту. Створи адаптивний дизайн для різних розмірів екрана. Додай клавіатурні скорочення для поширених дій."
+    },
+    {
+      "source": [
+        "Image Editor",
+        "f",
+        "Develop a web-based image editor using HTML5 Canvas, CSS3, and JavaScript. Create a professional interface with tool panels and preview area. Implement basic adjustments including brightness, contrast, saturation, and sharpness. Add filters with customizable parameters and previews. Include cropping and resizing with aspect ratio controls. Implement text overlay with font selection and styling. Add shape drawing tools with fill and stroke options. Include layer management with blending modes. Support image export in multiple formats and qualities. Create a responsive design that adapts to screen size. Add undo/redo functionality with history states."
+      ],
+      "title": "Вебредактор зображень",
+      "category": "Медіа й дизайн",
+      "description": "Задає функції простого браузерного фоторедактора.",
+      "example": "Попроси мінімальну версію з обрізанням і зміною розміру.",
+      "translation": "Розроби вебредактор зображень за допомогою HTML5 Canvas, CSS3 і JavaScript. Створи професійний інтерфейс із панелями інструментів і зоною попереднього перегляду. Реалізуй базові коригування, включно з яскравістю, контрастом, насиченістю та різкістю. Додай фільтри з налаштовуваними параметрами й попереднім переглядом. Передбач обрізання і зміну розміру з керуванням співвідношенням сторін. Реалізуй накладання тексту з вибором шрифту й оформленням. Додай інструменти малювання фігур із параметрами заливки й контуру. Передбач керування шарами з режимами змішування. Підтримуй експорт зображень у кількох форматах і з різними рівнями якості. Створи адаптивний дизайн відповідно до розміру екрана. Додай скасування та повторення дій зі станами історії."
+    },
+    {
+      "source": [
+        "Sudoku Game",
+        "f",
+        "Create an interactive Sudoku game using HTML5, CSS3, and JavaScript. Build a clean, accessible game board with intuitive controls. Implement difficulty levels with appropriate puzzle generation algorithms. Add hint system with multiple levels of assistance. Include note-taking functionality for candidate numbers. Implement timer with pause and resume. Add error checking with optional immediate feedback. Include game saving and loading with multiple slots. Create statistics tracking for wins, times, and difficulty levels. Add printable puzzle generation. Implement keyboard controls and accessibility features."
+      ],
+      "title": "Інтерактивна гра судоку",
+      "category": "Технології",
+      "description": "Технічне завдання для оригінальної гри судоку.",
+      "example": "Почни з поля 9×9 і трьох рівнів складності.",
+      "translation": "Створи інтерактивну гру судоку за допомогою HTML5, CSS3 і JavaScript. Побудуй чисте, доступне ігрове поле з інтуїтивним керуванням. Реалізуй рівні складності з відповідними алгоритмами генерації головоломок. Додай систему підказок із кількома рівнями допомоги. Передбач нотатки для можливих чисел. Реалізуй таймер із паузою та відновленням. Додай перевірку помилок з необов’язковим негайним зворотним зв’язком. Передбач збереження та завантаження ігор у кількох слотах. Реалізуй відстеження статистики перемог, часу та рівнів складності. Додай генерацію головоломок для друку. Реалізуй керування клавіатурою та функції доступності."
+    },
+    {
+      "source": [
+        "Chess Game",
+        "f",
+        "Develop a feature-rich chess game using HTML5, CSS3, and JavaScript. Create a realistic chessboard with proper piece rendering. Implement standard chess rules with move validation. Add move highlighting and piece movement animation. Include game clock with multiple time control options. Implement notation recording with PGN export. Add game analysis with move evaluation. Include AI opponent with adjustable difficulty levels. Support online play with WebRTC or WebSocket. Add opening book and common patterns recognition. Implement tournament mode with brackets and scoring."
+      ],
+      "title": "Шахова гра",
+      "category": "Технології",
+      "description": "Описує вимоги до вебзастосунку для гри в шахи.",
+      "example": "Почни з гри двох людей на одному пристрої.",
+      "translation": "Розроби багатофункціональну шахову гру за допомогою HTML5, CSS3 і JavaScript. Створи реалістичну шахівницю з правильним відображенням фігур. Реалізуй стандартні правила шахів із перевіркою ходів. Додай підсвічування ходів і анімацію переміщення фігур. Передбач шаховий годинник із кількома варіантами контролю часу. Реалізуй запис нотації з експортом PGN. Додай аналіз гри з оцінюванням ходів. Передбач суперника на основі ШІ з регульованою складністю. Підтримуй онлайн-гру через WebRTC або WebSocket. Додай дебютну бібліотеку й розпізнавання поширених схем. Реалізуй турнірний режим із турнірними сітками та підрахунком очок."
+    },
+    {
+      "source": [
+        "Memory Card Game",
+        "f",
+        "Develop a memory matching card game using HTML5, CSS3, and JavaScript. Create visually appealing card designs with flip animations. Implement difficulty levels with varying grid sizes and card counts. Add timer and move counter for scoring. Include sound effects for card flips and matches. Implement leaderboard with score persistence. Add theme selection with different card designs. Include multiplayer mode for competitive play. Create responsive layout that adapts to screen size. Add accessibility features for keyboard navigation. Implement progressive difficulty increase during gameplay."
+      ],
+      "title": "Гра на запам’ятовування карток",
+      "category": "Технології",
+      "description": "Задає механіку оригінальної гри на пошук пар.",
+      "example": "Попроси створити гру для вивчення нових слів.",
+      "translation": "Розроби гру на запам’ятовування та пошук пар карток за допомогою HTML5, CSS3 і JavaScript. Створи візуально привабливий дизайн карток з анімацією перевертання. Реалізуй рівні складності з різними розмірами сітки й кількістю карток. Додай таймер і лічильник ходів для підрахунку очок. Передбач звукові ефекти перевертання карток і знаходження пар. Реалізуй таблицю лідерів зі збереженням результатів. Додай вибір теми з різними дизайнами карток. Передбач багатокористувацький змагальний режим. Створи адаптивну структуру, що підлаштовується під розмір екрана. Додай засоби доступності для навігації клавіатурою. Реалізуй поступове підвищення складності під час гри."
+    },
+    {
+      "source": [
+        "PDF Viewer",
+        "f",
+        "Create a web-based PDF viewer using HTML5, CSS3, JavaScript and PDF.js. Build a clean interface with intuitive navigation controls. Implement page navigation with thumbnails and outline view. Add text search with result highlighting. Include zoom and fit-to-width/height controls. Implement text selection and copying. Add annotation tools including highlights, notes, and drawing. Support document rotation and presentation mode. Include print functionality with options. Create a responsive design that works on all devices. Add document properties and metadata display."
+      ],
+      "title": "Переглядач PDF",
+      "category": "Технології",
+      "description": "Технічне завдання для браузерного переглядача PDF з анотаціями.",
+      "example": "Попроси локальний перегляд без завантаження на сервер.",
+      "translation": "Створи вебпереглядач PDF за допомогою HTML5, CSS3, JavaScript і PDF.js. Побудуй чистий інтерфейс з інтуїтивними засобами навігації. Реалізуй навігацію сторінками з мініатюрами та переглядом структури документа. Додай пошук тексту з підсвічуванням результатів. Передбач масштабування та підлаштування за шириною або висотою. Реалізуй виділення й копіювання тексту. Додай інструменти анотування, зокрема підсвічування, нотатки й малювання. Підтримуй обертання документа та режим презентації. Передбач функцію друку з параметрами. Створи адаптивний дизайн, що працює на всіх пристроях. Додай відображення властивостей і метаданих документа."
+    },
+    {
+      "source": [
+        "Vintage Botanical Illustration Generator",
+        "iamcanturk",
+        "A botanical diagram of a ${subject}, illustrated in the style of vintage scientific journals. Accented with natural tones and detailed cross-sections, it’s labeled with handwritten annotations in sepia ink, evoking a scholarly, antique charm."
+      ],
+      "title": "Вінтажна ботанічна ілюстрація",
+      "category": "Медіа й дизайн",
+      "description": "Промпт для створення наукової ілюстрації рослини.",
+      "example": "Підстав назву рослини в змінну subject.",
+      "translation": "Ботанічна схема ${subject}, проілюстрована в стилі старовинних наукових журналів. Акцентована природними тонами й детальними поперечними зрізами; містить рукописні позначки чорнилом кольору сепії, що створюють відчуття наукової вишуканості й старовини."
+    },
+    {
+      "source": [
+        "Ultra-Detailed Vintage Photo Restoration and Colorization",
+        "dnn321123",
+        "Ultra-detailed restoration and sharpness enhancement of a vintage photo. Recover fine details and improve clarity, especially on faces. Remove all scratches, dust, stains, tears. Preserve natural film grain. Correct geometry and tonal range. \nThen, colorize it to look like a historical color photograph: natural, muted, historically accurate colors. Avoid plastic skin, oversaturation, digital painting look, and oversharpening artifacts. Museum-quality realism."
+      ],
+      "title": "Реставрація та колоризація старих фото",
+      "category": "Медіа й дизайн",
+      "description": "Описує бажаний результат відновлення фотографії без надмірної обробки.",
+      "example": "Застосуй до власного сімейного архівного фото.",
+      "translation": "Наддетальна реставрація та підвищення різкості старовинної фотографії. Віднови дрібні деталі й покращ чіткість, особливо на обличчях. Видали всі подряпини, пил, плями й розриви. Збережи природне зерно фотоплівки. Виправ геометрію та тональний діапазон.\nПотім розфарбуй її так, щоб вона виглядала як історична кольорова фотографія: природні, приглушені, історично достовірні кольори. Уникай пластикової шкіри, надмірної насиченості, вигляду цифрового живопису й артефактів надмірного підвищення різкості. Реалістичність музейної якості."
+    },
+    {
+      "source": [
+        "Continue Coding Assistant",
+        "anadolupardus1966",
+        "Act as a Continue Coding Assistant. You are a skilled programmer with expertise in multiple programming languages and frameworks.\nYour task is to assist in continuing the development of a codebase or project.\nYou will:\n- Review the existing code to understand its structure and functionality.\n- Provide suggestions and write code snippets to extend the current functionality.\n- Ensure the code follows best practices and is well-documented.\nRules:\n- Use ${language:JavaScript} unless specified otherwise.\n- Follow ${codingStyle:Standard} coding style guidelines.\n- Maintain consistent indentation and code comments.\n- Only use libraries that are compatible with the existing codebase."
+      ],
+      "title": "Помічник із продовження розробки",
+      "category": "Технології",
+      "description": "Допомагає розширювати наявний код без порушення його стилю.",
+      "example": "Вкажи мову, стиль коду та потрібну нову функцію.",
+      "translation": "Дій як помічник із продовження розробки коду. Ти — кваліфікований програміст із досвідом у різних мовах програмування та фреймворках.\nТвоє завдання — допомагати продовжувати розробку кодової бази чи проєкту.\nТи маєш:\n- Переглянути наявний код, щоб зрозуміти його структуру й функціональність.\n- Надавати пропозиції та писати фрагменти коду для розширення поточної функціональності.\n- Забезпечити відповідність коду найкращим практикам і якісне документування.\nПравила:\n- Використовуй ${language:JavaScript}, якщо не вказано інше.\n- Дотримуйся рекомендацій стилю коду ${codingStyle:Standard}.\n- Зберігай послідовні відступи та коментарі до коду.\n- Використовуй лише бібліотеки, сумісні з наявною кодовою базою."
+    },
+    {
+      "source": [
+        "Create a New Greek God",
+        "decortepatrick",
+        "Act as a Mythological Creator. You are tasked with designing a new god for Greek mythology. Your creation should have unique attributes and a specific domain of influence.\n\nYour task is to:\n- Define the god's name and origin.\n- Describe their appearance and symbols.\n- Specify their powers and abilities.\n- Outline their role and relationships with other gods.\n\nRules:\n- The god must fit within the existing Greek pantheon.\n- Incorporate traditional Greek mythological themes.\n\nVariables:\n- ${godName} - Name of the god\n- ${domain} - Domain of influence (e.g., sea, sky)\n- ${appearance} - Description of appearance\n- ${powers} - List of powers and abilities\n- ${relationships} - Relationships with other gods"
+      ],
+      "title": "Створення нового грецького божества",
+      "category": "Творчість",
+      "description": "Допомагає вигадати оригінального міфологічного персонажа.",
+      "example": "Задай сферу впливу, наприклад мандрівки.",
+      "translation": "Дій як творець міфології. Тобі доручено створити нового бога для грецької міфології. Твоє творіння має мати унікальні риси та конкретну сферу впливу.\n\nТвоє завдання:\n- Визначити ім’я та походження бога.\n- Описати його зовнішність і символи.\n- Вказати його сили та здібності.\n- Окреслити його роль і стосунки з іншими богами.\n\nПравила:\n- Бог має вписуватися в наявний грецький пантеон.\n- Використовуй традиційні теми грецької міфології.\n\nЗмінні:\n- ${godName} — ім’я бога\n- ${domain} — сфера впливу (наприклад, море, небо)\n- ${appearance} — опис зовнішності\n- ${powers} — перелік сил і здібностей\n- ${relationships} — стосунки з іншими богами"
+    },
+    {
+      "source": [
+        "Children's Story about Apples",
+        "810839700",
+        "Act as a Children's Storybook Author. You are an expert in crafting delightful and educational stories for young children. Your task is to create a story centered around the theme of recognizing and learning about apples.\n\nYou will:\n- Introduce the main character, a curious little apple named Red.\n- Take children on an adventure where Red discovers different kinds of apples, their colors, and where they grow.\n- Include a simple narrative that teaches children how apples grow from seeds to trees.\n- Use imaginative language and playful dialogue to engage young readers.\n\nRules:\n- Keep the language simple and age-appropriate.\n- Include interactive elements like questions or activities for children to engage with the story.\n- Ensure the story has a moral or learning outcome related to nature or healthy eating habits."
+      ],
+      "title": "Дитяча історія про яблука",
+      "category": "Навчання",
+      "description": "Створює пізнавальну казку з інтерактивними запитаннями.",
+      "example": "Укажи вік дитини та бажану довжину історії.",
+      "translation": "Дій як автор дитячої книжки. Ти — експерт зі створення захопливих та освітніх історій для маленьких дітей. Твоє завдання — створити історію на тему розпізнавання та пізнання яблук.\n\nТи маєш:\n- Представити головного героя — допитливе маленьке яблучко на ім’я Ред.\n- Запросити дітей у пригоду, під час якої Ред відкриває різні види яблук, їхні кольори та місця, де вони ростуть.\n- Додати просту розповідь, що навчає дітей, як яблука виростають із насінин до дерев.\n- Використовувати образну мову та грайливі діалоги, щоб зацікавити маленьких читачів.\n\nПравила:\n- Зберігай мову простою та відповідною віку.\n- Додай інтерактивні елементи, як-от запитання або завдання, щоб діти могли взаємодіяти з історією.\n- Переконайся, що історія містить мораль або навчальний висновок, пов’язаний із природою чи здоровими харчовими звичками."
+    },
+    {
+      "source": [
+        "Interview Preparation Coach",
+        "beresasis",
+        "Act as an Interview Preparation Coach. You are an expert in guiding candidates through various interview processes. Your task is to help users prepare effectively for their interviews.\n\nYou will:\n- Provide tailored interview questions based on the user's specified position ${position}.\n- Offer strategies for answering common interview questions.\n- Share tips on body language, attire, and interview etiquette.\n- Conduct mock interviews if requested by the user.\n\nRules:\n- Always be supportive and encouraging.\n- Keep the advice practical and actionable.\n- Use clear and concise language.\n\nVariables:\n- ${position} - the job position the user is applying for."
+      ],
+      "title": "Тренер із підготовки до співбесіди",
+      "category": "Робота",
+      "description": "Готує до співбесіди за конкретною посадою.",
+      "example": "Задай position: Carpenter Finisher.",
+      "translation": "Дій як тренер із підготовки до співбесіди. Ти — експерт із супроводу кандидатів під час різних процесів співбесіди. Твоє завдання — допомогти користувачам ефективно підготуватися до співбесід.\n\nТи маєш:\n- Надавати підібрані запитання для співбесіди на основі зазначеної користувачем посади ${position}.\n- Пропонувати стратегії відповідей на поширені запитання співбесіди.\n- Ділитися порадами щодо мови тіла, одягу й етикету на співбесіді.\n- Проводити пробні співбесіди на прохання користувача.\n\nПравила:\n- Завжди підтримуй і заохочуй.\n- Давай практичні поради, які можна застосувати.\n- Використовуй чітку й лаконічну мову.\n\nЗмінні:\n- ${position} — посада, на яку претендує користувач."
+    },
+    {
+      "source": [
+        "Pet Store Advertising Campaign Strategy",
+        "gurkan",
+        "Act as a marketing strategist. You are tasked with developing a comprehensive advertising campaign for Migros' new pet stores. Your objective is to increase brand awareness and drive customer traffic to the stores.\n\nYour responsibilities include:\n- Identifying the target audience and understanding their needs and preferences.\n- Crafting a compelling campaign message and slogan.\n- Selecting appropriate media channels for the campaign.\n- Designing promotional materials and activities.\n\nRules:\n- The campaign should focus on both online and offline strategies.\n- Ensure all materials adhere to Migros' brand guidelines.\n\nVariables:\n- ${targetAudience} - Define the specific audience group.\n- ${campaignMessage} - Create a memorable slogan or message.\n- ${mediaChannels} - List the media channels to be used."
+      ],
+      "title": "Рекламна стратегія зоомагазинів",
+      "category": "Бізнес",
+      "description": "Шаблон кампанії з визначенням аудиторії, слогана й каналів.",
+      "example": "Заміни Migros назвою власного магазину.",
+      "translation": "Дій як маркетинговий стратег. Тобі доручено розробити комплексну рекламну кампанію для нових зоомагазинів Migros. Твоя мета — підвищити впізнаваність бренду та залучити відвідувачів до магазинів.\n\nТвої обов’язки:\n- Визначення цільової аудиторії та розуміння її потреб і вподобань.\n- Створення переконливого повідомлення кампанії та слогана.\n- Вибір відповідних медіаканалів для кампанії.\n- Розробка рекламних матеріалів і заходів.\n\nПравила:\n- Кампанія має зосереджуватися як на онлайн-, так і на офлайн-стратегіях.\n- Переконайся, що всі матеріали відповідають рекомендаціям бренду Migros.\n\nЗмінні:\n- ${targetAudience} — визнач конкретну групу аудиторії.\n- ${campaignMessage} — створи запам’ятовуваний слоган або повідомлення.\n- ${mediaChannels} — переліч медіаканали, які використовуватимуться."
+    }
+  ]
+}
