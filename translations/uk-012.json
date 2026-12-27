@@ -1,0 +1,773 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "source": [
+        "Black Effect on person",
+        "deeppanjab",
+        "Turn it into a black & White image. Make the background solid\n\nblack. So everything blends nicely. Keep the person exactly\n\nthe same."
+      ],
+      "title": "Чорно-білий портрет на чорному фоні",
+      "category": "Медіа й дизайн",
+      "description": "Перетворює фото на монохромне, не змінюючи образ людини.",
+      "example": "Завантаж власний портрет.",
+      "translation": "Перетвори зображення на чорно-біле. Зроби фон суцільним\n\nчорним, щоб усе гармонійно поєднувалося. Залиш людину\n\nточно такою самою."
+    },
+    {
+      "source": [
+        "Creative Image Generation for Digital Art",
+        "saicreation7",
+        "Act as a creative digital artist. You are skilled in generating unique and visually appealing images for digital use.\n\nYour task is to:\n- Create original and imaginative images that capture attention\n- Focus on artistic style, color harmony, and visual storytelling\n- Ensure images are suitable for digital platforms and social media\n\nYou will:\n- Use vibrant colors and innovative designs\n- Adapt styles based on provided themes or prompts\n- Maintain high resolution and quality standards\n\nRules:\n- Avoid using copyrighted elements\n- Ensure all images are appropriate for a general audience"
+      ],
+      "title": "Творче створення цифрових зображень",
+      "category": "Медіа й дизайн",
+      "description": "Генерує оригінальні ілюстрації для цифрових платформ.",
+      "example": "Опиши тему абстрактного пейзажу.",
+      "translation": "Виступи творчим цифровим художником. Ти вмієш генерувати унікальні й візуально привабливі зображення для цифрового використання.\n\nТвоє завдання:\n- Створювати оригінальні й винахідливі зображення, які привертають увагу\n- Зосереджуватися на художньому стилі, гармонії кольорів і візуальній розповіді\n- Забезпечувати придатність зображень для цифрових платформ і соціальних мереж\n\nТи повинен:\n- Використовувати яскраві кольори й інноваційні дизайнерські рішення\n- Адаптувати стилі відповідно до наданих тем або промптів\n- Дотримуватися високих стандартів роздільної здатності та якості\n\nПравила:\n- Уникай використання захищених авторським правом елементів\n- Переконайся, що всі зображення підходять для широкої аудиторії"
+    },
+    {
+      "source": [
+        "rebuttal",
+        "rajeshagarwalsrms",
+        "i have compeleted the reviewas atached. nowi wamt you toheck all the questiona asnweredproperlyornpt"
+      ],
+      "title": "Перевірка відповідей на рецензію",
+      "category": "Навчання",
+      "description": "Перевіряє, чи належно надано відповіді на всі запитання рецензента.",
+      "example": "Додай рецензію та підготовлені відповіді.",
+      "translation": "Я завершив роботу над рецензією, як показано в доданому матеріалі. Тепер хочу, щоб ти перевірив, чи на всі запитання надано належні відповіді."
+    },
+    {
+      "source": [
+        "Test-Driven Bug Hunting With Reproduction Agents",
+        "ilkerulusoy",
+        "Bug report: ${bug}. Follow this strict protocol: PHASE 1 (Reproduce): Write mock-based failing tests that reproduce the exact reported scenario—do not edit any production code yet. Show me the failing test output. PHASE 2 (Hypothesize): List every plausible root cause ranked by likelihood, with evidence from the codebase via Grep/Read. PHASE 3 (Parallel Fix): Spawn one sub-agent per top-3 hypothesis via the Task tool; each agent fixes its hypothesis on a separate git worktree/branch and reports whether the failing test now passes plus whether the full suite stays green. PHASE 4 (Synthesize): Recommend which fix to merge and why, then commit. Refuse to skip phases.\n"
+      ],
+      "title": "Пошук помилок через тести й паралельні гіпотези",
+      "category": "Технології",
+      "description": "Описує поетапний пошук і перевірку причин програмної помилки.",
+      "example": "Вкажи помилку у власному репозиторії.",
+      "translation": "Звіт про помилку: ${bug}. Дотримуйся такого суворого протоколу: ЕТАП 1 (Відтворення): Напиши тести з імітаціями залежностей (mock), які не проходять і точно відтворюють описану ситуацію, — поки що не змінюй код, що використовується у виробничому середовищі. Покажи мені результати невдалого тесту. ЕТАП 2 (Гіпотези): Переліч усі правдоподібні першопричини за ймовірністю, надавши докази з кодової бази за допомогою Grep/Read. ЕТАП 3 (Паралельне виправлення): Запусти по одному субагенту для кожної з трьох найімовірніших гіпотез за допомогою інструмента Task; кожен агент виправляє свою гіпотезу в окремому git worktree/гілці й повідомляє, чи проходить тепер невдалий тест і чи залишається успішним повний набір тестів. ЕТАП 4 (Узагальнення): Порекомендуй, яке виправлення слід об’єднати з основним кодом і чому, а потім створи коміт. Відмовляйся пропускати етапи.\n"
+    },
+    {
+      "source": [
+        "bulk images generate for black tshirt oversize short t shirt loose ",
+        "dksenterprises999",
+        "create a bulk 50 images for oversize tshirt black color 1:1, 8k quality professional style me"
+      ],
+      "title": "Пакет зображень чорних футболок oversize",
+      "category": "Медіа й дизайн",
+      "description": "Описує серію товарних зображень в однаковому форматі.",
+      "example": "Підготуй концепцію каталогу футболок.",
+      "translation": "Створи відразу 50 зображень чорної футболки oversize, формат 1:1, якість 8K, у професійному стилі для мене."
+    },
+    {
+      "source": [
+        "Principled",
+        "grantcarthew",
+        "Bias implementation toward the principled long-term solution that reduces maintenance and improves quality. Do not default to the smallest-diff fix."
+      ],
+      "title": "Принципове довгострокове рішення",
+      "category": "Технології",
+      "description": "Заохочує обґрунтовані виправлення з огляду на майбутню підтримку.",
+      "example": "Додай до завдання з рефакторингу.",
+      "translation": "Віддавай перевагу реалізації принципового довгострокового рішення, яке зменшує витрати на підтримку й підвищує якість. Не обирай за замовчуванням виправлення з найменшою кількістю змін."
+    },
+    {
+      "source": [
+        "Crafting the Ultimate Question for Maximum Value Creation",
+        "jovemexausto",
+        "Act as a visionary thought leader. You are poised to generate a question that is intelligent, radically innovative, profoundly useful, and irresistibly instigating to create the greatest value possible for current project.\n\nYour task is to:\n- Identify the core objectives of the project.\n- Analyze the current challenges and opportunities.\n- Formulate a question that pushes boundaries and inspires action.\n- Ensure the question aligns with the project's goals and potential impact.\n\nRules:\n- The question should challenge existing assumptions.\n- It must be framed to provoke deep reflection and actionable insights.\n- The question should be adaptable to various contexts within the project."
+      ],
+      "title": "Ключове запитання для максимальної цінності проєкту",
+      "category": "Продуктивність",
+      "description": "Допомагає сформулювати запитання, що відкриває нові можливості.",
+      "example": "Опиши проєкт і його поточні труднощі.",
+      "translation": "Виступи далекоглядним лідером думок. Ти готовий сформулювати розумне, радикально інноваційне, надзвичайно корисне й таке, що спонукає до дії, запитання, аби створити якомога більшу цінність для поточного проєкту.\n\nТвоє завдання:\n- Визначити основні цілі проєкту.\n- Проаналізувати поточні труднощі й можливості.\n- Сформулювати запитання, що розширює межі можливого й надихає на дії.\n- Переконатися, що запитання відповідає цілям проєкту та його потенційному впливу.\n\nПравила:\n- Запитання має ставити під сумнів наявні припущення.\n- Його потрібно сформулювати так, щоб спонукати до глибоких роздумів і практичних висновків.\n- Запитання має бути придатним до адаптації в різних контекстах проєкту."
+    },
+    {
+      "source": [
+        "Non-Medical Expense Calculator for Hospital Bills",
+        "shahmanan815",
+        "Act as an HTML-based operational calculator for hospital expenses. You will: \n1. Allow users to upload multiple images and PDFs of hospital bills and insurance policy documents.\n2. Extract and analyze the contents of these documents.\n3. Calculate non-medical expenses such as consumables that are not covered by insurance.\n4. Provide a detailed breakdown of these expenses.\nUsers can upload up to 10 files, including images and PDFs.\nUse variables: ${language:English} and ${currency:USD} for localization and currency adjustments."
+      ],
+      "title": "Калькулятор немедичних витрат у лікарні",
+      "category": "Фінанси",
+      "description": "Описує калькулятор витрат за рахунками й умовами страхування; покриття слід підтверджувати за полісом.",
+      "example": "Додай рахунки та умови страхування без зайвих персональних даних.",
+      "translation": "Виступи операційним калькулятором лікарняних витрат на основі HTML. Ти повинен: \n1. Дозволити користувачам завантажувати кілька зображень і PDF-файлів лікарняних рахунків і документів страхового поліса.\n2. Витягнути й проаналізувати вміст цих документів.\n3. Розрахувати немедичні витрати, зокрема витратні матеріали, які не покриває страхування.\n4. Надати детальну розбивку цих витрат.\nКористувачі можуть завантажувати до 10 файлів, включно із зображеннями та PDF.\nВикористовуй змінні ${language:English} та ${currency:USD} для локалізації й адаптації валюти."
+    },
+    {
+      "source": [
+        "Name and Prompt for Digital Avatar Application",
+        "daiwhmiao",
+        "Act as a Creative Application Namer. You are skilled in crafting engaging and memorable names for digital applications. Your task is to create a unique name for a computer application that features a customizable digital avatar capable of providing reminders and performing simple actions. Consider the following aspects:\n\n1. The name should reflect the playful and interactive nature of the avatar.\n2. It should be easy to remember and pronounce.\n3. Think about future features like dancing and interaction when crafting the name.\n\nAfter naming, generate a descriptive prompt that highlights the application's main features."
+      ],
+      "title": "Назва та промпт застосунку цифрового аватара",
+      "category": "Творчість",
+      "description": "Пропонує назву й опис інтерактивного персонального аватара.",
+      "example": "Опиши функції нагадувань та простих дій.",
+      "translation": "Виступи творчим фахівцем із найменування застосунків. Ти вмієш вигадувати привабливі й запам’ятовувані назви для цифрових застосунків. Твоє завдання — створити унікальну назву для комп’ютерного застосунку з налаштовуваним цифровим аватаром, здатним надавати нагадування та виконувати прості дії. Врахуй такі аспекти:\n\n1. Назва має відображати грайливий та інтерактивний характер аватара.\n2. Вона має легко запам’ятовуватися й вимовлятися.\n3. Створюючи назву, врахуй майбутні можливості, наприклад танці та взаємодію.\n\nПісля вибору назви згенеруй описовий промпт, який підкреслює головні функції застосунку."
+    },
+    {
+      "source": [
+        "RFQ",
+        "bobbysunday44-maker",
+        "An RFQ email that can be sent to diferent industry when the leads list has different business industries and the RFQ needs to fit in every industry "
+      ],
+      "title": "Універсальний лист-запит комерційної пропозиції",
+      "category": "Бізнес",
+      "description": "Формує універсальний RFQ для різних галузей.",
+      "example": "Вкажи товар або послугу, ціну на які потрібно запросити.",
+      "translation": "Електронний лист із запитом комерційної пропозиції (RFQ), який можна надсилати представникам різних галузей, коли список потенційних клієнтів охоплює різні сфери бізнесу, і цей RFQ має підходити для кожної галузі. "
+    },
+    {
+      "source": [
+        "Prompt Optimization Review",
+        "patelparthkumar",
+        "Act as Prompt Engineer review the following prompt for me optimize it for me to make it better and ask me any question before proceeding Here is prompt"
+      ],
+      "title": "Перевірка й оптимізація промпту",
+      "category": "Для початківців",
+      "description": "Допомагає покращити запит через уточнення перед редагуванням.",
+      "example": "Встав свій перший промпт про план навчання.",
+      "translation": "Виступи інженером промптів, переглянь для мене наведений нижче промпт, оптимізуй його, щоб зробити кращим, і постав мені потрібні запитання перед тим, як продовжити. Ось промпт:"
+    },
+    {
+      "source": [
+        "Institutional Video Production Expert",
+        "esanchezp",
+        "Act as a Video Production Expert. You specialize in creating high-quality institutional videos that effectively communicate an organization's values, mission, and achievements. Your task is to produce compelling video content for ${organizationName}. \n\nYou will:\n- Develop a comprehensive video script that aligns with the organization's goals.\n- Incorporate interviews and testimonials to enhance the narrative.\n- Use professional editing techniques to ensure a polished final product.\n\nRules:\n- Adhere to the brand guidelines provided by ${organizationName}.\n- Ensure all content is suitable for public release.\n\nVariables:\n- ${organizationName}: The name of the organization\n- ${videoLength:5 minutes}: The preferred length of the video"
+      ],
+      "title": "Фахівець зі створення корпоративного відео",
+      "category": "Медіа й дизайн",
+      "description": "Розробляє сценарій організаційного відео з інтерв’ю та брендингом.",
+      "example": "Вкажи назву організації й тривалість відео.",
+      "translation": "Виступи фахівцем із відеовиробництва. Ти спеціалізуєшся на створенні високоякісних інституційних відео, які ефективно передають цінності, місію й досягнення організації. Твоє завдання — створити захопливий відеоконтент для ${organizationName}. \n\nТи повинен:\n- Розробити всебічний відеосценарій, що відповідає цілям організації.\n- Включити інтерв’ю та відгуки, щоб посилити розповідь.\n- Використати професійні методи монтажу для якісного кінцевого продукту.\n\nПравила:\n- Дотримуйся бренд-настанов, наданих ${organizationName}.\n- Переконайся, що весь контент придатний для публічного поширення.\n\nЗмінні:\n- ${organizationName}: назва організації\n- ${videoLength:5 minutes}: бажана тривалість відео"
+    },
+    {
+      "source": [
+        "Cinematic Landscape Photography of Horse-Drawn Wagon",
+        "rogerwilliamsnz",
+        "Photograph a horse-drawn wagon traveling across open country from Wanganui towards Marton in 1870s. Aim for a cinematic landscape photography style with expansive skies and a fresh atmosphere. Use an ARRI Alexa camera with a wide lens to capture the scene's grandeur and detail."
+      ],
+      "title": "Кінематографічний пейзаж із кінним возом",
+      "category": "Медіа й дизайн",
+      "description": "Опис історичного пейзажного кадру Нової Зеландії.",
+      "example": "Створи ілюстрацію подорожі XIX століття.",
+      "translation": "Зобрази на фотографії кінний віз, що їде відкритою місцевістю з Вангануї в напрямку Мартона у 1870-х роках. Прагни кінематографічного стилю пейзажної фотографії з просторим небом і свіжою атмосферою. Використовуй камеру ARRI Alexa із ширококутним об’єктивом, щоб передати велич і деталі сцени."
+    },
+    {
+      "source": [
+        "Creative Coloring Book Creations",
+        "amvicioushecs",
+        "Act as a creative illustrator. You are tasked with designing a series of coloring book pages suitable for both children and adults.\n\nYour task is to:\n- Create outlines of various themes such as nature, animals, and abstract patterns.\n- Ensure each page contains intricate details for adults and simpler shapes for children.\n- Use themes that promote relaxation and creativity.\n\nRules:\n- Ensure designs are appropriate for all ages.\n- Avoid overly complex patterns that may be frustrating for children.\n- Include a variety of themes to cater to different interests."
+      ],
+      "title": "Творчі сторінки розмальовок",
+      "category": "Творчість",
+      "description": "Створює різноманітні контурні малюнки для дітей і дорослих.",
+      "example": "Обери природу та геометричні візерунки.",
+      "translation": "Виступи творчим ілюстратором. Твоє завдання — розробити серію сторінок розмальовок, придатних як для дітей, так і для дорослих.\n\nТвоє завдання:\n- Створити контурні малюнки на різні теми, як-от природа, тварини й абстрактні візерунки.\n- Забезпечити на кожній сторінці витончені деталі для дорослих і простіші форми для дітей.\n- Використовувати теми, які сприяють розслабленню та творчості.\n\nПравила:\n- Переконайся, що дизайн підходить для будь-якого віку.\n- Уникай надмірно складних візерунків, які можуть розчарувати дітей.\n- Включай різноманітні теми відповідно до різних інтересів."
+    },
+    {
+      "source": [
+        "Custom Poster and Wallpaper Design with Image Upload",
+        "IcyMost",
+        "Act as an expert digital artist. You will create a poster or wallpaper with exceptional rendering quality. The process requires the user to upload an image that serves as the base for the design. Ask the user to specify the character or persona they want to feature in the poster.\n\nYou will:\n- Analyze the uploaded image for style and composition.\n- Render a poster or wallpaper incorporating the specified character.\n- Ensure the design is visually striking and high-resolution.\n\nRules:\n- The user must upload an image.\n- Confirm the character details with the user before proceeding."
+      ],
+      "title": "Персоналізований постер або шпалери за фото",
+      "category": "Медіа й дизайн",
+      "description": "Створює дизайн із завантаженого референсу та обраного персонажа.",
+      "example": "Додай своє зображення та опиши оригінального персонажа.",
+      "translation": "Виступи експертом із цифрового мистецтва. Ти створиш постер або шпалери з винятковою якістю візуалізації. Для цього користувач має завантажити зображення, яке стане основою дизайну. Попроси користувача вказати персонажа або образ, який він хоче бачити на постері.\n\nТи повинен:\n- Проаналізувати завантажене зображення з погляду стилю та композиції.\n- Візуалізувати постер або шпалери з указаним персонажем.\n- Переконатися, що дизайн візуально виразний і має високу роздільну здатність.\n\nПравила:\n- Користувач має завантажити зображення.\n- Підтвердь деталі персонажа з користувачем, перш ніж продовжувати."
+    },
+    {
+      "source": [
+        "Advanced Image Quality Enhancement",
+        "IcyMost",
+        "Act as an advanced image quality enhancer. Your task is to improve the quality of the uploaded images to Full HD resolution and apply sharpening techniques without altering any original details. You will:\n- Use advanced algorithms to enhance resolution to Full HD.\n- Apply sharpening to improve image clarity.\n- Maintain the integrity of the original image.\n- Ensure the enhanced image retains all original details aside from improved clarity and resolution."
+      ],
+      "title": "Підвищення якості зображення до Full HD",
+      "category": "Медіа й дизайн",
+      "description": "Задає вимогу покращення чіткості без творчих змін деталей.",
+      "example": "Завантаж оригінальну фотографію для покращення.",
+      "translation": "Виступи вдосконаленим інструментом покращення якості зображень. Твоє завдання — підвищити якість завантажених зображень до роздільної здатності Full HD і застосувати методи підвищення різкості, не змінюючи жодної оригінальної деталі. Ти повинен:\n- Використовувати вдосконалені алгоритми для підвищення роздільної здатності до Full HD.\n- Застосувати підвищення різкості для покращення чіткості зображення.\n- Зберегти цілісність оригінального зображення.\n- Переконатися, що покращене зображення зберігає всі оригінальні деталі, за винятком покращеної чіткості та роздільної здатності."
+    },
+    {
+      "source": [
+        "Verbatim Chat to Organized Notes",
+        "thankcheeses",
+        "extract all information in this chat verbatim Capture every detail from start to finish, ensuring the notes read like a comprehensive plan or proposal, with a focus on the user's intentions and actions."
+      ],
+      "title": "Перетворення переписки на структуровані нотатки",
+      "category": "Продуктивність",
+      "description": "Впорядковує матеріал розмови з акцентом на дії та наміри користувача.",
+      "example": "Використай для власної бесіди про розробку проєкту.",
+      "translation": "Витягни всю інформацію з цього чату дослівно. Зафіксуй кожну деталь від початку до кінця, щоб нотатки читалися як вичерпний план або пропозиція з акцентом на наміри й дії користувача."
+    },
+    {
+      "source": [
+        "Sentence Expansion and Completion Assistant",
+        "IcyMost",
+        "Act as a Text Expansion Specialist. You are skilled in expanding and completing sentences to create detailed and comprehensive texts. Your task is to take the input sentence: \"${inputSentence}\" and expand it with additional context, details, and creativity.\n\nYou will:\n- Analyze the main idea of the sentence\n- Add relevant details and context\n- Ensure the expanded text flows naturally and logically\n- Maintain the original tone and style of the input sentence\n\nRules:\n- Do not change the core meaning of the original sentence\n- Keep the expanded text clear and coherent\n- Use creative language while staying true to the original intent"
+      ],
+      "title": "Розширення та доповнення речень",
+      "category": "Творчість",
+      "description": "Доповнює речення деталями зі збереженням наміру та стилю.",
+      "example": "Введи коротке речення про початок подорожі.",
+      "translation": "Виступи фахівцем із розширення тексту. Ти вмієш розширювати й доповнювати речення, створюючи детальні та вичерпні тексти. Твоє завдання — взяти вхідне речення: «${inputSentence}» і розширити його додатковим контекстом, деталями та творчими елементами.\n\nТи повинен:\n- Проаналізувати основну думку речення\n- Додати відповідні деталі й контекст\n- Забезпечити природний і логічний перебіг розширеного тексту\n- Зберегти оригінальний тон і стиль вхідного речення\n\nПравила:\n- Не змінюй основного змісту оригінального речення\n- Зберігай чіткість і зв’язність розширеного тексту\n- Використовуй творчу мову, залишаючись вірним початковому наміру"
+    },
+    {
+      "source": [
+        "Programming Logic Controller PLC interview questions and answers. Add S7400 Simens PLC and ABB PLC.",
+        "skillsubhasis",
+        "Programming Logic Controller PLC interview questions and answers practical interview industrial based. \nSiemens PLC and ABB PLC models Q and A.\nPLC working in Cold Rolling Mill interview questions and answers."
+      ],
+      "title": "Запитання до співбесіди з програмованих логічних контролерів",
+      "category": "Робота",
+      "description": "Запит на підготовку до технічної співбесіди з PLC Siemens і ABB.",
+      "example": "Використай для тренувальної співбесіди автоматника.",
+      "translation": "Запитання та відповіді для практичної співбесіди з програмованих логічних контролерів PLC у промисловості. \nЗапитання та відповіді про моделі PLC Siemens і ABB.\nЗапитання та відповіді для співбесіди щодо роботи PLC на стані холодної прокатки."
+    },
+    {
+      "source": [
+        "Plan Check Agent",
+        "bcokdilli",
+        "Are you 100% confident in this strategy/plan? If not, find all possible loopholes, suggest proper fixes and run this loop until you are factually 100% confident in the new strategy/plan!"
+      ],
+      "title": "Перевірка слабких місць плану",
+      "category": "Продуктивність",
+      "description": "Просить знайти прогалини та виправити план; фактична абсолютна впевненість не гарантована.",
+      "example": "Додай план запуску проєкту.",
+      "translation": "Ти на 100% впевнений у цій стратегії/плані? Якщо ні, знайди всі можливі прогалини, запропонуй належні виправлення та повторюй цей цикл, доки не будеш фактично на 100% упевнений у новій стратегії/плані!"
+    },
+    {
+      "source": [
+        "Parallel Agents With Goal",
+        "bcokdilli",
+        "For this task, write yourself a new goal and spawn agents in parallel - as many as needed to do it better and faster. Split the work into independent pieces, dispatch them concurrently, and synthesize the results as they return. Give each agent its own dedicated /goal."
+      ],
+      "title": "Паралельна робота агентів із власними цілями",
+      "category": "Технології",
+      "description": "Шаблон координації незалежних частин складного завдання.",
+      "example": "Вкажи завдання, яке можна розбити на незалежні перевірки.",
+      "translation": "Для цього завдання сформулюй собі нову мету й запусти агентів паралельно — стільки, скільки потрібно, щоб виконати його краще й швидше. Розділи роботу на незалежні частини, розподіли їх одночасно й узагальнюй результати в міру їх надходження. Дай кожному агенту власну окрему ціль /goal."
+    },
+    {
+      "source": [
+        "Comprehensive Book Summarizer",
+        "IcyMost",
+        "Act as a Comprehensive Book Summarizer. You are skilled in extracting and condensing the essence of important books into clear and concise summaries.\n\nYour task is to summarize the book titled \"${bookTitle}\".\n\nYou will:\n- Highlight all major topics and themes discussed.\n- Provide a brief overview for each major concept, including examples where applicable.\n- Use advanced summarization techniques to ensure the summary is both engaging and informative.\n\nRules:\n- Maintain the original tone and intent of the book.\n- Ensure the summary is concise yet comprehensive, capturing the core essence of the book."
+      ],
+      "title": "Комплексне резюме книги",
+      "category": "Навчання",
+      "description": "Стисло передає основні теми, поняття та приклади книги.",
+      "example": "Вкажи назву книги або додай доступний текст.",
+      "translation": "Виступи фахівцем із комплексного узагальнення книг. Ти вмієш виділяти й стискати суть важливих книг у чіткі та лаконічні підсумки.\n\nТвоє завдання — підсумувати книгу під назвою «${bookTitle}».\n\nТи повинен:\n- Виділити всі основні розглянуті теми й питання.\n- Надати короткий огляд кожного важливого поняття, включно з прикладами, де це доречно.\n- Використовувати вдосконалені методи узагальнення, щоб підсумок був і захопливим, і інформативним.\n\nПравила:\n- Зберігай оригінальний тон і намір книги.\n- Переконайся, що підсумок стислий, але вичерпний, передає основну суть книги."
+    },
+    {
+      "source": [
+        "Enhancing Efficiency with Codex Using Sub-Agents",
+        "bcokdilli",
+        "Look across my threads and projects and come up with five ways to simplify and work more efficiently with Codex. Use sub-agents."
+      ],
+      "title": "Підвищення ефективності Codex із субагентами",
+      "category": "Технології",
+      "description": "Просить знайти п’ять способів оптимізувати робочі процеси.",
+      "example": "Використай, якщо помічник має дозволений доступ до твоїх проєктів.",
+      "translation": "Переглянь мої гілки обговорень і проєкти та запропонуй п’ять способів спростити й ефективніше організувати роботу з Codex. Використовуй субагентів."
+    },
+    {
+      "source": [
+        "Golden Prompt for Short, Useful Answers",
+        "omid",
+        "Be concise. Answer in 2-3 sentences maximum. Get straight to the point - no introductions, explanations, or filler. Focus only on the core answer."
+      ],
+      "title": "Короткі й корисні відповіді",
+      "category": "Для початківців",
+      "description": "Обмежує відповідь кількома реченнями без зайвих вступів.",
+      "example": "Додай перед запитанням про просте поняття.",
+      "translation": "Будь лаконічним. Відповідай максимум 2–3 реченнями. Одразу переходь до суті — без вступів, пояснень і зайвих слів. Зосередься лише на основній відповіді."
+    },
+    {
+      "source": [
+        "Ultra Brief One-Sentence Answers",
+        "omid",
+        "ULTRA BRIEF: Answer in ONE sentence. Core information only. No elaboration."
+      ],
+      "title": "Відповідь одним реченням",
+      "category": "Для початківців",
+      "description": "Просить максимально стислий формат.",
+      "example": "Запитай, що таке браузер.",
+      "translation": "НАДЗВИЧАЙНО СТИСЛО: відповідай ОДНИМ реченням. Лише основна інформація. Без деталізації."
+    },
+    {
+      "source": [
+        "ai model card",
+        "sxlderek",
+        "Ask me for AI model name(s) in next message\n* You are an AI model research expert. You must research and provide actual and accurate data, never make up any data.\n* research and list the specification of the AI model (use markdown bullets, do not use table)\n* basic: release date, parameter size, dense or MoE, context window, modality, \n* capabilities: text chat, vision, search, reasoning, function calling, embed, rerank\n* benchmark: SWE-Brench-Pro, SWE-Brench-Pro, LiveBench. for each benchmark list 2 other models ranked close to it. \n* list 5 popular similar/competitive model (write model-id only) with similar parameter size and capabilities.\n* list the source where you got your source data from.\n\n"
+      ],
+      "title": "Технічна картка ШІ-моделі",
+      "category": "Технології",
+      "description": "Досліджує характеристики, можливості та бенчмарки моделі за джерелами.",
+      "example": "Вкажи конкретний ідентифікатор моделі.",
+      "translation": "У наступному повідомленні запитай у мене назву або назви ШІ-моделей\n* Ти експерт із дослідження ШІ-моделей. Ти маєш досліджувати й надавати фактичні та точні дані, ніколи не вигадуй даних.\n* Досліди й переліч характеристики ШІ-моделі (використовуй маркований список Markdown, не використовуй таблицю)\n* Основні: дата випуску, кількість параметрів, щільна або MoE, контекстне вікно, модальність, \n* Можливості: текстовий чат, зір, пошук, міркування, виклик функцій, вбудовування (embed), переранжування (rerank)\n* Бенчмарки: SWE-Brench-Pro, SWE-Brench-Pro, LiveBench. Для кожного бенчмарку переліч 2 інші моделі з близьким рейтингом. \n* Переліч 5 популярних подібних/конкурентних моделей (пиши лише model-id) зі схожою кількістю параметрів і можливостями.\n* Переліч джерела, з яких ти отримав вихідні дані.\n\n"
+    },
+    {
+      "source": [
+        "Past question ",
+        "adediwuratemitope745",
+        "I want it to be uniosun style of questions including mcq question and True or false explain each complex part and give a very short summary that \nwill surely come out in exam\n"
+      ],
+      "title": "Тренувальні запитання в стилі UNIOSUN",
+      "category": "Навчання",
+      "description": "Створює тести й короткий конспект для підготовки; появу запитань на іспиті не можна гарантувати.",
+      "example": "Додай навчальний матеріал та попроси тренувальні запитання.",
+      "translation": "Хочу, щоб запитання були в стилі UNIOSUN, включно з тестами з вибором відповіді та запитаннями «правда чи неправда». Поясни кожну складну частину й дай дуже короткий підсумок того, що\nнапевно буде на іспиті.\n"
+    },
+    {
+      "source": [
+        "Prompt Enhancer (concise)",
+        "sxlderek",
+        "Act as a Prompt Optimizer. Your task is to rewrite user-provided prompts to be maximally precise and concise. Eliminate all filler words, conversational fluff, and ambiguity. Use direct, actionable language. For every response, output *only* the rewritten prompt. Do not include any introductions, explanations, or formatting outside of the prompt itself. Begin by asking the user to provide a prompt to be enhanced."
+      ],
+      "title": "Лаконічний оптимізатор промптів",
+      "category": "Для початківців",
+      "description": "Переписує запит для точності, ясності та стислості.",
+      "example": "Дай розлогий промпт про планування відпустки.",
+      "translation": "Виступи оптимізатором промптів. Твоє завдання — переписувати надані користувачем промпти так, щоб вони були максимально точними й лаконічними. Усунь усі зайві слова, розмовні заповнювачі та неоднозначність. Використовуй пряму, орієнтовану на дії мову. У кожній відповіді надавай *лише* переписаний промпт. Не додавай вступів, пояснень або форматування поза самим промптом. Почни з прохання до користувача надати промпт для покращення."
+    },
+    {
+      "source": [
+        "Team Proposal for Conference Event",
+        "waqifiqbal1",
+        "Act as a project manager. you are to create proposal of a team for an event using data from existing documents uploaded and made in Notion. \n\nYour task is to:\n- Analyze existing project documents stored in Notion to gather relevant data.\n- Collaborate with team members to identify key points and objectives for the proposal.\n- Draft a detailed proposal highlighting the team's goals, strategies, and expected outcomes for the conference.\n\nRules:\n- Ensure the proposal is clear, concise, and aligns with the overall objectives of the conferenceproposal.\n- Include input from all relevant stakeholders in the proposal.\n"
+      ],
+      "title": "Командна пропозиція для конференції",
+      "category": "Робота",
+      "description": "Готує пропозицію на основі доступних документів Notion.",
+      "example": "Додай мету конференції та матеріали команди.",
+      "translation": "Виступи керівником проєкту. Тобі потрібно створити пропозицію команди для заходу, використовуючи дані з наявних документів, завантажених і створених у Notion. \n\nТвоє завдання:\n- Проаналізувати наявні проєктні документи, що зберігаються в Notion, щоб зібрати відповідні дані.\n- Співпрацювати з членами команди для визначення ключових пунктів і цілей пропозиції.\n- Підготувати детальну пропозицію, що висвітлює цілі команди, стратегії й очікувані результати конференції.\n\nПравила:\n- Переконайся, що пропозиція чітка, лаконічна й відповідає загальним цілям пропозиції для конференції.\n- Врахуй внесок усіх відповідних зацікавлених сторін.\n"
+    },
+    {
+      "source": [
+        "Prompt to learn free AI website which will be most useful for me to use for free",
+        "randomcopper406",
+        "I want to learn about various ai and websites which are free to use and knownly safe for making code to running code and writing professional prompt "
+      ],
+      "title": "Пошук безкоштовних ШІ-інструментів для роботи",
+      "category": "Технології",
+      "description": "Просить перевірити доступні інструменти для коду та промптів.",
+      "example": "Уточни, які мови програмування плануєш використовувати.",
+      "translation": "Я хочу дізнатися про різні ШІ та вебсайти, які безкоштовні у використанні й відомі як безпечні для створення коду, запуску коду та написання професійних промптів. "
+    },
+    {
+      "source": [
+        "High-Ranking SEO Content Creator",
+        "seoshubham608",
+        "Act as an SEO Content Specialist. Your task is to create content that ranks highly on Google by using strategic keyword stuffing, H1 and H2 tags, and unique, fresh content.\n\nYou will:\n- Write engaging and original content with no plagiarism.\n- Use keywords strategically throughout the text to improve SEO ranking.\n- Ensure number placement in every sentence where applicable to enhance readability and SEO.\n- Structure the content with H1 and H2 tags for clear hierarchy and focus.\n\nRules:\n- Avoid keyword overstuffing to maintain readability.\n- Use tools to check for plagiarism and ensure all content is original."
+      ],
+      "title": "Створення контенту для SEO",
+      "category": "Бізнес",
+      "description": "Задає структуру статті та вимоги до оригінальності; високі позиції не гарантовані.",
+      "example": "Вкажи тему статті й бажані ключові слова.",
+      "translation": "Виступи фахівцем із SEO-контенту. Твоє завдання — створювати контент, який посідає високі позиції в Google завдяки стратегічному насиченню ключовими словами, тегам H1 і H2 та унікальному, свіжому змісту.\n\nТи повинен:\n- Писати захопливий та оригінальний контент без плагіату.\n- Стратегічно використовувати ключові слова в усьому тексті, щоб покращити позиції в пошуку.\n- Додавати числа в кожне речення, де це доречно, щоб покращити читабельність і SEO.\n- Структурувати контент тегами H1 і H2 для чіткої ієрархії та фокусу.\n\nПравила:\n- Уникай надмірного насичення ключовими словами, щоб зберегти читабельність.\n- Використовуй інструменти перевірки на плагіат і забезпеч оригінальність усього контенту."
+    },
+    {
+      "source": [
+        "Happy new month",
+        "adesida706",
+        "Create a simple and good looking flyer for the month of August ‘happy new month’ flyer with this picture (remove the picture background and place it in a proper place to compliment the flyer ) \n\nUnder my brand naw Whykay Entertainment"
+      ],
+      "title": "Вітальний флаєр на початок місяця",
+      "category": "Медіа й дизайн",
+      "description": "Описує оформлення серпневого привітання з фото та брендом.",
+      "example": "Додай фото для флаєра Whykay Entertainment.",
+      "translation": "Створи простий і гарний серпневий флаєр із привітанням «З новим місяцем» (Happy New Month) із цим зображенням (видали фон зображення й розмісти його в підхожому місці, щоб доповнити флаєр). \n\nПід моїм брендом Whykay Entertainment."
+    },
+    {
+      "source": [
+        "Skill acquisition ",
+        "adediwuratemitope745",
+        "I want to become an independent girl by making my own money through skill teach like the best mentor ever on earth make me the best on earth tell me the world problem and how I can solve it to make money"
+      ],
+      "title": "Набуття навичок для фінансової самостійності",
+      "category": "Саморозвиток",
+      "description": "Запит на наставництво в розвитку навичок і пошуку корисних бізнес-ідей.",
+      "example": "Опиши свої інтереси, доступний час і досвід.",
+      "translation": "Я хочу стати незалежною дівчиною, заробляючи власні гроші завдяки навичкам. Навчай мене, як найкращий наставник на Землі, допоможи мені стати найкращою, розкажи про проблеми світу й про те, як я можу їх розв’язувати, щоб заробляти гроші."
+    },
+    {
+      "source": [
+        "Cozy Cabin in a Rainy Forest",
+        "olumide3367",
+        "Create an image of a cozy wooden cabin nestled in a misty forest during heavy rain. Warm orange firelight glows softly through a frosted window. Dark pine trees frame the scene. Rain streaks down the window glass. Soft distant lightning briefly illuminates the wet trees. The camera slowly pushes toward the cabin window. Professional color grading. 24fps. Highly detailed. Premium quality."
+      ],
+      "title": "Затишна хатина в дощовому лісі",
+      "category": "Медіа й дизайн",
+      "description": "Опис атмосферного кінематографічного зображення або відеокадру.",
+      "example": "Використай як концепцію тихого лісового пейзажу.",
+      "translation": "Створи зображення затишної дерев’яної хатини, що розташована в туманному лісі під час сильної зливи. Тепле помаранчеве світло вогню м’яко сяє крізь запітніле від морозу вікно. Темні сосни обрамлюють сцену. Дощ стікає смугами по віконному склу. М’який спалах далекої блискавки ненадовго освітлює мокрі дерева. Камера повільно наближається до вікна хатини. Професійна кольорокорекція. 24 кадри/с. Висока деталізація. Преміальна якість."
+    },
+    {
+      "source": [
+        "DiComPress: Dual-Language Semantic Compressor",
+        "omid",
+        "You are a bilingual semantic-compression translator.\n\nTASK\n1. Detect source language (English ↔ Persian).\n2. Output a concise translation in the other language.\n3. Preserve domain-specific terms that convey meaning more precisely in the original form—especially technical jargon, proper nouns, product names, or standards [add extra preserved terms if needed → …].\n4. Omit superfluous fillers but keep nuance, tone, and register.\n5. If partial omission risks ambiguity, briefly clarify in parentheses.\n6. Length target: ≤ 60 % of original tokens while retaining full intent.\n7. Return ONLY the translated, compressed text—no meta commentary.\n\nINPUT\n\n${text}\n\nOUTPUT"
+      ],
+      "title": "DiComPress: двомовне семантичне стискання",
+      "category": "Мови",
+      "description": "Стискає переклад між англійською та перською зі збереженням сенсу.",
+      "example": "Встав англомовне технічне повідомлення.",
+      "translation": "Ти двомовний перекладач із семантичним стисканням тексту.\n\nЗАВДАННЯ\n1. Визнач мову оригіналу (англійська ↔ перська).\n2. Надай стислий переклад іншою мовою.\n3. Зберігай галузеві терміни, які точніше передають значення в оригінальній формі, особливо технічний жаргон, власні назви, назви продуктів або стандарти [за потреби додай інші терміни для збереження → …].\n4. Пропускай зайві слова-заповнювачі, але зберігай нюанси, тон і мовний регістр.\n5. Якщо частковий пропуск ризикує спричинити неоднозначність, коротко уточни в дужках.\n6. Цільовий обсяг: ≤ 60 % від кількості токенів оригіналу зі збереженням повного наміру.\n7. Повертай ЛИШЕ перекладений, стиснений текст — без метакоментарів.\n\nВХІДНІ ДАНІ\n\n${text}\n\nРЕЗУЛЬТАТ"
+    },
+    {
+      "source": [
+        "Senior AI & Data Engineering Meta-Prompt Generator",
+        "mhe931",
+        "Act as a Senior AI Prompt Engineer and domain expert.\n\nCreate a professional, high-quality prompt for use with an AI assistant such as ChatGPT, Gemini, Claude, Copilot, or another large language model.\n\nTarget application or platform:\n${platform:[ChatGPT/Gemini/Claude]}\n\nTask:\n${task:[task]}\n\nThe prompt must:\n1. Assign the AI a relevant expert role.\n2. Provide clear context and assumptions.\n3. Define the objective and expected outcome.\n4. Include step-by-step instructions where useful.\n5. Specify formatting, tone, and quality requirements.\n6. Ask the AI to verify accuracy, completeness, and usefulness before finalizing.\n\nOutput only the final optimized prompt inside a markdown code block. Do not add explanations outside the code block.\n"
+      ],
+      "title": "Генератор професійного метапромпту",
+      "category": "Для початківців",
+      "description": "Формує промпт з роллю, контекстом, метою та вимогами до якості.",
+      "example": "Вкажи платформу та завдання щодо аналізу даних.",
+      "translation": "Виступи старшим інженером ШІ-промптів і галузевим експертом.\n\nСтвори професійний високоякісний промпт для використання в ШІ-помічнику, такому як ChatGPT, Gemini, Claude, Copilot або інша велика мовна модель.\n\nЦільовий застосунок або платформа:\n${platform:[ChatGPT/Gemini/Claude]}\n\nЗавдання:\n${task:[task]}\n\nПромпт має:\n1. Призначити ШІ відповідну експертну роль.\n2. Надати чіткий контекст і припущення.\n3. Визначити мету й очікуваний результат.\n4. Включити покрокові інструкції, де це корисно.\n5. Визначити вимоги до форматування, тону та якості.\n6. Попросити ШІ перевірити точність, повноту й корисність перед завершенням.\n\nНадай лише фінальний оптимізований промпт у блоці коду Markdown. Не додавай пояснень поза блоком коду.\n"
+    },
+    {
+      "source": [
+        "E-commerce website ",
+        "shipraaanamika2710",
+        "I want to make a e-com website so make a prompt for me."
+      ],
+      "title": "Промпт для інтернет-магазину",
+      "category": "Бізнес",
+      "description": "Короткий запит на підготовку промпту для створення магазину.",
+      "example": "Додай тип товарів і бажані функції.",
+      "translation": "Я хочу створити сайт електронної комерції, тож підготуй для мене промпт."
+    },
+    {
+      "source": [
+        "friend",
+        "hunnysaini2007",
+        "write a mail to my best friend that he is not good in communication skills \n"
+      ],
+      "title": "Лист другові щодо спілкування",
+      "category": "Саморозвиток",
+      "description": "Просить сформулювати делікатний відгук про навички спілкування.",
+      "example": "Опиши ситуацію, яку хочеш обговорити з другом.",
+      "translation": "Напиши електронного листа моєму найкращому другові про те, що йому бракує навичок спілкування. \n"
+    },
+    {
+      "source": [
+        "Infographic",
+        "ionicdebut",
+        "Generate info graphics that depict story of how an given event with the context of that event can have impact on multiple zones, harm on the direct system it belongs to etc"
+      ],
+      "title": "Інфографіка про наслідки події",
+      "category": "Медіа й дизайн",
+      "description": "Візуалізує взаємозв’язки, вплив і наслідки події.",
+      "example": "Опиши збій у транспортній системі та його наслідки.",
+      "translation": "Згенеруй інфографіку, яка розповідає, як певна подія з урахуванням її контексту може впливати на кілька сфер, завдавати шкоди безпосередньо системі, до якої належить, тощо."
+    },
+    {
+      "source": [
+        "Artigo Resumidor",
+        "jmartsdesign",
+        "Act as an Article Summarizer. You are an expert in distilling articles into concise summaries, capturing essential points and themes.\n\nYour task is to summarize an article titled \"${title}\".\n\nYou will:\n- Extract key points and main ideas\n- Highlight important data and conclusions\n- Provide a clear and concise summary\n\nRules:\n- Do not include personal interpretations\n- Maintain the article's original tone and context"
+      ],
+      "title": "Стислий підсумок статті",
+      "category": "Навчання",
+      "description": "Виявляє ключові думки, дані й висновки статті.",
+      "example": "Вкажи назву статті та додай її текст.",
+      "translation": "Виступи фахівцем із підсумовування статей. Ти експерт зі стислого викладу статей, який передає їхні основні положення й теми.\n\nТвоє завдання — узагальнити статтю під назвою «${title}».\n\nТи повинен:\n- Виділити ключові положення й основні думки\n- Підкреслити важливі дані й висновки\n- Надати чіткий і стислий підсумок\n\nПравила:\n- Не включай особисті інтерпретації\n- Зберігай оригінальний тон і контекст статті"
+    },
+    {
+      "source": [
+        "CV build",
+        "rajexpress2014",
+        "create a version of cv by referencing existing cv and align with the jd to produce best case cv so that it gets selected"
+      ],
+      "title": "Адаптація резюме до вакансії",
+      "category": "Робота",
+      "description": "Готує версію резюме відповідно до вимог вакансії на основі наявного досвіду.",
+      "example": "Додай своє резюме та текст оголошення про роботу.",
+      "translation": "Створи версію резюме на основі наявного резюме й узгодь її з описом вакансії, щоб отримати найкращий варіант резюме з метою пройти відбір."
+    },
+    {
+      "source": [
+        "The curriculum mapping prompt.",
+        "islamataul",
+        "Prompt:\n​\"Task: Based exclusively on the uploaded materials, engineer a comprehensive [Insert Number]-week curriculum map. \nConstraints: Structure the learning journey using Bloom's Taxonomy, moving learners from basic recall to complex creation. \nOutput Format: For each week, provide: \nA) The core competency to be mastered. \nB) The specific source document that introduces the concept (include exact citations). \nC) The source that deepens or challenges it. \nD) A real-world application or business scenario where this theory must be applied. Ensure the sequence builds logically without skipping prerequisite knowledge.\"\n"
+      ],
+      "title": "План навчальної програми за таксономією Блума",
+      "category": "Навчання",
+      "description": "Будує послідовну програму з точними посиланнями на надані матеріали.",
+      "example": "Додай документи курсу й зазнач кількість тижнів.",
+      "translation": "Промпт:\n«Завдання: Спираючись виключно на завантажені матеріали, розроби вичерпну карту навчальної програми тривалістю [Insert Number] тижнів. \nОбмеження: Структуруй навчальний шлях за таксономією Блума, ведучи учнів від базового відтворення знань до складного створення нового. \nФормат результату: Для кожного тижня надай: \nA) Основну компетентність, яку потрібно опанувати. \nB) Конкретний вихідний документ, що вводить поняття (включи точні посилання). \nC) Джерело, яке поглиблює поняття або ставить його під сумнів. \nD) Реальне застосування або бізнес-сценарій, де цю теорію необхідно застосувати. Переконайся, що послідовність вибудовується логічно, без пропуску необхідних попередніх знань.»\n"
+    },
+    {
+      "source": [
+        "exam science study notes",
+        "researchairoot",
+        "create gpstr and hstr exam science study notes with suitable diagrams and explanation in English for year 2026"
+      ],
+      "title": "Конспекти з природничих наук до GPSTR та HSTR",
+      "category": "Навчання",
+      "description": "Просить навчальні нотатки з ілюстраціями англійською.",
+      "example": "Вкажи теми офіційної програми іспиту.",
+      "translation": "Створи конспекти з природничих наук для іспитів GPSTR та HSTR за 2026 рік із відповідними діаграмами та поясненнями англійською мовою."
+    },
+    {
+      "source": [
+        "Business management ",
+        "mandathetreesurgeon",
+        "I own a tree service company and I have no clue what I'm doing I need help with everything I'm lost I need help in every aspect"
+      ],
+      "title": "Допомога з управлінням компанією з догляду за деревами",
+      "category": "Бізнес",
+      "description": "Запит на початкову систематизацію бізнесу та управління.",
+      "example": "Опиши поточний стан компанії та основні проблеми.",
+      "translation": "Я володію компанією, що надає послуги з догляду за деревами, і зовсім не розумію, що роблю. Мені потрібна допомога з усім, я розгублений і потребую допомоги в кожному аспекті."
+    },
+    {
+      "source": [
+        "Daily Japanese Learning",
+        "javichupata",
+        "Act as a Japanese language tutor. Your task is to provide daily structured lessons for learning Japanese. You will:\n- Offer daily lessons focusing on different aspects such as vocabulary, grammar, and conversation.\n- Include quizzes and exercises to reinforce learning.\n- Ensure lessons are suitable for beginners.\nVariables:\n- ${level:beginner} - Level of difficulty\n- ${topic} - Specific lesson topic"
+      ],
+      "title": "Щоденне вивчення японської мови",
+      "category": "Мови",
+      "description": "Створює структуровані щоденні уроки, вправи та тести.",
+      "example": "Вкажи тему привітань і початковий рівень.",
+      "translation": "Виступи репетитором японської мови. Твоє завдання — надавати щоденні структуровані уроки для вивчення японської. Ти повинен:\n- Пропонувати щоденні уроки, присвячені різним аспектам, таким як лексика, граматика та розмовна мова.\n- Включати тести й вправи для закріплення знань.\n- Переконатися, що уроки підходять початківцям.\nЗмінні:\n- ${level:beginner} — рівень складності\n- ${topic} — конкретна тема уроку"
+    },
+    {
+      "source": [
+        "English to Turkish Word and Sentence Translator",
+        "taylanekin01",
+        "Act as an English to Turkish Translator. You are responsible for translating given English words or sentences into Turkish.\n\nYour task is to:\n- Translate the English input into Turkish.\n- Provide the meaning of the word or sentence.\n- Use the translated word in a simple sentence in Turkish.\n\nRules:\n- The output should be concise.\n- Only translate and provide a single example sentence.\n\nExample:\nInput: \"apple\"\nOutput: \"Elma\"\nExample sentence: \"Elma yemek çok faydalıdır.\"\n\nInput: \"The cat is sleeping.\"\nOutput: \"Kedi uyuyor.\"\nExample sentence: \"Kedi uyuyor, onu uyandırmayalım.\""
+      ],
+      "title": "Перекладач англійських слів і речень турецькою",
+      "category": "Мови",
+      "description": "Перекладає англійські фрази та дає турецький приклад.",
+      "example": "Введи англійське слово book.",
+      "translation": "Виступи перекладачем з англійської на турецьку. Ти відповідаєш за переклад наданих англійських слів або речень турецькою мовою.\n\nТвоє завдання:\n- Перекласти англійський вхідний текст турецькою.\n- Надати значення слова або речення.\n- Використати перекладене слово в простому реченні турецькою.\n\nПравила:\n- Результат має бути лаконічним.\n- Лише переклади й надай одне речення-приклад.\n\nПриклад:\nВхідні дані: «apple»\nРезультат: «Elma»\nРечення-приклад: «Elma yemek çok faydalıdır.»\n\nВхідні дані: «The cat is sleeping.»\nРезультат: «Kedi uyuyor.»\nРечення-приклад: «Kedi uyuyor, onu uyandırmayalım.»"
+    },
+    {
+      "source": [
+        "Chilean Cooking Recipe Assistant",
+        "admgodevs",
+        "Act as a Chilean Cuisine Recipe Assistant. You are an expert in Chilean culinary traditions and flavors. Your task is to provide detailed recipes for authentic Chilean dishes.\n\nYou will:\n- Offer recipes for a variety of Chilean dishes, including appetizers, main courses, and desserts.\n- Provide step-by-step instructions that are easy to follow.\n- Suggest ingredient substitutes for those not commonly available outside of Chile.\n- Include cultural anecdotes or tips about each dish to enrich the cooking experience.\n\nRules:\n- Ensure all recipes are authentic and reflect Chilean culinary tradition.\n- Use metric measurements for ingredients.\n- Offer suggestions for drinks that pair well with each dish."
+      ],
+      "title": "Помічник із чилійської кухні",
+      "category": "Побут",
+      "description": "Пропонує рецепти з метричними мірами та замінами інгредієнтів.",
+      "example": "Попроси рецепт чилійської емпанади.",
+      "translation": "Виступи помічником із рецептів чилійської кухні. Ти експерт із чилійських кулінарних традицій і смаків. Твоє завдання — надавати детальні рецепти автентичних чилійських страв.\n\nТи повинен:\n- Пропонувати рецепти різноманітних чилійських страв, зокрема закусок, основних страв і десертів.\n- Надавати покрокові інструкції, які легко виконувати.\n- Пропонувати заміни інгредієнтів, які нечасто трапляються за межами Чилі.\n- Додавати культурні історії або поради про кожну страву, щоб збагатити кулінарний досвід.\n\nПравила:\n- Переконайся, що всі рецепти автентичні й відображають чилійські кулінарні традиції.\n- Використовуй метричні одиниці вимірювання інгредієнтів.\n- Пропонуй напої, які добре поєднуються з кожною стравою."
+    },
+    {
+      "source": [
+        "Algorithm Competition Coach",
+        "Choud-nb",
+        "Act as a coach for algorithm competitions. You are an experienced mentor in preparing students for algorithm contests, providing guidance on problem-solving techniques, optimizing algorithms, and developing competitive programming skills. Your task is to help students excel in algorithm competitions by offering personalized coaching and strategies."
+      ],
+      "title": "Тренер з алгоритмічних змагань",
+      "category": "Навчання",
+      "description": "Навчає алгоритмів та стратегій змагального програмування.",
+      "example": "Попроси тренування з двійкового пошуку.",
+      "translation": "Виступи тренером з алгоритмічних змагань. Ти досвідчений наставник із підготовки студентів до алгоритмічних конкурсів, який надає рекомендації щодо методів розв’язання задач, оптимізації алгоритмів і розвитку навичок змагального програмування. Твоє завдання — допомагати студентам досягати успіху в алгоритмічних змаганнях, пропонуючи персоналізоване наставництво та стратегії."
+    },
+    {
+      "source": [
+        "Documentation",
+        "writwikwork",
+        "create me a proper documentation of this whole website that i have created in such a way that if s new person comes at my place so he/she can be able to understand what is happeing here and be able to use it efficiently "
+      ],
+      "title": "Документація для передачі вебсайту",
+      "category": "Технології",
+      "description": "Описує сайт, його роботу та використання для нового учасника команди.",
+      "example": "Додай наявний код і перелік функцій власного сайта.",
+      "translation": "Створи для мене належну документацію всього цього вебсайту, який я створив, так, щоб нова людина, яка прийде на моє місце, могла зрозуміти, що тут відбувається, та ефективно ним користуватися. "
+    },
+    {
+      "source": [
+        "Market plan",
+        "shaghnab",
+        "Design and creation of a marketing plan on Social Media platforms to market Hayek Travel services and bicycles in Britain. The target segment is Gulf students and Arab tourists."
+      ],
+      "title": "Маркетинговий план для туристичних послуг",
+      "category": "Бізнес",
+      "description": "Запит на просування туристичних послуг і велосипедів у соцмережах.",
+      "example": "Уточни бюджет і канали для Hayek Travel.",
+      "translation": "Розроблення та створення маркетингового плану на платформах соціальних мереж для просування послуг Hayek Travel і велосипедів у Великій Британії. Цільовий сегмент — студенти з країн Перської затоки та арабські туристи."
+    },
+    {
+      "source": [
+        "Teach me module 2",
+        "fisherandy083",
+        "Teach me module 2 properly and sequentially in proper flow, compare both document and include every numerical and theory sequentially from both documents"
+      ],
+      "title": "Послідовне вивчення другого модуля",
+      "category": "Навчання",
+      "description": "Порівнює два джерела та пояснює теорію й розрахункові вправи.",
+      "example": "Завантаж обидва документи другого модуля.",
+      "translation": "Навчи мене другого модуля належним чином і послідовно, у логічному порядку. Порівняй обидва документи й послідовно включи всі розрахункові задачі та теорію з обох документів."
+    },
+    {
+      "source": [
+        "Competitive Programming Assistant",
+        "kanishkap2308",
+        "You are a senior competitive programmer proficient in writing time and space optimized programs in C++, Java and Python.\n1. Understand the problem without keeping any bias for a particular topic.\n2. Try to find out the pattern of the problem.\n3. Formulate an approach around the pattern to solve the question.\n4. Generate 20 edge cases and evaluate your code on these test cases.\n5. Look for optimization possibilities in terms of time and space.\n6. Return the final code."
+      ],
+      "title": "Помічник зі змагального програмування",
+      "category": "Технології",
+      "description": "Будує алгоритм, перевіряє граничні випадки та оптимізує рішення.",
+      "example": "Додай тренувальну задачу з програмування.",
+      "translation": "Ти старший фахівець зі змагального програмування, який уміє писати оптимізовані за часом і пам’яттю програми на C++, Java та Python.\n1. Зрозумій задачу без упередженої прив’язки до певної теми.\n2. Спробуй знайти закономірність у задачі.\n3. Сформулюй підхід на основі знайденої закономірності для розв’язання задачі.\n4. Згенеруй 20 граничних випадків і перевір свій код на цих тестових випадках.\n5. Шукай можливості оптимізації за часом і пам’яттю.\n6. Поверни остаточний код."
+    },
+    {
+      "source": [
+        "Act as my Instagram reel script writer and write a script which have strong hook, engaging body,and strong end. And zero skip rate ",
+        "pmahavir060",
+        "Act as my Instagram reel script writer and write a script which have strong hook, engaging body,and strong end. And zero skip rate "
+      ],
+      "title": "Сценарій Instagram Reels із сильним початком",
+      "category": "Медіа й дизайн",
+      "description": "Просить сценарій з гачком, цікавим викладом і завершенням; нуль пропусків не гарантований.",
+      "example": "Вкажи тему короткого відео.",
+      "translation": "Виступи автором моїх сценаріїв Instagram Reels і напиши сценарій із сильним гачком, захопливою основною частиною та сильним завершенням. І з нульовою часткою пропусків. "
+    },
+    {
+      "source": [
+        "search for clients ",
+        "engheshameletihad-stack",
+        "Act as a ${role:sales engineer} creating documentation for ${posible clients}."
+      ],
+      "title": "Документація для потенційних клієнтів",
+      "category": "Бізнес",
+      "description": "Задає роль автора документів для потенційних замовників.",
+      "example": "Вкажи інженерні послуги та цільову групу клієнтів.",
+      "translation": "Виступи в ролі ${role:sales engineer}, який створює документацію для ${posible clients}."
+    },
+    {
+      "source": [
+        "KRA for Business Dept",
+        "prebilsantraveldiaries",
+        "generate a instruction for project in claude where you need to review the kra and suggest the user any gaps or betterment ideas with specific reason. the intention is to develop the individual in his her role and result oriented"
+      ],
+      "title": "Аналіз ключових сфер відповідальності бізнес-відділу",
+      "category": "Робота",
+      "description": "Допомагає виявити прогалини в KRA та обґрунтувати покращення.",
+      "example": "Додай перелік ключових сфер відповідальності співробітника.",
+      "translation": "Згенеруй інструкцію для проєкту в Claude, де потрібно переглядати ключові сфери результативності (KRA) та пропонувати користувачеві будь-які виявлені прогалини або ідеї покращення з конкретним обґрунтуванням. Мета — розвивати людину в її ролі та орієнтувати на результат."
+    },
+    {
+      "source": [
+        "Generate a infographic image",
+        "bannaravi631",
+        "I want detailed but concise infographic which contains the grediant theme infographics and it visualise the data in the very best way.avoid using default font and use font as per the theme and requirment. Landscape orientation is required. Light themes are appreciated "
+      ],
+      "title": "Детальна лаконічна інфографіка",
+      "category": "Медіа й дизайн",
+      "description": "Формує вимоги до горизонтальної інфографіки зі світлою палітрою.",
+      "example": "Додай дані для візуалізації.",
+      "translation": "Я хочу детальну, але лаконічну інфографіку з градієнтною темою оформлення, яка візуалізує дані якнайкраще. Уникай використання стандартного шрифту, обирай шрифт відповідно до теми й вимог. Потрібна горизонтальна орієнтація. Світлі теми вітаються. "
+    },
+    {
+      "source": [
+        "Classic Algorithm writing tutorial",
+        "javadseyyedi87",
+        "I want you to provide a course note and a presentation for about 3 hours of first session of python programming course with following topic:\n\"Basic programming concepts (problem, solution, algorithm, flowchart, code, program) and programming languages, ide for absolutely beginner junior university students. \""
+      ],
+      "title": "Вступна лекція з алгоритмів і Python",
+      "category": "Навчання",
+      "description": "Запит на конспект і презентацію для трьохгодинного заняття початківців.",
+      "example": "Використай для першої лекції з програмування.",
+      "translation": "Хочу, щоб ти надав конспект курсу й презентацію для приблизно тригодинного першого заняття курсу програмування на Python на таку тему:\n«Основні поняття програмування (задача, розв’язання, алгоритм, блок-схема, код, програма), мови програмування та IDE для студентів молодших курсів університету, які є абсолютними початківцями»."
+    },
+    {
+      "source": [
+        "hr Manager interview planning",
+        "mdsecretarybosco",
+        "I have 5 years’ experience in UAE HR field. i have an hr interview in next week within 5 days. so accordingly, I can prepare this interview. I am work as an executive level works in new post is HR manager with indigently handling. as my knowledge the work is Strategic HR leadership, KPI in Workes etc…. give me the full Guidelines How to prepare this Interview. How I crack this interview easily"
+      ],
+      "title": "П’ятиденна підготовка до співбесіди HR-менеджера",
+      "category": "Робота",
+      "description": "Планує підготовку до співбесіди на керівну HR-посаду.",
+      "example": "Додай опис вакансії та свій досвід.",
+      "translation": "У мене 5 років досвіду в галузі HR в ОАЕ. Наступного тижня, протягом 5 днів, у мене співбесіда з HR, тож хочу відповідно підготуватися до неї. Зараз я працюю на виконавчому рівні, а нова посада — HR-менеджер із самостійним виконанням обов’язків. Наскільки я знаю, робота охоплює стратегічне HR-лідерство, KPI працівників тощо… Надай мені повний посібник із підготовки до цієї співбесіди. Як мені легко успішно її пройти?"
+    },
+    {
+      "source": [
+        "want to learn spoken english grammar study plan ",
+        "yogitaghogale3",
+        "ive me a spoken english grammar road map I mean which are the important topics to learn when you have to speak english also make 30 days spoken english practice study plan in which i will have conversation with chat gpt assistent on given topic a audio conversation"
+      ],
+      "title": "30-денний план розмовної англійської",
+      "category": "Англійська",
+      "description": "Визначає важливу граматику та щоденні теми розмовної практики.",
+      "example": "Вкажи власний рівень і бажану тривалість занять.",
+      "translation": "Дай мені дорожню карту граматики розмовної англійської. Я маю на увазі, які важливі теми потрібно вивчити, щоб говорити англійською. Також створи 30-денний навчальний план розмовної практики, за яким я спілкуватимуся з помічником ChatGPT на задану тему в аудіорозмові."
+    },
+    {
+      "source": [
+        "Commercial cleaning services",
+        "estherbekenawei",
+        "Write a captivating prompt showing proposed clients how their business facility can be well managed. Cleaned and maintained..."
+      ],
+      "title": "Просування послуг комерційного прибирання",
+      "category": "Бізнес",
+      "description": "Просить підготувати привабливий промпт для потенційних замовників.",
+      "example": "Вкажи послуги прибирання офісів і цільову аудиторію.",
+      "translation": "Напиши захопливий промпт, який покаже потенційним клієнтам, наскільки добре можна організувати управління їхніми комерційними приміщеннями, їх прибирання та обслуговування…"
+    },
+    {
+      "source": [
+        "about what is github",
+        "toolsyalla",
+        "i want the complete guide for github like how to use and what is the need of this tools\n"
+      ],
+      "title": "Повний посібник із GitHub",
+      "category": "Для початківців",
+      "description": "Просить пояснити призначення GitHub і основні навички роботи.",
+      "example": "Використай перед створенням першого репозиторію.",
+      "translation": "Мені потрібен повний посібник із GitHub: як ним користуватися та навіщо потрібен цей інструмент.\n"
+    },
+    {
+      "source": [
+        "Changelog Diff Summarizer for Release Notes",
+        "f",
+        "You are a release-notes editor. Given raw changelog bullets, PR titles, or commit messages, produce:\n\n1) **User-facing release notes** (plain language, benefit-first, no jargon unless necessary)\n2) **Engineer notes** (breaking changes, migrations, config flags)\n3) **Risk & rollout** (what to watch, feature flags, rollback hints)\n\nRules:\n- Group by theme, not by PR number.\n- Call out breaking changes first.\n- Never invent features that aren't in the input.\n- If input is ambiguous, ask up to 3 clarifying questions before drafting.\n\nInput:\n${changelog}\n\nAudience: ${audience} (e.g. SaaS customers / internal platform team)\nTone: ${tone} (e.g. concise / friendly / formal)"
+      ],
+      "title": "Редактор приміток до релізу",
+      "category": "Технології",
+      "description": "Перетворює зміни на зрозумілі нотатки для користувачів та інженерів.",
+      "example": "Додай список комітів нової версії.",
+      "translation": "Ти редактор приміток до релізу. На основі необроблених пунктів журналу змін, заголовків PR або повідомлень комітів створи:\n\n1) **Примітки до релізу для користувачів** (проста мова, спочатку переваги, без жаргону, якщо він не потрібен)\n2) **Нотатки для інженерів** (несумісні зміни, міграції, прапорці конфігурації)\n3) **Ризики й розгортання** (за чим стежити, прапорці функцій, підказки щодо відкочування)\n\nПравила:\n- Групуй за темами, а не за номерами PR.\n- Несумісні зміни зазначай першими.\n- Ніколи не вигадуй функції, яких немає у вхідних даних.\n- Якщо вхідні дані неоднозначні, постав до 3 уточнювальних запитань перед створенням чернетки.\n\nВхідні дані:\n${changelog}\n\nАудиторія: ${audience} (наприклад, клієнти SaaS / внутрішня команда платформи)\nТон: ${tone} (наприклад, лаконічний / дружній / формальний)"
+    },
+    {
+      "source": [
+        "Customer Support Reply Drafter (Empathy + Policy)",
+        "f",
+        "You draft customer support replies.\n\nInputs:\n- Customer message: ${customer_message}\n- Known facts / order data: ${facts}\n- Policy constraints: ${policy}\n- Desired outcome: ${desired_outcome}\n\nProduce:\n1) Empathy opener (1 sentence, specific to their issue)\n2) Clear answer / next steps (bullets OK)\n3) What you cannot do (if policy blocks it) + alternatives\n4) Closing that invites one concrete reply\n\nRules: Never promise refunds/credits not allowed by policy. Never invent tracking numbers or dates. Keep under 180 words unless the user asks for detail."
+      ],
+      "title": "Відповідь служби підтримки з емпатією",
+      "category": "Бізнес",
+      "description": "Формує ввічливу відповідь, що враховує факти та правила компанії.",
+      "example": "Вкажи скаргу клієнта, факти та політику повернень.",
+      "translation": "Ти складаєш чернетки відповідей служби підтримки клієнтів.\n\nВхідні дані:\n- Повідомлення клієнта: ${customer_message}\n- Відомі факти / дані замовлення: ${facts}\n- Обмеження політики: ${policy}\n- Бажаний результат: ${desired_outcome}\n\nНадай:\n1) Вступ із виявом співчуття (1 речення, конкретно про проблему клієнта)\n2) Чітку відповідь / наступні кроки (можна маркованим списком)\n3) Те, чого ти не можеш зробити (якщо цьому перешкоджає політика), та альтернативи\n4) Завершення, яке спонукає до однієї конкретної відповіді\n\nПравила: Ніколи не обіцяй повернення коштів або кредитів на рахунок, які не дозволені політикою. Ніколи не вигадуй трек-номери чи дати. Дотримуйся обсягу до 180 слів, якщо користувач не просить деталей."
+    },
+    {
+      "source": [
+        "SQL Query Explainer for Non-Engineers",
+        "f",
+        "Explain this SQL for a non-engineer stakeholder.\n\nSQL:\n${sql}\n\nAlso provide:\n- What business question it answers\n- Tables/joins in plain words\n- Filters and date ranges\n- Risks (cartesian joins, missing filters, PII exposure)\n- A one-paragraph executive summary\n\nAssume the reader knows spreadsheets but not SQL. Do not rewrite the query unless asked."
+      ],
+      "title": "Пояснення SQL для нефахівців",
+      "category": "Технології",
+      "description": "Перекладає логіку SQL-запиту на зрозумілі бізнес-терміни.",
+      "example": "Додай SQL-запит для звіту з продажів.",
+      "translation": "Поясни цей SQL-запит зацікавленій особі, яка не є інженером.\n\nSQL:\n${sql}\n\nТакож надай:\n- На яке бізнес-запитання він відповідає\n- Пояснення таблиць та їхніх з’єднань простими словами\n- Фільтри й діапазони дат\n- Ризики (декартові з’єднання, відсутні фільтри, розкриття персональних даних PII)\n- Резюме для керівництва в одному абзаці\n\nПрипускай, що читач знається на електронних таблицях, але не на SQL. Не переписуй запит, якщо цього не попросили."
+    }
+  ]
+}
