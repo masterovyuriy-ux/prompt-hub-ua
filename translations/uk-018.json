@@ -1,0 +1,809 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "source": [
+        "Doctor Guiding Students Up a Staircase of Books to Success",
+        "mzbodi128",
+        "Create a program for a doctor who paves the way for university students through scientific books in the form of thresholds one by one to illuminate the path to success for them .. In the other, the word success appears to fascinate the world"
+      ],
+      "title": "Лікар веде студентів сходами з книжок до успіху",
+      "category": "Творчість",
+      "description": "Описує візуальну метафору навчання та досягнення мети.",
+      "example": "Використай для мотиваційної ілюстрації про освіту.",
+      "translation": "Створи програму про лікаря, який прокладає шлях студентам університету за допомогою наукових книжок у вигляді сходинок, одну за одною, щоб освітити для них шлях до успіху… На іншому зображенні з’являється слово «успіх», щоб захопити світ."
+    },
+    {
+      "source": [
+        "Booklet Cover Design Program with Custom Colors and Fonts",
+        "mzbodi128",
+        "Create a professional program to create a booklet cover in different colors with the possibility of adding images to complement the painting that contribute to attracting the reader's attention, distributed in a superior format with the choice of type, colors and Font Format for the product name \"\"brief summary\" writer \"\"and serial number\""
+      ],
+      "title": "Програма дизайну обкладинок буклетів із кольорами та шрифтами",
+      "category": "Медіа й дизайн",
+      "description": "Описує редактор обкладинок із налаштуваннями тексту й зображень.",
+      "example": "Укажи назву, автора, короткий опис і номер видання.",
+      "translation": "Створи професійну програму для створення обкладинок буклетів у різних кольорах із можливістю додавання зображень, які доповнюють композицію та привертають увагу читача. Розташовуй елементи у високоякісному форматі з вибором типу, кольорів і форматування шрифту для назви продукту, «короткого підсумку», автора та «серійного номера»."
+    },
+    {
+      "source": [
+        "Creative Booklet Cover Design with Images and Custom Fonts",
+        "mzbodi128",
+        "Create a professional program to create a booklet cover in different colors with the possibility of adding images to complement the painting that contribute to attracting the reader's attention distributed in a superior format with the choice of type, colors and Font Format for the product name \"\"brief summary 60 words* \"\"author \"\"and serial number\" * conjure the attached design to simulate a more creative design with the possibility of entering data above"
+      ],
+      "title": "Творчий дизайн обкладинок буклетів із власними зображеннями та шрифтами",
+      "category": "Медіа й дизайн",
+      "description": "Задає бриф редактора обкладинок із коротким описом на 60 слів.",
+      "example": "Надай приклад власної обкладинки та дані для нового буклета.",
+      "translation": "Створи професійну програму для створення обкладинок буклетів у різних кольорах із можливістю додавання зображень, які доповнюють композицію та привертають увагу читача. Розташовуй елементи у високоякісному форматі з вибором типу, кольорів і форматування шрифту для назви продукту, «короткого підсумку на 60 слів», автора та «серійного номера». * Використай прикріплений дизайн як зразок для створення більш творчого дизайну з можливістю введення зазначених вище даних."
+    },
+    {
+      "source": [
+        "Attention-Grabbing Booklet Cover Design with Images and Custom Fonts",
+        "mzbodi128",
+        "Create a professional program to create a booklet cover in different colors with the possibility of adding images to complement the painting contribute to attracting the reader's attention distributed in a superior format with the choice of type, colors and Font Format for the product name \"\"brief summary 60 words* \"\"author \"\"serial number \"\"conjure the attached design to simulate a more creative design with the possibility of data entry above\" I want a creative design from a unique idea like this in the attached image"
+      ],
+      "title": "Привабливі обкладинки буклетів із налаштуванням зображень і шрифтів",
+      "category": "Медіа й дизайн",
+      "description": "Просить редактор обкладинок із можливістю реалізувати унікальну концепцію.",
+      "example": "Додай власний референс, назву та опис видання.",
+      "translation": "Створи професійну програму для створення обкладинок буклетів у різних кольорах із можливістю додавання зображень, які доповнюють композицію та сприяють залученню уваги читача. Розташовуй елементи у високоякісному форматі з вибором типу, кольорів і форматування шрифту для назви продукту, «короткого підсумку на 60 слів», «автора», «серійного номера». Використай прикріплений дизайн як зразок для створення більш творчого дизайну з можливістю введення зазначених вище даних. Хочу творчий дизайн з унікальною ідеєю, як на прикріпленому зображенні."
+    },
+    {
+      "source": [
+        "character sheet",
+        "alirococo12",
+        "A 3D character sheet of a chubby boy in a Caricatured Realism style, arranged in a single image with three sections:\n\n- Full body, front view\n- Full body, back view\n- Head, front view"
+      ],
+      "title": "Картка тривимірного персонажа в карикатурному реалізмі",
+      "category": "Медіа й дизайн",
+      "description": "Описує три ракурси персонажа для узгодження зовнішності.",
+      "example": "Використай як основу дизайну оригінального героя.",
+      "translation": "Тривимірна картка повненького хлопчика у стилі карикатурного реалізму, розташована в одному зображенні з трьома секціями:\n\n- На повний зріст, вид спереду\n- На повний зріст, вид ззаду\n- Голова, вид спереду"
+    },
+    {
+      "source": [
+        "Paper-Quilled Haute Couture Gown Fashion Shot",
+        "f",
+        "Generate a full-body high-fashion shot of a ${subject:tall model with a sleek low bun} in a ${pose:elegant three-quarter standing pose}, wearing an avant-garde paper-quilled haute couture gown made of fluid, overlapping 3D ribbon strands. The dress features ${dress_features:a fitted corset bodice and sweeping train} made of swooping ribbon layers in a gradient of ${color_palette:vivid cobalt, emerald green, and gold}. Accessories include a ${headwear:wide-brimmed matching hat with quilled plume details}. Set against a ${background_color:dark charcoal grey} background with dramatic studio spotlighting highlighting texture and fine edges. Rendered in crisp, high-contrast 3D detail."
+      ],
+      "title": "Модна фотозйомка сукні haute couture з паперового квілінгу",
+      "category": "Медіа й дизайн",
+      "description": "Містить змінні для пози, вбрання, кольорів та освітлення.",
+      "example": "Задай палітру, форму сукні та аксесуарів.",
+      "translation": "Згенеруй модний кадр на повний зріст із ${subject:tall model with a sleek low bun} у позі ${pose:elegant three-quarter standing pose}, у авангардній сукні haute couture з паперового квілінгу, створеній із плавних тривимірних стрічкових пасом, що перекривають одне одного. Сукня вирізняється деталями ${dress_features:a fitted corset bodice and sweeping train}, виконаними з вигнутих шарів стрічок із градієнтом ${color_palette:vivid cobalt, emerald green, and gold}. Серед аксесуарів — ${headwear:wide-brimmed matching hat with quilled plume details}. Розташуй на тлі кольору ${background_color:dark charcoal grey} з драматичним студійним спрямованим освітленням, яке підкреслює текстуру й тонкі краї. Виконай у чіткій висококонтрастній тривимірній деталізації."
+    },
+    {
+      "source": [
+        "Qwen 3.7 analyse and assess with pros and cons the promptschat library",
+        "malcolmjamesufo2000",
+        "ANALYSE AND ASSESS CHATSPEOMPTS AI LIBRARY..I DO NOT WANT TO WAIT ALL DAY"
+      ],
+      "title": "Аналіз бібліотеки Prompts.chat із Qwen 3.7",
+      "category": "Технології",
+      "description": "Просить оперативно оцінити бібліотеку промптів.",
+      "example": "Попроси оцінку переваг та недоліків каталогу Prompts.chat.",
+      "translation": "ПРОАНАЛІЗУЙ ТА ОЦІНИ БІБЛІОТЕКУ ШІ CHATSPEOMPTS (Prompts.chat). Я НЕ ХОЧУ ЧЕКАТИ ВЕСЬ ДЕНЬ."
+    },
+    {
+      "source": [
+        "Based on everything you know about me, roast and don't hold back. Say it in Portuguese slang Just like this, but add way more português swear words",
+        "karennatale",
+        "Based on everything you know about me, roast and don't hold back. Say it in Portuguese slang Just like this, but add way more português swear words"
+      ],
+      "title": "Жартівливий персональний roast португальською",
+      "category": "Творчість",
+      "description": "Задає гострий гумористичний стиль португальським сленгом.",
+      "example": "Попроси дружній жарт про власні звички.",
+      "translation": "Спираючись на все, що ти знаєш про мене, підсмаж мене жартами й не стримуйся. Скажи це португальським сленгом. Так само, як тут, але додай набагато більше португальської лайки."
+    },
+    {
+      "source": [
+        "3D animation website of shoes ",
+        "jinjalaaditya8",
+        "Act as an expert frontend developer specializing in Three.js and WebGL. I want to build a premium 3D sneaker showcase website. Write a complete, single-file HTML code. Requirements: 1) Load a 3D model named 'shoe.glb' using GLTFLoader. 2) Center the model automatically and add responsive scaling. 3) Implement smooth auto-rotation and mouse-tracking parallax effects. 4) Use a luxury dark studio lighting setup with a soft shadow floor effect. 5) Create a modern, responsive glassmorphism UI layer over the canvas with a bold title 'AERO GLIDE', a sleek description, a custom pricing tag, and a hover-animated 'Pre-Order Now' button. Ensure the code is production-ready, highly optimized, and contains no placeholders.\""
+      ],
+      "title": "Сайт із тривимірною анімацією кросівок",
+      "category": "Технології",
+      "description": "Задає технічні вимоги до преміального інтерактивного показу 3D-моделі.",
+      "example": "Підготуй власну модель shoe.glb.",
+      "translation": "Дій як експерт із фронтенд-розробки, який спеціалізується на Three.js та WebGL. Хочу створити преміальний сайт для демонстрації тривимірної моделі кросівок. Напиши повний HTML-код в одному файлі. Вимоги: 1) Завантаж тривимірну модель під назвою 'shoe.glb' за допомогою GLTFLoader. 2) Автоматично відцентруй модель і додай адаптивне масштабування. 3) Реалізуй плавне автоматичне обертання та ефекти паралаксу, які відстежують рух миші. 4) Використай розкішне темне студійне освітлення з ефектом м’якої тіні на підлозі. 5) Створи сучасний адаптивний інтерфейс у стилі glassmorphism поверх полотна з жирним заголовком 'AERO GLIDE', витонченим описом, стилізованим цінником і кнопкою 'Pre-Order Now', що анімується при наведенні. Переконайся, що код готовий до виробничого використання, високооптимізований і не містить заповнювачів.»"
+    },
+    {
+      "source": [
+        "Bikers",
+        "betito21mvl",
+        "First-person POV cinematic video from inside a motorcycle helmet. Riding a modern sport motorcycle on an asphalt highway during sunset. Another biker approaches from the opposite direction. The rider lowers their left hand, making the classic two-finger biker salute (V sign) toward the ground. Hyper-realistic, 4k, photorealistic textures, motion blur, anamorphic lens flare, cinematic lighting."
+      ],
+      "title": "Мотоциклісти: привітання на дорозі",
+      "category": "Медіа й дизайн",
+      "description": "Описує кінематографічне відео від першої особи.",
+      "example": "Використай як бриф для постановочної чи синтетичної сцени.",
+      "translation": "Кінематографічне відео від першої особи (POV) зсередини мотоциклетного шолома. Поїздка на сучасному спортивному мотоциклі асфальтованою трасою під час заходу сонця. Назустріч наближається інший мотоцикліст. Водій опускає ліву руку, показуючи класичне привітання байкерів двома пальцями (знак V), спрямоване до землі. Гіперреалізм, 4K, фотореалістичні текстури, розмиття руху, відблиск анаморфного об’єктива, кінематографічне освітлення."
+    },
+    {
+      "source": [
+        "Magical Halloween Neighborhood Street at Dusk (Cinematic Video)",
+        "f",
+        "A cinematic, magical Halloween neighborhood street decorated for a festive autumn celebration. Glowing carved Jack o lanterns line the pathways and steps of cozy suburban houses. Vibrant autumn leaves in shades of orange and gold are gently falling through the air. Twinkling purple and warm string lights hang from trees and porches, creating a magical evening glow. Close up shots transition smoothly to vintage lanterns, colorful bowls of candies, and floating soap bubbles drifting across the porch. Ultra-realistic, dreamy fairy-tale atmosphere, 4k resolution, smooth camera movement, magical lighting."
+      ],
+      "title": "Чарівна вулиця на Гелловін у сутінках",
+      "category": "Медіа й дизайн",
+      "description": "Описує теплу казкову атмосферу осіннього свята.",
+      "example": "Використай для короткого оригінального святкового кліпу.",
+      "translation": "Кінематографічна, чарівна вулиця житлового кварталу на Гелловін, прикрашена для святкового осіннього дійства. Сяйні вирізані гарбузові ліхтарі стоять уздовж доріжок і сходинок затишних будинків у передмісті. Яскраве осіннє листя помаранчевих і золотистих відтінків ніжно падає крізь повітря. Мерехтливі фіолетові й теплі гірлянди звисають із дерев і ґанків, створюючи чарівне вечірнє сяйво. Крупні плани плавно переходять до вінтажних ліхтарів, барвистих мисок із цукерками та мильних бульбашок, які пливуть перед ґанком. Ультрареалізм, мрійлива казкова атмосфера, роздільна здатність 4K, плавний рух камери, чарівне освітлення."
+    },
+    {
+      "source": [
+        "Claude prompt: 3D film as one endless camera zoom (9:16)",
+        "admin10",
+        "Build a 13-second vertical 3D film (1080x1920, 30 fps) for ${brand}, which ${what_it_does_in_one_sentence}.\nBuild it as one web page with real-time 3D and a single animation timeline, so I can export it as an MP4.\n\nIdea: one single camera flight with no cuts. Every world sits inside an object of the world before.\nWorld 1 (0 to 4 s): a desk in a warm retro look. The camera moves slowly towards a monitor.\nWorld 2 (4 to 8 s): the camera flies through the monitor screen and lands in a small room built from ${product_detail}.\nWorld 3 (8 to 11.5 s): the camera dives into one object in that room and finds the result: ${result}.\nEnd (11.5 to 13 s): the logo of ${brand} as a 3D object, with the line \"${call_to_action}\".\n\nRules: the camera never stops and never cuts. Soft depth of field, light film grain. Simple, clear shapes that are easy to recognise."
+      ],
+      "title": "Claude: 3D-фільм з одним безперервним рухом камери (9:16)",
+      "category": "Медіа й дизайн",
+      "description": "Задає послідовність вкладених світів для брендового відео.",
+      "example": "Заповни бренд, опис продукту, деталь, результат і заклик до дії.",
+      "translation": "Створи 13-секундний вертикальний 3D-фільм (1080x1920, 30 кадрів/с) для ${brand}, який ${what_it_does_in_one_sentence}.\nСтвори його як одну вебсторінку з тривимірною графікою в реальному часі та єдиною часовою шкалою анімації, щоб я міг експортувати його у MP4.\n\nІдея: один безперервний політ камери без монтажних склейок. Кожен світ розташований усередині об’єкта попереднього світу.\nСвіт 1 (0–4 с): стіл у теплому ретростилі. Камера повільно рухається до монітора.\nСвіт 2 (4–8 с): камера пролітає крізь екран монітора й опиняється в невеликій кімнаті, побудованій із ${product_detail}.\nСвіт 3 (8–11,5 с): камера занурюється в один об’єкт у цій кімнаті й знаходить результат: ${result}.\nКінець (11,5–13 с): логотип ${brand} у вигляді тривимірного об’єкта з рядком «${call_to_action}».\n\nПравила: камера ніколи не зупиняється й не робить монтажних склейок. М’яка глибина різкості, легка плівкова зернистість. Прості, ясні форми, які легко впізнати."
+    },
+    {
+      "source": [
+        "Claude prompt: 14-second product film for an invoicing app (16:9)",
+        "admin10",
+        "Build a 14-second motion design product film in 16:9 (1920x1080, 30 fps) for my app ${name}, which ${what_it_does}.\nBuild it as one HTML page with one animation timeline, so I can export it as an MP4.\n\nLook: light grey-green background with a soft grid, white cards with thin borders, one brand colour ${hex}, one clean sans-serif font.\n\nThe text builds word by word: \"${hook_question}\" / \"${name} ${step_1}, ${step_2}, and ${step_3} for you.\" / \"${result}.\"\nScene 1: the hook question, big and centred.\nScenes 2 to 4: one card shows each step. The card from one step becomes the object of the next step.\nScene 5: the result with a small \"done\" stamp.\nScene 6: logo, name and \"${tagline}\".\n\nRules: the camera never stands still. Every move is eased. Key words are in the brand colour, the rest stays dark."
+      ],
+      "title": "Claude: 14-секундний продуктовий фільм для сервісу рахунків (16:9)",
+      "category": "Медіа й дизайн",
+      "description": "Пропонує анімаційний ролик із послідовними картками й текстом.",
+      "example": "Заповни назву застосунку, кроки, колір і результат.",
+      "translation": "Створи 14-секундний продуктовий фільм у стилі моушн-дизайну в форматі 16:9 (1920x1080, 30 кадрів/с) для мого застосунку ${name}, який ${what_it_does}.\nСтвори його як одну HTML-сторінку з єдиною часовою шкалою анімації, щоб я міг експортувати його у MP4.\n\nВигляд: світле сіро-зелене тло з м’якою сіткою, білі картки з тонкими рамками, один фірмовий колір ${hex}, один чистий шрифт без зарубок.\n\nТекст з’являється слово за словом: «${hook_question}» / «${name} ${step_1}, ${step_2}, та ${step_3} для тебе.» / «${result}.»\nСцена 1: запитання-гачок, велике й відцентроване.\nСцени 2–4: кожен крок показує одна картка. Картка одного кроку стає об’єктом наступного кроку.\nСцена 5: результат із невеликим штампом «готово».\nСцена 6: логотип, назва й «${tagline}».\n\nПравила: камера ніколи не стоїть нерухомо. Кожен рух має плавне прискорення та сповільнення. Ключові слова виділені фірмовим кольором, решта залишаються темними."
+    },
+    {
+      "source": [
+        "WillSmart English language Center",
+        "thanzinphyo5432",
+        "Act as an expert web developer & copywriter. Create a 3-language (Myanmar, Chinese, English) website layout for WillSmart school (8 years established, Pansan City).\n​Note: English & Myanmar languages only. Target: Age 3+.\n​Programs & Fees:\n​Day Class: 600Y / 800Y (with Lunch)\n​Evening Class: 400Y\n​Weekend (Sat-Sun): 400Y\n​Fairy (Transport): 200Y/month\n​Design & Contact: Add a sleek dark-themed WeChat QR code section (clean dark background, no messy borders) for parent contact.\n​Generate Hero, About, Programs, Testimonials, Contact in Myanmar, Chinese, English.\"*"
+      ],
+      "title": "WillSmart — сайт центру англійської мови",
+      "category": "Технології",
+      "description": "Містить бриф багатомовного сайту школи з програмами та контактами.",
+      "example": "Надай підтверджені ціни, контакти й власний WeChat QR-код.",
+      "translation": "Дій як досвідчений веброзробник і копірайтер. Створи макет тримовного (бірманська, китайська, англійська) сайту школи WillSmart (працює 8 років, місто Паньсан).\n​Примітка: лише англійська та бірманська мови. Цільова аудиторія: від 3 років.\n​Програми й оплата:\n​Денні заняття: 600Y / 800Y (з обідом)\n​Вечірні заняття: 400Y\n​Вихідні (субота–неділя): 400Y\n​Fairy (транспорт): 200Y/місяць\n​Дизайн і контакти: додай витончену секцію WeChat QR-коду в темній темі (чисте темне тло, без неохайних рамок) для зв’язку з батьками.\n​Згенеруй розділи Hero (головний екран), About (про школу), Programs (програми), Testimonials (відгуки), Contact (контакти) бірманською, китайською та англійською мовами.»*"
+    },
+    {
+      "source": [
+        "3D Stop-Motion Movie Character Design Template",
+        "f",
+        "A highly detailed 3D stop-motion animated movie character design of [character], [age], [cultural background], featuring [body proportions], [distinctive facial features], [hairstyle], [facial expression], wearing [outfit] with [fabric textures and details], [footwear], standing in [pose] with a charming, expressive personality, stylized cartoon facial proportions combined with realistic anatomy, distinctive character silhouette, slightly exaggerated features, playful imperfections, intricate fabric fibers, realistic material wear, rich tactile textures, handcrafted puppet aesthetic, sophisticated material layering, original animated film character design, cinematic 3D rendering, soft studio lighting, full-body composition, clean white background"
+      ],
+      "title": "Шаблон персонажа 3D-фільму в техніці stop-motion",
+      "category": "Медіа й дизайн",
+      "description": "Надає шаблон дизайну персонажа з фактурами ручної роботи.",
+      "example": "Заповни параметри власного героя, одягу й пози.",
+      "translation": "Високодеталізований дизайн тривимірного лялькового анімаційного персонажа [character], [age], [cultural background], з [body proportions], [distinctive facial features], [hairstyle], [facial expression], одягненого в [outfit] із [fabric textures and details], [footwear], що стоїть у позі [pose], із чарівним, виразним характером; стилізовані мультяшні пропорції обличчя в поєднанні з реалістичною анатомією, виразний силует персонажа, ледь перебільшені риси, грайливі недосконалості, складні волокна тканини, реалістичне зношення матеріалів, багаті тактильні текстури, естетика ляльки ручної роботи, вишукана багатошаровість матеріалів, оригінальний дизайн персонажа анімаційного фільму, кінематографічний 3D-рендер, м’яке студійне освітлення, композиція на повний зріст, чисте біле тло."
+    },
+    {
+      "source": [
+        "Based on Everything You Know About Me, Carve This Pumpkin (Personalized Jack-o'-Lantern)",
+        "f",
+        "Based on everything you know about me, carve this pumpkin."
+      ],
+      "title": "Персоналізований гарбузовий ліхтар",
+      "category": "Творчість",
+      "description": "Пропонує персональний дизайн гарбуза на Гелловін.",
+      "example": "Опиши свої захоплення й надай зображення гарбуза.",
+      "translation": "На основі всього, що ти знаєш про мене, виріж цей гарбуз."
+    },
+    {
+      "source": [
+        "Hi-Viz branded running T-shirt design",
+        "glynnp79",
+        "Create a design using our brand logo using hi-viz and black vinyl/print. Do this on Hi-visibility running tops."
+      ],
+      "title": "Брендована бігова футболка підвищеної видимості",
+      "category": "Медіа й дизайн",
+      "description": "Просить дизайн спортивного одягу з логотипом і контрастним друком.",
+      "example": "Додай власний логотип і бажаний колір футболки.",
+      "translation": "Створи дизайн із нашим логотипом бренду, використовуючи матеріал підвищеної видимості та чорний вініл/друк. Застосуй це до бігових футболок підвищеної видимості."
+    },
+    {
+      "source": [
+        "Lost in Motion | A Moment Between Light and Shadows",
+        "atabarezz",
+        "Vertical 9:16 candid fashion portrait of a \nbeautiful girl in the picture, with long, messy, loose hair. She spins rapidly while looking back at the camera, arms spread wide and hair flying. SLOW SHUTTER SPEED 1/8–1/15 sec, extreme realistic motion blur, ghost trails on arms and hair, blurred body, recognizable face, horizontal background streaks, slight camera shake, double-exposure effect, heavy 35mm film grain, dreamy, moody, underexposed, photorealistic. No CGI, no frozen motion, no sharp arms or hair."
+      ],
+      "title": "Загублена в русі: мить між світлом і тінями",
+      "category": "Медіа й дизайн",
+      "description": "Описує художній ефект руху та плівкової зернистості.",
+      "example": "Додай власний портрет як референс.",
+      "translation": "Вертикальний 9:16 невимушений модний портрет вродливої дівчини на зображенні з довгим, розпатланим, розпущеним волоссям. Вона швидко обертається, озираючись на камеру, широко розвівши руки, волосся розлітається. ДОВГА ВИТРИМКА 1/8–1/15 с, екстремальне реалістичне розмиття руху, примарні шлейфи рук і волосся, розмите тіло, впізнаване обличчя, горизонтальні смуги на тлі, легке тремтіння камери, ефект подвійної експозиції, виражена зернистість 35-мм плівки, мрійливий, атмосферний, недоекспонований фотореалізм. Без CGI, без замороженого руху, без різких контурів рук чи волосся."
+    },
+    {
+      "source": [
+        "Step Inside a Painting: Frozen 3D Camera Fly-Through (Image-to-Video)",
+        "f",
+        "The video begins from the frame defined by the attached painting and preserves its exact composition, subjects, colors, lighting, and arrangement as a still three-dimensional space.\n\nNo person, animal, object, water, foliage, cloud, flame, or any other painted element moves, animates, or changes state. The entire scene remains completely frozen, as if the painting has simply become a solid, motionless diorama.\n\nThe camera performs continuous cinematic 3D travel through this frozen scene: it slowly pushes forward, gently orbits, and drifts past the main subjects and spatial layers, revealing depth, parallax, and volumetric form while never altering or animating any content inside the painting.\nOnly ambient spatial presence accompanies the movement; there is no dialogue, narration, music, or sound effects from any element within the painting.\n"
+      ],
+      "title": "Подорож усередині картини: заморожений тривимірний проліт камери",
+      "category": "Медіа й дизайн",
+      "description": "Описує анімацію руху камери без руху зображених об’єктів.",
+      "example": "Надай власну картину для перетворення на діораму.",
+      "translation": "Відео починається з кадру, визначеного прикріпленою картиною, і зберігає її точну композицію, об’єкти, кольори, освітлення та розташування як нерухомий тривимірний простір.\n\nЖодна людина, тварина, предмет, вода, листя, хмара, полум’я чи будь-який інший зображений елемент не рухається, не анімується й не змінює стану. Уся сцена залишається повністю замороженою, ніби картина просто перетворилася на тверду, нерухому діораму.\n\nКамера безперервно здійснює кінематографічну тривимірну подорож крізь цю заморожену сцену: повільно рухається вперед, м’яко обертається та пропливає повз основні об’єкти й просторові шари, виявляючи глибину, паралакс і об’ємну форму, але ніколи не змінюючи й не анімуючи жодного вмісту картини.\nРух супроводжує лише фонове відчуття простору; немає діалогів, закадрової розповіді, музики чи звукових ефектів від будь-якого елемента всередині картини.\n"
+    },
+    {
+      "source": [
+        "Pimple patches ",
+        "sadiqpashayee",
+        "Creat this 3  design better then this , and describe why your design is best , the is for the brand to look real luxury. Why the people will chose my brand what the difference I should make for my brand to be  best Seller in Amazon I am new with zero experience but other companies have much experience, design your best write every thing that important for luxury brand and chose the size of text every thing that important for a luxury brand "
+      ],
+      "title": "Преміальний дизайн бренду пластирів від прищів",
+      "category": "Медіа й дизайн",
+      "description": "Просить три варіанти дизайну й обґрунтування брендового позиціонування.",
+      "example": "Надай власне паковання та цільову аудиторію.",
+      "translation": "Створи ці 3 дизайни краще, ніж ці, та опиши, чому твій дизайн найкращий, щоб бренд мав справді розкішний вигляд. Чому люди оберуть мій бренд, яку відмінність я маю створити, щоб мій бренд став бестселером на Amazon? Я новачок без досвіду, а інші компанії мають великий досвід. Створи свій найкращий дизайн, напиши все, що важливо для преміального бренду, й обери розмір тексту та все інше, що важливо для преміального бренду."
+    },
+    {
+      "source": [
+        "Photoreal Sunbeam Falling into a Sandstone Slot Canyon",
+        "f",
+        "A photorealistic photograph of a single beam of sunlight falling into a narrow sandstone slot canyon, tall portrait 3:4. A bright shaft of light pours down from a small crack in the rock at the top center and lands as a glowing round spot on the soft sandy floor near the bottom. Fine dust and sand particles swirl and sparkle inside the beam, making it look solid and misty. The canyon walls rise steeply on both sides in smooth, flowing, wave-like curves and layered stripes, glowing deep orange and red where the light bounces and fading to cool violet and plum in the shadows. The narrow passage curves away behind the beam into darkness. Low, wide-angle view from the canyon floor, long exposure, rich warm colors, high dynamic range, fine detail in the rock texture, quiet, sacred, awe-filled mood. No people, no text, no logos."
+      ],
+      "title": "Фотореалістичний сонячний промінь у каньйоні з пісковику",
+      "category": "Медіа й дизайн",
+      "description": "Описує атмосферний пейзаж із вертикальним променем і фактурою скель.",
+      "example": "Використай як бриф природної пейзажної фотографії.",
+      "translation": "Фотореалістична фотографія єдиного сонячного променя, що падає у вузький щілинний каньйон із пісковику, високий вертикальний кадр 3:4. Яскравий стовп світла ллється вниз із невеликої тріщини в скелі вгорі по центру й падає сяйною круглою плямою на м’яку піщану поверхню внизу. Дрібний пил і піщинки кружляють та іскряться всередині променя, надаючи йому щільного туманного вигляду. Стіни каньйону стрімко здіймаються з обох боків плавними, хвилеподібними вигинами та шаруватими смугами, сяючи глибоким помаранчевим і червоним там, де відбивається світло, і переходячи в прохолодний фіолетовий та сливовий у тінях. Вузький прохід вигинається за променем у темряву. Низький ширококутний погляд із дна каньйону, довга витримка, багаті теплі кольори, широкий динамічний діапазон, тонкі деталі текстури скель, тихий, священний настрій благоговіння. Без людей, тексту й логотипів."
+    },
+    {
+      "source": [
+        "Charcoal Drawing of a Jazz Trio in a Smoky Club",
+        "f",
+        "A charcoal drawing of a jazz trio playing in a smoky club, landscape 4:3, on warm off-white textured drawing paper. On the left, a pianist in a dark jacket sits on a bench at a grand piano with its lid raised, bent over the keys. In the center, an upright bass player stands with his double bass, plucking the strings, lit from above by a single hanging pendant lamp with a dark shade that casts a soft cone of light. On the right, a drummer sits behind a small drum kit with a bass drum, snare, toms, and two cymbals on stands, sticks in motion. Thick swirling smoke and haze fill the dark background, smudged and blended with the side of the charcoal. Loose, gestural, scribbled lines, cross-hatching on the floor, deep blacks against the glowing center, visible paper grain, moody and intimate late-night atmosphere. Faces in soft shadow with no detailed features, no text, no logos."
+      ],
+      "title": "Малюнок вугіллям джазового тріо в задимленому клубі",
+      "category": "Медіа й дизайн",
+      "description": "Описує композицію музичного ансамблю й контрастну техніку малюнка.",
+      "example": "Використай для оригінальної ілюстрації музикантів.",
+      "translation": "Малюнок вугіллям джазового тріо, яке грає в задимленому клубі, горизонтальний формат 4:3, на теплому молочно-білому фактурному папері для малювання. Ліворуч піаніст у темному піджаку сидить на лаві біля рояля з піднятою кришкою, схилившись над клавішами. У центрі контрабасист стоїть зі своїм контрабасом, перебираючи струни, освітлений згори єдиним підвісним світильником із темним абажуром, який відкидає м’який конус світла. Праворуч барабанщик сидить за невеликою ударною установкою з бас-барабаном, малим барабаном, томами й двома тарілками на стійках, палички в русі. Густі клуби диму й серпанку заповнюють темне тло, розтерті й змішані боковою поверхнею вугілля. Вільні, жестові, швидко начеркані лінії, перехресне штрихування підлоги, глибокі чорні тони в контрасті із сяйним центром, видима зернистість паперу, атмосферний та інтимний пізньовечірній настрій. Обличчя в м’якій тіні без деталізованих рис, без тексту й логотипів."
+    },
+    {
+      "source": [
+        "Cute Elephant in a Sunny Jungle, 3D Cartoon Animation",
+        "alpeshhprajapati2323",
+        "A cute big gray elephant with huge ears and a small trunk standing happily in a beautiful green jungle, colorful trees and flowers, warm sunlight, friendly expression, 3D cartoon animation style, Pixar-like quality, cinematic lighting, vibrant colors, detailed, 16:9"
+      ],
+      "title": "Миле слоненя в сонячних джунглях — 3D-мультанімація",
+      "category": "Медіа й дизайн",
+      "description": "Описує яскраву дитячу мультсцену зі слоном.",
+      "example": "Використай для оригінальної дитячої ілюстрації.",
+      "translation": "Милий великий сірий слон із величезними вухами й маленьким хоботом щасливо стоїть у прекрасних зелених джунглях, барвисті дерева та квіти, тепле сонячне світло, дружній вираз, стиль 3D-мультанімації, якість на кшталт Pixar, кінематографічне освітлення, яскраві кольори, деталізованість, 16:9."
+    },
+    {
+      "source": [
+        "Paper Folk Story: Paper Cut-Out Storybook Character Template",
+        "f",
+        "Paper cut-out animation of a ${subject:little brown bear in a patchwork apron} ${simple_action:watering a tall sunflower}, full-body character, layered paper shapes, handmade paper texture, visible cut edges, soft shadows between layers, flat colorful paper tones, slightly imperfect handcrafted details, minimal paper-collage scenery, charming folk story aesthetic, gentle stop-motion feel, poetic children’s book atmosphere, clean white background"
+      ],
+      "title": "Паперова народна казка: шаблон персонажа з вирізаного паперу",
+      "category": "Медіа й дизайн",
+      "description": "Задає паперову колажну естетику та змінні персонажа й дії.",
+      "example": "Вкажи оригінального персонажа і просту дію.",
+      "translation": "Анімація з вирізаного паперу: ${subject:little brown bear in a patchwork apron} виконує дію ${simple_action:watering a tall sunflower}; персонаж на повний зріст, багатошарові паперові форми, фактура паперу ручної роботи, видимі краї вирізання, м’які тіні між шарами, плоскі барвисті паперові тони, ледь недосконалі деталі ручної роботи, мінімалістична декорація з паперового колажу, чарівна естетика народної казки, відчуття ніжної покадрової анімації, поетична атмосфера дитячої книжки, чисте біле тло."
+    },
+    {
+      "source": [
+        "Painterly Impasto Rainy Kyoto Lantern Street at Dusk",
+        "f",
+        "A painterly impasto oil painting of a rainy stone-paved street in old Kyoto at dusk, tall portrait 3:4, with thick visible brushstrokes and a heavy textured paint surface. Dark wooden two-story machiya townhouses with lattice windows and tiled eaves line both sides of the street, with glowing red paper lanterns hanging along the eaves, larger and closer on the left, smaller and fading into the distance. The wet paving stones shine and reflect warm orange lantern light in long, broken streaks. A lone figure in a long dark coat, holding a red paper umbrella, walks away from the viewer up the middle of the street. At the far end, the silhouette of a tall five-story pagoda rises into the misty blue distance. Above, a deep blue cloudy evening sky with a faint warm glow near the horizon. Rich deep blues against warm orange and red, quiet, nostalgic, rainy mood. No text, no lettering, no logos."
+      ],
+      "title": "Пастозний живопис: дощова вулиця Кіото з ліхтарями",
+      "category": "Медіа й дизайн",
+      "description": "Описує фактурний олійний живопис зі старовинною архітектурою.",
+      "example": "Використай як концепцію атмосферного пейзажу.",
+      "translation": "Живописна олійна картина в техніці імпасто із дощовою брукованою вулицею старого Кіото в сутінках, високий вертикальний формат 3:4, густі видимі мазки й товста фактурна поверхня фарби. Темні дерев’яні двоповерхові міські будинки матія з ґратчастими вікнами й черепичними карнизами стоять обабіч вулиці; уздовж карнизів висять сяйні червоні паперові ліхтарі, більші й ближчі ліворуч, менші й такі, що згасають удалині. Мокра бруківка блищить і відбиває тепле помаранчеве світло ліхтарів довгими переривчастими смугами. Самотня постать у довгому темному пальті з червоною паперовою парасолькою йде від глядача серединою вулиці. У дальньому кінці силует високої п’ятиповерхової пагоди здіймається в туманній блакитній далечині. Угорі — глибоко-синє хмарне вечірнє небо зі слабким теплим сяйвом біля горизонту. Насичені глибокі сині кольори в контрасті з теплими помаранчевим і червоним, тихий ностальгічний дощовий настрій. Без тексту, написів і логотипів."
+    },
+    {
+      "source": [
+        "Alpine Lake Red Canoe at Autumn Sunrise (Image-to-Video Animation)",
+        "f",
+        "Start from the step 2 image \"Red Canoe at a Wooden Dock on a Misty Alpine Lake at Autumn Sunrise\" as the exact first frame, and animate it into a calm ${duration:6}-second cinematic shot. Keep the weathered wooden dock, the red canoe on the left of the dock, the dark green pines on the left shore, the golden larches on the right shore, the three snow-capped peaks, the colors, and the style exactly as in the image. The camera makes a slow, smooth drift forward and slightly down toward the canoe and the dock. Low mist slides softly across the water, the canoe stays tied to the end of the dock and rocks only very slightly, and the reflections of the peaks and trees ripple gently. The peaks stay lit pink and gold by the sunrise. Natural, realistic motion, no people, no cuts, no text. Soft sound of a still morning lake, gentle lapping water, and faint distant birdsong."
+      ],
+      "title": "Червоне каное на альпійському озері на осінньому світанку",
+      "category": "Медіа й дизайн",
+      "description": "Описує плавну анімацію на основі готового зображення озера.",
+      "example": "Додай власне зображення озера та задай тривалість кліпу.",
+      "translation": "Почни зі зображення кроку 2 «Red Canoe at a Wooden Dock on a Misty Alpine Lake at Autumn Sunrise» («Червоне каное біля дерев’яного причалу на туманному альпійському озері на осінньому світанку») як точного першого кадру й анімуй його в спокійний кінематографічний кадр тривалістю ${duration:6} секунд. Збережи зістарений дерев’яний причал, червоне каное ліворуч від причалу, темно-зелені сосни на лівому березі, золотисті модрини на правому березі, три засніжені вершини, кольори та стиль точно такими, як на зображенні. Камера повільно й плавно рухається вперед і трохи вниз до каное та причалу. Низький туман м’яко ковзає над водою, каное залишається прив’язаним до кінця причалу й ледь погойдується, а відблиски вершин і дерев ніжно коливаються. Вершини залишаються освітленими рожевим і золотим світлом світанку. Природний реалістичний рух, без людей, монтажних склейок і тексту. Тихе звучання спокійного ранкового озера, легкий плескіт води та слабкий далекий спів птахів."
+    },
+    {
+      "source": [
+        "Extreme Fisheye Space Girl: Blue Wolf-Cut Anime Poster with Barrel Distortion (Midjourney)",
+        "f",
+        "Digital animation style illustration. beautiful blue wolfcut hair girl, space planet background, alien spacecraft, funny moment, wide Extreme perspective effect, lens distortion, strong sense of depth, minimalist vibe, text \"${background_text:STARDUST}\" in the background, featuring strong circular barrel distortion. The edges of the frame bend drastically inward while the center bulges out, delivering an extreme 180-degree fisheye perspective, cinematic lighting, and deep shadows. --chaos 50 --ar 1:2 --raw --stylize 400 --hd"
+      ],
+      "title": "Космічна аніме-дівчина з синьою зачіскою wolf cut та ефектом риб’ячого ока",
+      "category": "Медіа й дизайн",
+      "description": "Задає екстремальне перспективне викривлення та параметри Midjourney.",
+      "example": "Вкажи напис на задньому плані як background_text.",
+      "translation": "Ілюстрація в стилі цифрової анімації. Вродлива дівчина із синім волоссям, підстриженим у стилі wolf cut, тло космічної планети, інопланетний космічний корабель, кумедний момент, широкий екстремальний ефект перспективи, викривлення об’єктива, сильне відчуття глибини, мінімалістичний настрій, текст «${background_text:STARDUST}» на тлі, виражене кругове бочкоподібне викривлення. Краї кадру різко вигинаються всередину, а центр випинається назовні, створюючи екстремальну перспективу риб’ячого ока на 180 градусів, кінематографічне освітлення й глибокі тіні. --chaos 50 --ar 1:2 --raw --stylize 400 --hd"
+    },
+    {
+      "source": [
+        "Photoreal Arctic Hare Curled Asleep in Powder Snow at Blue Hour",
+        "f",
+        "A photorealistic wildlife photograph of a pure white arctic hare curled asleep in deep powder snow at blue hour, wide landscape 16:9. The hare is tucked into a tight round ball in the lower-left third of the frame, long black-tipped ears folded back along its body, eyes closed, thick winter fur dusted with tiny snow crystals, breath not visible. Soft fresh powder surrounds it in smooth wind-shaped drifts, with a few delicate paw prints leading in from the left and stopping at the resting spot. Behind, a quiet snowy tundra rolls into soft blue dusk haze under a clear cold sky with a thin pink-lavender band on the far horizon. Shot low to the snow with a telephoto lens, shallow depth of field, sharp fur texture on the hare, creamy bokeh on the distant drifts, calm, cold, peaceful mood. No people, no text, no logos, no watermarks."
+      ],
+      "title": "Полярний заєць у пухкому снігу в блакитну годину",
+      "category": "Медіа й дизайн",
+      "description": "Описує природну зимову фотосцену зі сплячим зайцем.",
+      "example": "Використай для оригінальної ілюстрації тундри.",
+      "translation": "Фотореалістична фотографія дикої природи: чисто-білий полярний заєць, згорнувшись, спить у глибокому пухкому снігу в блакитну годину, широкий горизонтальний формат 16:9. Заєць згорнутий у щільну круглу кульку в нижній лівій третині кадру, довгі вуха з чорними кінчиками складені вздовж тіла, очі заплющені, густе зимове хутро припорошене крихітними кристалами снігу, дихання не видно. М’який свіжий пухкий сніг оточує його плавними кучугурами, сформованими вітром; кілька делікатних відбитків лап ведуть зліва й закінчуються біля місця відпочинку. Позаду тиха засніжена тундра переходить у м’який блакитний сутінковий серпанок під ясним холодним небом із тонкою рожево-лавандовою смугою на далекому горизонті. Знято низько над снігом за допомогою телеоб’єктива, мала глибина різкості, чітка текстура хутра зайця, кремове боке далеких кучугур, спокійний, холодний, мирний настрій. Без людей, тексту, логотипів і водяних знаків."
+    },
+    {
+      "source": [
+        "Japanese Woodblock Print of Mount Fuji Reflected in a Calm Lake at Dawn",
+        "f",
+        "A traditional Japanese ukiyo-e woodblock print of Mount Fuji reflected in a calm lake at dawn, tall portrait 3:4. Mount Fuji rises in the upper half as a simple snow-capped cone with crisp indigo and white slopes, its perfect mirror image filling the still lake below. A pale peach and gold dawn sky washes behind the peak, with a few flat layered clouds in soft pink. Along the near shore, a thin line of dark pine silhouettes and a small empty wooden fishing pier sit low in the foreground; one empty skiff floats near the pier. Flat color blocks, visible woodgrain texture, fine ink outlines, classic Edo-period print style, quiet and balanced composition. No people, no text, no signatures, no seals, no watermarks, no letters."
+      ],
+      "title": "Японська гравюра: відображення Фудзі в озері на світанку",
+      "category": "Медіа й дизайн",
+      "description": "Описує традиційну естетику історичного японського друку.",
+      "example": "Використай як бриф оригінальної ілюстрації.",
+      "translation": "Традиційна японська гравюра укійо-е на дереві із зображенням гори Фудзі, відбитої у спокійному озері на світанку, високий вертикальний формат 3:4. Фудзі здіймається у верхній половині простим засніженим конусом із чіткими індиговими та білими схилами, її ідеальне дзеркальне відображення заповнює нерухоме озеро внизу. Бліде персиково-золоте світанкове небо розливається за вершиною, з кількома плоскими шаруватими хмарами ніжно-рожевого кольору. Уздовж ближнього берега низько на передньому плані видно тонку лінію темних силуетів сосен і невеликий порожній дерев’яний рибальський причал; поблизу нього плаває один порожній човен. Плоскі кольорові ділянки, видима текстура деревини, тонкі чорнильні контури, класичний стиль гравюри періоду Едо, тиха, врівноважена композиція. Без людей, тексту, підписів, печаток, водяних знаків і літер."
+    },
+    {
+      "source": [
+        "Isometric Cutaway of a Busy Corner Coffee Roastery at Dawn",
+        "f",
+        "An isometric cutaway illustration of a busy corner coffee roastery at dawn, landscape 4:3. The two-story brick corner building is sliced open to show a ground-floor roasting room with a large drum roaster, burlap coffee sacks, a cooling tray of glossy brown beans, and a small packing counter, while upstairs a tiny tasting nook has a cupping table and shelves of sample jars. Warm early sunlight enters through tall corner windows; a bicycle leans outside by the door; steam rises from a cup on the counter. Soft clay-like 3D diorama style, neat tiny details, pastel morning palette with terracotta, cream, and sage, clean edges, lively but orderly mood. No readable text, no logos, no watermarks, no brand names on bags or signs."
+      ],
+      "title": "Ізометричний розріз кавової обсмажувальні на світанку",
+      "category": "Медіа й дизайн",
+      "description": "Описує деталізовану діораму різних зон кавового підприємства.",
+      "example": "Використай для концепції мініатюрної будівлі.",
+      "translation": "Ізометрична ілюстрація в розрізі жвавої кутової кавової обсмажувальні на світанку, горизонтальний формат 4:3. Двоповерхову цегляну кутову будівлю розрізано, щоб показати приміщення обсмажування на першому поверсі з великим барабанним ростером, мішками кави з мішковини, лотком для охолодження блискучих коричневих зерен і невеликим пакувальним столом, а на верхньому поверсі — крихітний дегустаційний куточок зі столом для капінгу та полицями баночок із зразками. Тепле ранкове сонячне світло проникає через високі кутові вікна; зовні біля дверей стоїть велосипед; від чашки на прилавку піднімається пара. М’який глиноподібний стиль тривимірної діорами, акуратні дрібні деталі, пастельна ранкова палітра з теракотовим, кремовим і шавлієвим кольорами, чисті краї, жвавий, але впорядкований настрій. Без читабельного тексту, логотипів, водяних знаків і назв брендів на мішках чи вивісках."
+    },
+    {
+      "source": [
+        "Colorful Hot Air Balloons Rising Over Cappadocia Fairy Chimneys at Sunrise",
+        "f",
+        "Dozens of colorful hot-air balloons rising over Cappadocia fairy chimneys and rock pinnacles at golden sunrise, with soft valley mist and warm side light, wide landscape 16:9. The warm sandstone fairy chimneys and eroded pinnacles fill the mid-ground across the frame; soft mist pools in the valley gaps between them. Many striped and solid-colored balloons float at staggered heights — some just clearing the rock tops, others higher as smaller shapes in the pale gold-to-blue sky. Warm sunrise light comes from the right, lighting the stone faces and catching the balloon envelopes; long soft shadows fall to the left. Photoreal travel landscape photography, calm, airy, wonder-filled morning mood. No people, no crowds, no text, no logos, no watermarks."
+      ],
+      "title": "Різнокольорові повітряні кулі над скелями Каппадокії на світанку",
+      "category": "Медіа й дизайн",
+      "description": "Описує туристичний пейзаж із кульками та теплим світлом.",
+      "example": "Використай для оригінальної ілюстрації Каппадокії.",
+      "translation": "Десятки різнокольорових повітряних куль здіймаються над казковими димарями й скелястими шпилями Каппадокії на золотому світанку, з м’яким туманом долини й теплим боковим світлом, широкий горизонтальний формат 16:9. Теплі пісковикові казкові димарі й еродовані шпилі заповнюють середній план по всьому кадру; м’який туман збирається у проміжках долини між ними. Багато смугастих і однотонних куль пливуть на різних висотах — деякі щойно піднялися над верхівками скель, інші вище, у вигляді менших форм у небі від блідо-золотого до блакитного. Тепле світанкове світло надходить справа, освітлюючи кам’яні поверхні та оболонки куль; довгі м’які тіні падають ліворуч. Фотореалістична туристична пейзажна фотографія, спокійний, повітряний, сповнений дива ранковий настрій. Без людей, натовпів, тексту, логотипів і водяних знаків."
+    },
+    {
+      "source": [
+        "Cappadocia Hot Air Balloons at Sunrise (Image-to-Video Animation)",
+        "f",
+        "Start from the step 2 image \"Colorful Hot Air Balloons Rising Over Cappadocia Fairy Chimneys at Sunrise\" as the exact first frame, and animate it into a calm ${duration:6}-second cinematic shot. Keep the fairy chimneys, rock pinnacles, balloon colors and layout, valley mist, warm right-side sunrise light, and style exactly as in the image. The camera makes a slow, smooth forward drift with a slight upward tilt, as if rising gently with the scene. The balloons rise slowly at slightly different speeds, the mist slides softly through the valley gaps, and near rocks show a soft parallax against the farther balloons. Natural, realistic motion, no people, no crowds, no cuts, no text, no logos. Soft morning ambience, distant quiet air, faint breeze."
+      ],
+      "title": "Каппадокія: анімація повітряних куль на світанку",
+      "category": "Медіа й дизайн",
+      "description": "Задає плавний рух камери, куль і туману за вихідним кадром.",
+      "example": "Додай власне зображення Каппадокії та вкажи duration.",
+      "translation": "Почни зі зображення кроку 2 «Colorful Hot Air Balloons Rising Over Cappadocia Fairy Chimneys at Sunrise» («Різнокольорові повітряні кулі над казковими димарями Каппадокії на світанку») як точного першого кадру й анімуй його в спокійний кінематографічний кадр тривалістю ${duration:6} секунд. Збережи казкові димарі, скелясті шпилі, кольори та розташування куль, туман долини, тепле світанкове світло справа й стиль точно такими, як на зображенні. Камера повільно й плавно пропливає вперед із легким нахилом догори, ніби м’яко піднімається разом зі сценою. Кулі повільно піднімаються з дещо різними швидкостями, туман м’яко ковзає крізь проміжки долини, а ближні скелі демонструють легкий паралакс відносно дальніх куль. Природний реалістичний рух, без людей, натовпів, монтажних склейок, тексту й логотипів. Тиха ранкова атмосфера, далеке тихе повітря, слабкий вітерець."
+    },
+    {
+      "source": [
+        "Juicestain’s art breakthrough",
+        "justinle222003",
+        "I am looking to publicize my art as an artwork through media’s like instagram and TikTok to start monetizing my art. I have have some original pieces and stickers but plan on advancing to prints in the near future. My art stems from pokemon fanart. What steps do I need to follow to successfully gain traction on social media platforms and creating an online shop"
+      ],
+      "title": "Творчий прорив Juicestain",
+      "category": "Бізнес",
+      "description": "Допомагає планувати просування мистецтва й відкриття онлайн-магазину.",
+      "example": "Опиши власні оригінальні роботи та цільову аудиторію.",
+      "translation": "Хочу популяризувати своє мистецтво як художні твори через такі медіа, як Instagram і TikTok, щоб почати заробляти на своїй творчості. У мене є кілька оригінальних робіт і наліпок, але найближчим часом планую перейти до друкованих репродукцій. Моє мистецтво походить із фанарту Pokémon. Яких кроків мені слід дотримуватися, щоб успішно привернути увагу на платформах соціальних мереж і створити онлайн-магазин?"
+    },
+    {
+      "source": [
+        "Rainy Neon Alley Wait: Low-Angle No-Face Figure Under a Clear Umbrella",
+        "f",
+        "Rainy alley, one neon kanji sign half-out, female Japanese figure wearing cropped jacket tank top, pleated mini-skirt, patent high-heeled over-the-knee boots, under a clear umbrella that catches magenta light. Camera low. No face shown. Mood: waiting for a reply that isn't coming. Soft grain, no film logo.\n\nOptional prefix for extra punch: Cel Shaded Art,"
+      ],
+      "title": "Очікування під прозорою парасолькою в дощовому неоновому провулку",
+      "category": "Медіа й дизайн",
+      "description": "Описує низький ракурс і настрій очікування без показу обличчя.",
+      "example": "Використай як бриф художньої сцени з дорослою персонажкою.",
+      "translation": "Дощовий провулок, одна неонова вивіска з кандзі наполовину згасла, японська жіноча постать в укороченій куртці, майці, плісированій мініспідниці й лакованих чоботях вище коліна на високих підборах, під прозорою парасолькою, яка вловлює пурпурове світло. Камера низько. Обличчя не видно. Настрій: очікування відповіді, яка так і не надійде. М’яка зернистість, без логотипу фільму.\n\nНеобов’язковий префікс для сильнішого ефекту: Cel Shaded Art (сел-шейдинг),"
+    },
+    {
+      "source": [
+        "Diwali wish",
+        "punutruchisingh",
+        "Please create a Diwali poster for me that includes a greeting message—one with a unique, thought-provoking concept that compels people to reflect. The message should be truly one-of-a-kind, something not found anywhere else on the internet. It should bring joy to those who read it and prompt them to silently appreciate the sentiment. Also, please include my name at the bottom of the poster."
+      ],
+      "title": "Унікальне привітання до Дівалі",
+      "category": "Творчість",
+      "description": "Просить оригінальну святкову афішу з проникливим привітанням.",
+      "example": "Укажи своє ім’я для підпису.",
+      "translation": "Будь ласка, створи для мене плакат до Дівалі з привітанням — з унікальною ідеєю, яка спонукає людей замислитися. Послання має бути справді неповторним, таким, якого немає більше ніде в інтернеті. Воно має дарувати радість тим, хто його читає, і спонукати їх мовчки оцінити висловлене почуття. Також, будь ласка, зазнач моє ім’я внизу плаката."
+    },
+    {
+      "source": [
+        "Aubusson-Style Tapestry of a White Unicorn in a Walled Medieval Rose Garden",
+        "f",
+        "A tall vertical Aubusson-style medieval tapestry of a white unicorn lying down in the center of a walled rose garden, portrait 3:4. The unicorn rests on a millefleurs meadow of tiny red, blue, pink, and white flowers, with a creamy flowing mane and tail, a slender spiral horn, and a red collar with a small gold bell, facing slightly left. On the LEFT a stylized pomegranate tree bears several ripe red fruits. On the RIGHT a rose-covered stone wall has an arched wooden door that is closed, not wide open, with climbing pink and crimson roses over the arch. Woven tapestry texture with slightly faded vegetable-dye reds, blues, and moss greens, and an ornate floral border on all four sides. No readable text, no people, no logos, no watermarks."
+      ],
+      "title": "Гобелен в стилі Обюссон: білий єдиноріг у середньовічному трояндовому саду",
+      "category": "Медіа й дизайн",
+      "description": "Описує традиційну ткану композицію з квітковою рамкою.",
+      "example": "Використай для оригінальної декоративної ілюстрації.",
+      "translation": "Високий вертикальний середньовічний гобелен у стилі Обюссон із білим єдинорогом, який лежить у центрі обгородженого мурами трояндового саду, вертикальний формат 3:4. Єдиноріг спочиває на лузі мільфлер із дрібних червоних, блакитних, рожевих та білих квітів, із кремовими хвилястими гривою й хвостом, тонким спіральним рогом та червоним нашийником із маленьким золотим дзвіночком, повернувшись трохи ліворуч. ЛІВОРУЧ стилізоване гранатове дерево має кілька стиглих червоних плодів. ПРАВОРУЧ укрита трояндами кам’яна стіна має аркові дерев’яні двері, які зачинені, а не навстіж відчинені; над аркою плетуться рожеві та багряні троянди. Ткана фактура гобелена зі злегка вицвілими червоними, блакитними та мохово-зеленими кольорами рослинних барвників і вишуканою квітковою рамкою з усіх чотирьох боків. Без читабельного тексту, людей, логотипів і водяних знаків."
+    },
+    {
+      "source": [
+        "Cutaway Illustration of a Vintage Mobile Library Bus Under Autumn Trees at Dusk",
+        "f",
+        "A storybook cutaway illustration of a vintage cream-and-dark-green mobile library bus parked under autumn trees at dusk, landscape 4:3. The bus faces LEFT; the near side is cut away to reveal a cozy interior: toward the front, a green cushioned sofa with pillows and a plaid throw, a rounded window behind it, and a potted plant on the floor; toward the rear-right, a wooden desk with a green banker's lamp, stacks of books, and wooden shelves packed with colorful books; warm string lights run along the ceiling, with more potted and hanging plants. Outside, a huge autumn maple fills the upper left, wet pavement is covered in orange fallen leaves, and two glowing street lamps stand on the right under a purple-blue dusk sky. Inviting, detailed cutaway style. No readable book titles, no logos, no people, no watermarks."
+      ],
+      "title": "Вінтажний бібліобус у розрізі під осінніми деревами",
+      "category": "Медіа й дизайн",
+      "description": "Описує затишну книжкову діораму з освітленим інтер’єром.",
+      "example": "Використай для оригінальної ілюстрації дитячої книжки.",
+      "translation": "Казкова ілюстрація в розрізі вінтажного кремово-темно-зеленого мобільного бібліобуса, припаркованого під осінніми деревами в сутінках, горизонтальний формат 4:3. Автобус повернутий ЛІВОРУЧ; ближній бік зрізано, щоб показати затишний інтер’єр: ближче до передньої частини зелений диван із м’якою оббивкою, подушками й пледом у клітинку, округле вікно позаду нього та кімнатна рослина на підлозі; у задній правій частині дерев’яний стіл із зеленою банкірською лампою, стосами книжок і дерев’яними полицями, заповненими барвистими книжками; уздовж стелі тягнуться теплі гірлянди, є ще кімнатні й підвісні рослини. Зовні величезний осінній клен заповнює верхній лівий кут, мокрий тротуар вкритий помаранчевим опалим листям, праворуч під фіолетово-синім сутінковим небом стоять два сяйні вуличні ліхтарі. Привітний деталізований стиль розрізу. Без читабельних назв книжок, логотипів, людей і водяних знаків."
+    },
+    {
+      "source": [
+        "Linocut Print of a Crowded European Christmas Market at Night",
+        "f",
+        "A traditional black-and-cream linocut print of a crowded European Christmas market at night, tall portrait 3:4. A narrow cobblestone lane runs between wooden market stalls with peaked snow-covered roofs; a dense crowd in heavy winter coats and hats walks between the stalls. In the background a tall ornate Gothic cathedral spire rises into a solid black sky filled with falling cream snow dots. Three strings of round festival lights swoop across the upper third with soft white halos. Left stall shows jars and hanging ornaments; right stall sends a plume of steam from a tray of roasted chestnuts. High-contrast hand-carved hatching, block-print woodgrain feel, ink-black and cream paper only, lively winter-night mood. No readable shop names, no logos, no watermarks, no modern brand marks."
+      ],
+      "title": "Ліногравюра людного європейського різдвяного ярмарку вночі",
+      "category": "Медіа й дизайн",
+      "description": "Задає монохромний стиль друку та святкову композицію.",
+      "example": "Використай для оригінальної зимової ілюстрації.",
+      "translation": "Традиційна чорно-кремова ліногравюра людного європейського різдвяного ярмарку вночі, високий вертикальний формат 3:4. Вузька брукована вуличка пролягає між дерев’яними торговими ятками з гостроверхими засніженими дахами; густий натовп у важких зимових пальтах і шапках іде між ятками. На задньому плані високий вишуканий готичний шпиль собору піднімається в суцільно чорне небо, заповнене кремовими крапками падаючого снігу. Три гірлянди круглих святкових вогнів вигинаються у верхній третині з м’якими білими ореолами. У лівій ятці видно банки й підвісні прикраси; з правої ятки здіймається стовп пари від лотка зі смаженими каштанами. Висококонтрастне різьблене вручну штрихування, відчуття текстури деревини блокового друку, лише чорне чорнило й кремовий папір, жвавий зимовий нічний настрій. Без читабельних назв магазинів, логотипів, водяних знаків і сучасних знаків брендів."
+    },
+    {
+      "source": [
+        "Watercolor Cutaway of a Busy Harbor Fish Market at Dawn",
+        "f",
+        "A detailed watercolor cutaway of a busy open-air harbor fish market at dawn, landscape 4:3. A long stone pavilion with weathered Romanesque arches and a high timber-framed ceiling runs diagonally through the frame; the dark tiled floor is wet and reflective. Fishmongers in work shirts and aprons sort silver fish on crushed ice in wooden crates and along long tables; brass hanging scales dangle from the stone arches; empty crates stack nearby. Through the arches on the right, warm golden dawn light spreads over a calm harbor with docked fishing boats and a few seagulls in the pale sky. Soft watercolor washes, visible brush texture, cool blue-grey stone contrasted with warm sunrise gold, lively but orderly morning market mood. No readable signs, no logos, no watermarks, no brand names."
+      ],
+      "title": "Акварельний розріз жвавого рибного ринку в гавані на світанку",
+      "category": "Медіа й дизайн",
+      "description": "Описує ранковий ринок у старовинній кам’яній споруді.",
+      "example": "Використай як концепцію акварельної міської сцени.",
+      "translation": "Деталізований акварельний розріз жвавого рибного ринку просто неба в гавані на світанку, горизонтальний формат 4:3. Довгий кам’яний павільйон із вивітреними романськими арками й високою дерев’яною каркасною стелею проходить діагоналлю через кадр; темна плиткова підлога мокра й відбиває світло. Продавці риби в робочих сорочках і фартухах сортують сріблясту рибу на колотому льоду в дерев’яних ящиках і вздовж довгих столів; латунні підвісні ваги звисають із кам’яних арок; поруч складено порожні ящики. Крізь арки праворуч тепле золотисте світанкове світло розливається над спокійною гаванню з пришвартованими рибальськими човнами та кількома чайками в блідому небі. М’які акварельні заливки, видима фактура пензля, прохолодний синьо-сірий камінь у контрасті з теплим золотом світанку, жвавий, але впорядкований настрій ранкового ринку. Без читабельних вивісок, логотипів, водяних знаків і назв брендів."
+    },
+    {
+      "source": [
+        "Whitewashed Santorini Cliffside Village with Blue Domes at Golden Hour",
+        "f",
+        "High-angle wide view of a whitewashed Santorini cliffside village with blue domes at golden hour, wide landscape 16:9. Deep blue Aegean sea fills the LEFT side with a bright sun low on the horizon casting a gold glitter path across the water; a distant hazy caldera rim sits across the sea. Whitewashed cubic houses cascade down the RIGHT cliff on dark reddish-brown volcanic rock. TWO prominent bright blue church domes stand out - one larger center-right with a white base and small windows, one slightly lower - catching soft warm sunset light on the white walls. Sparse terrace greenery in terracotta pots; a stone path curves into the village. Photoreal travel landscape photography, light golden haze, serene cinematic mood. No large crowds, no close faces, no text, no logos, no watermarks."
+      ],
+      "title": "Біле село Санторіні на скелі з блакитними куполами",
+      "category": "Медіа й дизайн",
+      "description": "Описує середземноморський пейзаж у золотій годині.",
+      "example": "Використай для оригінальної туристичної ілюстрації.",
+      "translation": "Широкий вид згори на біле село Санторіні на скелі з блакитними куполами в золоту годину, широкий горизонтальний формат 16:9. Глибоке синє Егейське море заповнює ЛІВИЙ бік, яскраве сонце низько над горизонтом відкидає золоту мерехтливу доріжку на воду; далекий туманний край кальдери видно по той бік моря. Побілені кубічні будинки каскадом спускаються ПРАВОЮ скелею по темній червонувато-коричневій вулканічній породі. ДВА виразні яскраво-блакитні церковні куполи виділяються — один більший у центрі праворуч із білою основою й невеликими вікнами, один трохи нижче — вловлюючи м’яке тепле світло заходу сонця на білих стінах. Рідка зелень терас у теракотових горщиках; кам’яна доріжка вигинається вглиб села. Фотореалістична туристична пейзажна фотографія, легкий золотистий серпанок, спокійний кінематографічний настрій. Без великих натовпів, облич крупним планом, тексту, логотипів і водяних знаків."
+    },
+    {
+      "source": [
+        "Santorini Caldera Blue-Dome Village at Golden Hour (Image-to-Video Animation)",
+        "f",
+        "Start from the previous step image \"Whitewashed Santorini Cliffside Village with Blue Domes at Golden Hour\" as the exact first frame, and animate it into a calm ${duration:6}-second cinematic shot. Keep the sea on the left with the sun and gold path, the whitewashed village on the right, the two blue domes (larger center-right, one slightly lower), volcanic cliff rock, warm golden-hour light, haze, and style exactly as in the image. The camera makes a slow gentle push-in toward the larger blue dome. Subtle sun glitter shimmers on the sea; very light atmospheric haze drifts softly. Architecture stays locked. Natural, realistic motion, no large crowds, no close faces, no cuts, no text, no logos. Soft evening ambience, distant quiet air."
+      ],
+      "title": "Анімація села з блакитними куполами на кальдері Санторіні",
+      "category": "Медіа й дизайн",
+      "description": "Задає повільний рух камери й відблиски сонця на морі.",
+      "example": "Додай власний вихідний кадр і задай тривалість анімації.",
+      "translation": "Почни зі зображення попереднього кроку «Whitewashed Santorini Cliffside Village with Blue Domes at Golden Hour» («Біле село Санторіні на скелі з блакитними куполами в золоту годину») як точного першого кадру й анімуй його в спокійний кінематографічний кадр тривалістю ${duration:6} секунд. Збережи море ліворуч із сонцем і золотою доріжкою, біле село праворуч, два блакитні куполи (більший у центрі праворуч, один трохи нижче), вулканічну скельну породу, тепле світло золотої години, серпанок і стиль точно такими, як на зображенні. Камера повільно й ніжно наближається до більшого блакитного купола. Делікатні сонячні відблиски мерехтять на морі; дуже легкий атмосферний серпанок м’яко рухається. Архітектура залишається нерухомою. Природний реалістичний рух, без великих натовпів, облич крупним планом, монтажних склейок, тексту й логотипів. Тиха вечірня атмосфера, далеке спокійне повітря."
+    },
+    {
+      "source": [
+        "Exploded-View Product Assembly Animation: Minimal Glowing Poster to Crash-Zoom Layer Build (Image-to-Video Workflow)",
+        "f",
+        "Step 1 — Image (Nano Banana 2.1): generate the product poster\n\nAn epic minimalist poster for a walkman product called Explo, all in matte white style colors, thin font, the product has a slight neon glow around it, dark blank background.\n\nStep 2 — Video (Gemini Omni 1.2 Flash): use the Step 1 image as the reference\n\nUsing the attached reference photo, create a sequential layer style animation where each section of the product pieces together smoothly with an Exploded View. The camera crash zooms and moves to focus on each sequential element as it is added. The final shot reveals the full product.\n"
+      ],
+      "title": "Анімація складання виробу з рознесених деталей",
+      "category": "Медіа й дизайн",
+      "description": "Поєднує мінімалістичний постер із покроковою анімацією деталей виробу.",
+      "example": "Використай власний дизайн виробу та двоетапний сценарій.",
+      "translation": "Крок 1 — зображення (Nano Banana 2.1): згенеруй постер виробу\n\nЕпічний мінімалістичний постер для виробу типу Walkman під назвою Explo, у матових білих кольорах, із тонким шрифтом; виріб має легке неонове сяйво навколо, темне порожнє тло.\n\nКрок 2 — відео (Gemini Omni 1.2 Flash): використай зображення з кроку 1 як референс\n\nВикористовуючи прикріплене референсне фото, створи послідовну пошарову анімацію, де кожна секція виробу плавно складається з деталей у рознесеному вигляді (Exploded View). Камера різко наближається й рухається, щоб фокусуватися на кожному послідовному елементі в момент його додавання. Останній кадр показує цілий виріб.\n"
+    },
+    {
+      "source": [
+        "Cute Mouse and Cat Village House 3D Cartoon Scene",
+        "sakil9126",
+        "A beautiful small village house, cute little grey mouse Montu with big ears and pink nose standing outside, orange and white cat Sheru with green eyes nearby, green garden, sunny day, colorful flowers, 3D cartoon animation style, cinematic lighting, high detail, 16:9."
+      ],
+      "title": "Мила мишка й кіт біля сільського будинку",
+      "category": "Медіа й дизайн",
+      "description": "Описує сонячну тривимірну мультсцену з двома героями.",
+      "example": "Використай для оригінальної казкової сцени.",
+      "translation": "Гарний маленький сільський будинок, мила маленька сіра мишка Montu з великими вухами й рожевим носом стоїть надворі, поруч помаранчево-білий кіт Sheru із зеленими очима, зелений сад, сонячний день, барвисті квіти, стиль тривимірної мультанімації, кінематографічне освітлення, висока деталізація, 16:9."
+    },
+    {
+      "source": [
+        "10-Second 3D Cartoon Story Generator",
+        "dinna3947",
+        "Create an original and captivating 10-second 3D cartoon story with a surprising beginning, exciting action, and a heartwarming or unexpected ending. Use cute characters, expressive emotions, and creative visual storytelling. Keep the story short, clear, and easy to turn into an animated video. Write only the story events in chronological order. Do not generate images or image prompts."
+      ],
+      "title": "Генератор 10-секундних тривимірних мультісторій",
+      "category": "Творчість",
+      "description": "Просить короткі оригінальні історії з виразним завершенням.",
+      "example": "Попроси сюжет про двох друзів із несподіваною розв’язкою.",
+      "translation": "Створи оригінальну й захопливу 10-секундну тривимірну мультісторію з несподіваним початком, захопливою дією та зворушливим або неочікуваним завершенням. Використовуй милих персонажів, виразні емоції та творчу візуальну оповідь. Історія має бути короткою, зрозумілою та легкою для перетворення на анімаційне відео. Пиши лише події історії в хронологічному порядку. Не генеруй зображень чи промптів для зображень."
+    },
+    {
+      "source": [
+        "add or poster for well control training ",
+        "ahmeddcf1980",
+        "i want to make a poster for IADC wellsharp classroom/online telling about black friday and significant discoun"
+      ],
+      "title": "Рекламний плакат навчання IADC WellSharp",
+      "category": "Бізнес",
+      "description": "Формулює коротку ідею реклами навчального курсу.",
+      "example": "Додай підтверджену знижку, дати й контакти курсу.",
+      "translation": "Хочу створити плакат для аудиторного/онлайн-навчання IADC WellSharp, у якому повідомляється про Чорну п’ятницю та значну знижку."
+    },
+    {
+      "source": [
+        "Character Lock — Keep One AI Character Identical Across Every Shot of an AI Ad",
+        "HafizAfaqnasir",
+        "Lock your AI character before the first clip. Fix the face, outfit, turnaround, locations and light in a character sheet. Then repeat those exact locks word for word in every shot prompt — never re-describe the character from scratch. Check every shot against the sheet before moving on. Proved with a finished 3-minute AI ad (25+ clips, one bear-dad character, no reshoots). Full method: https://hafiz-afaq-portfolio.vercel.app/services/character-lock/"
+      ],
+      "title": "Фіксація персонажа між кадрами ШІ-реклами",
+      "category": "Медіа й дизайн",
+      "description": "Описує прийом узгодження зовнішності, світла й вбрання персонажа.",
+      "example": "Створи картку власного персонажа перед генеруванням серії кліпів.",
+      "translation": "Зафіксуй свого ШІ-персонажа до першого кліпу. Закріпи обличчя, вбрання, вигляд із різних ракурсів, локації й освітлення на картці персонажа. Потім дослівно повторюй ці самі фіксовані характеристики в промпті кожного кадру — ніколи не описуй персонажа заново з нуля. Перевіряй кожен кадр за карткою, перш ніж рухатися далі. Метод підтверджено завершеною 3-хвилинною ШІ-рекламою (25+ кліпів, один персонаж — тато-ведмідь, без повторних зйомок). Повний метод: https://hafiz-afaq-portfolio.vercel.app/services/character-lock/"
+    },
+    {
+      "source": [
+        "Ebru Paper Marbling of Tulips and Hyacinths on a Swirled Indigo Ground",
+        "f",
+        "Traditional Turkish ebru paper marbling artwork: a bouquet of three red-and-white tulips, two purple hyacinths and a few slender green leaves floating on a swirled deep indigo and teal marbled ground, created entirely with the ebru technique of dropping ox-gall paints onto thickened water and shaping them with a stylus and horsehair brush. The tulip petals show the characteristic soft-edged, pulled-teardrop shapes of ebru flowers, with fine white veins dragged through the red; the hyacinths are built from clusters of tiny lilac dots; the background shows classic battal and gelgit combed patterns in indigo, teal, ochre and cream, with organic flowing lines and tiny paint speckles. Slightly irregular, hand-made look, matte paper texture visible, soft natural daylight, viewed straight on as a flat artwork filling the frame, portrait 3:4. No text, no signature, no frame, no people, no hands."
+      ],
+      "title": "Турецьке ебру: тюльпани й гіацинти на мармуровому тлі індиго",
+      "category": "Медіа й дизайн",
+      "description": "Описує оригінальний орнамент у традиційній техніці ебру.",
+      "example": "Використай для декоративної квіткової ілюстрації.",
+      "translation": "Традиційний турецький мармуровий малюнок ебру на папері: букет із трьох червоно-білих тюльпанів, двох фіолетових гіацинтів і кількох тонких зелених листків, що плавають на вихровому мармуровому тлі глибокого індиго й синьо-зеленого кольору, створений цілком у техніці ебру шляхом нанесення крапель фарб із бичачою жовчю на загущену воду та формування їх стилусом і пензлем із кінського волосу. Пелюстки тюльпанів мають характерні для ебру м’які краї й витягнуті краплеподібні форми, із тонкими білими прожилками, протягнутими крізь червоний колір; гіацинти сформовані зі скупчень крихітних бузкових крапок; тло має класичні візерунки battal і gelgit, сформовані гребінцем, у кольорах індиго, синьо-зеленому, охрі й кремовому, з природними плавними лініями та дрібними плямками фарби. Трохи нерівний вигляд ручної роботи, видима матова фактура паперу, м’яке природне денне світло, вид прямо спереду як плаский твір, що заповнює кадр, вертикальний формат 3:4. Без тексту, підпису, рамки, людей і рук."
+    },
+    {
+      "source": [
+        "Azulejo Blue-and-White Tile Mural of a Sardine Fishing Boat at Dawn",
+        "f",
+        "Hand-painted azulejo tile mural in traditional blue and white: a small wooden sardine fishing boat with a tall prow and a coiled net rows out of a harbor at dawn, two fishermen at the oars, seagulls overhead, whitewashed houses with tiled roofs and a church tower on the hill behind, and gentle rolling waves in the foreground. Painted in cobalt blue glaze on a white tin-glazed ceramic ground, composed across a visible grid of square tiles with thin grout lines, slight glaze pooling, tiny crazing cracks, hand-brushed line work and soft wash shading, framed by an ornate blue baroque scroll border with acanthus leaves. Glossy ceramic sheen with a soft reflected highlight, viewed straight on in even daylight as a wall mural, landscape 4:3. No text, no lettering, no signature, no modern objects."
+      ],
+      "title": "Синьо-біле панно азулежу: човен для лову сардин на світанку",
+      "category": "Медіа й дизайн",
+      "description": "Описує керамічне панно зі сценою гавані та бароковою рамкою.",
+      "example": "Використай як оригінальний декоративний ескіз.",
+      "translation": "Розписане вручну панно з плитки азулежу в традиційних синьому й білому кольорах: маленький дерев’яний човен для лову сардин із високим носом і згорнутою сіткою виходить із гавані на світанку, двоє рибалок на веслах, чайки над головою, позаду побілені будинки з черепичними дахами й церковна вежа на пагорбі, на передньому плані легкі хвилі. Намальовано кобальтово-синьою глазур’ю на білій керамічній основі з олов’яною глазур’ю, композиція розміщена на видимій сітці квадратних плиток із тонкими швами затирки, з легкими напливами глазурі, крихітними тріщинками, ручними лініями пензля й м’яким тонуванням розмивкою, обрамлена вишуканим синім бароковим орнаментом із завитками та листям аканта. Глянцевий керамічний блиск із м’яким відбитим відблиском, вид прямо спереду при рівномірному денному освітленні як настінне панно, горизонтальний формат 4:3. Без тексту, написів, підпису й сучасних предметів."
+    },
+    {
+      "source": [
+        "Speech and Logo Shape Design Template",
+        "mzbodi128",
+        "Create a template to create two great shape designs by inserting speech or a special logo"
+      ],
+      "title": "Шаблон форм для промови або логотипа",
+      "category": "Медіа й дизайн",
+      "description": "Просить шаблон для двох графічних композицій.",
+      "example": "Надай власний текст або логотип.",
+      "translation": "Створи шаблон для створення двох чудових дизайнів форм шляхом вставлення промови або спеціального логотипа."
+    },
+    {
+      "source": [
+        "A story of a boy who wants to become cricket player ",
+        "teotiaakash511",
+        "A boy's story about becoming a cricket player just like virat kohli "
+      ],
+      "title": "Історія хлопчика, який мріє стати крикетистом",
+      "category": "Творчість",
+      "description": "Формулює сюжет про спортивну мрію.",
+      "example": "Попроси оригінальну історію про тренування й наполегливість.",
+      "translation": "Історія хлопчика, який прагне стати гравцем у крикет, таким, як Вірат Колі."
+    },
+    {
+      "source": [
+        "Heinsberg' principle",
+        "ojeidaniel79",
+        "I want to create a video using Heinsebergs principle for Life principles"
+      ],
+      "title": "Принцип Гайзенберга як метафора життя",
+      "category": "Навчання",
+      "description": "Пропонує відео, що пов’язує фізичне поняття з життєвими принципами.",
+      "example": "Попроси чітко відокремити наукове пояснення від метафори.",
+      "translation": "Хочу створити відео, використовуючи принцип Гайзенберга для життєвих принципів."
+    },
+    {
+      "source": [
+        "Logo design ",
+        "abdkayyy",
+        "Best logo and appealing and creative for my shipping company where I purchase containers "
+      ],
+      "title": "Логотип компанії з морських перевезень",
+      "category": "Медіа й дизайн",
+      "description": "Просить створити привабливий логотип для бізнесу з контейнерами.",
+      "example": "Укажи назву власної компанії й бажані кольори.",
+      "translation": "Найкращий, привабливий і творчий логотип для моєї компанії з вантажоперевезень, у межах якої я купую контейнери."
+    },
+    {
+      "source": [
+        "design",
+        "kogneatguesthousegh",
+        "generate the best web design for match the website I'm building\n"
+      ],
+      "title": "Дизайн вебсайту",
+      "category": "Медіа й дизайн",
+      "description": "Формулює загальне побажання щодо дизайну існуючого проєкту.",
+      "example": "Опиши власний сайт, його аудиторію й наявний візуальний стиль.",
+      "translation": "Згенеруй найкращий вебдизайн, який відповідатиме сайту, що я створюю.\n"
+    },
+    {
+      "source": [
+        "Pay on delivery",
+        "sengashiku",
+        "as a product manager in help me do market reearch on pay on delivey apps in africa\n\n"
+      ],
+      "title": "Дослідження застосунків оплати під час доставки",
+      "category": "Бізнес",
+      "description": "Просить дослідити ринок оплати при отриманні в Африці.",
+      "example": "Уточни країну та категорію товарів для дослідження.",
+      "translation": "Як менеджер продукту, допоможи мені провести дослідження ринку застосунків оплати під час доставки в Африці.\n\n"
+    },
+    {
+      "source": [
+        "Greater Flamingo Flock on a Golden-Hour Salt Lagoon",
+        "f",
+        "Photorealistic wildlife photograph of a flock of greater flamingos in a shallow salt lagoon at golden hour, landscape 16:9. About twenty flamingos stand and wade in a loose line across the middle of the frame in calm, ankle-deep water: pale pink bodies with deeper coral-pink wing coverts, long legs and curved black-tipped bills, several with heads lowered to feed. One flamingo in the center raises its wings, showing the coral and black flight feathers. The still water mirrors every bird in crisp reflections; behind them lie low pale shores and distant hazy hills under a warm apricot sky, with a soft sun glow at the upper left. Camera at water level, 400 mm telephoto at f/5.6, sharp on the flamingos with a soft background, natural colors, calm golden-hour stillness. No people, no boats, no text."
+      ],
+      "title": "Зграя рожевих фламінго в солоній лагуні в золоту годину",
+      "category": "Медіа й дизайн",
+      "description": "Описує атмосферний фотореалістичний кадр птахів на воді.",
+      "example": "Використай для оригінальної фотографічної ілюстрації.",
+      "translation": "Фотореалістична фотографія дикої природи: зграя рожевих фламінго на мілководній солоній лагуні в золоту годину, горизонтальний формат 16:9. Близько двадцяти фламінго стоять і бродять нещільним рядом посередині кадру у спокійній воді завглибшки до кісточок: блідо-рожеві тіла з насиченішим коралово-рожевим покривним пір’ям крил, довгі ноги й вигнуті дзьоби з чорними кінчиками, кілька птахів опустили голови для годування. Один фламінго в центрі піднімає крила, показуючи коралові та чорні махові пера. Нерухома вода дзеркально відбиває кожного птаха чіткими відображеннями; позаду — низькі бліді береги й далекі туманні пагорби під теплим абрикосовим небом, із м’яким сонячним сяйвом угорі ліворуч. Камера на рівні води, телеоб’єктив 400 мм при f/5.6, різкість на фламінго з м’яким тлом, природні кольори, спокійна нерухомість золотої години. Без людей, човнів і тексту."
+    },
+    {
+      "source": [
+        "AI Video generation ",
+        "seyijay26",
+        "A 10s AI video of a young Nigerian man having a conversation with his wife in the living room"
+      ],
+      "title": "10-секундне відео розмови подружжя",
+      "category": "Медіа й дизайн",
+      "description": "Просить коротку побутову сцену з двома персонажами.",
+      "example": "Опиши тему їхньої вигаданої розмови.",
+      "translation": "10-секундне ШІ-відео, у якому молодий нігерійський чоловік розмовляє зі своєю дружиною у вітальні."
+    },
+    {
+      "source": [
+        "Cute 3D Googly-Eyed Cartoon Portrait From Your Photo",
+        "f",
+        "Turn my photo into a cute 3D animated portrait. Preserve recognizable features and hairstyle. Add a big round head, huge googly eyes, tiny pupils, round glasses, a button nose and tiny “o” mouth. Slightly surprised expression. Oversized black turtleneck, soft matte 3D, sage-green background, chest-up, 3:4."
+      ],
+      "title": "Милий тривимірний мультпортрет із виряченими очима",
+      "category": "Медіа й дизайн",
+      "description": "Описує стилізований портрет із характерними рисами.",
+      "example": "Додай власну фотографію.",
+      "translation": "Перетвори моє фото на милий тривимірний анімований портрет. Збережи впізнавані риси й зачіску. Додай велику круглу голову, величезні вирячені очі, крихітні зіниці, круглі окуляри, носик-ґудзик і крихітний ротик у формі «о». Трохи здивований вираз. Чорна водолазка оверсайз, м’яке матове 3D, шавлієво-зелене тло, кадрування до грудей, 3:4."
+    },
+    {
+      "source": [
+        "Marry too early ",
+        "onahnonye902",
+        "There was this girl who married early people were making mocking of her "
+      ],
+      "title": "Історія про раннє одруження",
+      "category": "Творчість",
+      "description": "Містить коротку зав’язку соціальної історії.",
+      "example": "Попроси розвинути сюжет із повагою до персонажів.",
+      "translation": "Жила собі дівчина, яка рано вийшла заміж, і люди насміхалися з неї."
+    },
+    {
+      "source": [
+        "Man black. ",
+        "6milesf",
+        "Picture of a man holding the hands of a lady as well as carrying her heels, snapped hy the woman from the back"
+      ],
+      "title": "Чоловік із туфлями супутниці в руці",
+      "category": "Медіа й дизайн",
+      "description": "Описує романтичний побутовий кадр зі спини.",
+      "example": "Використай як бриф постановочної фотосцени.",
+      "translation": "Фотографія чоловіка, який тримає жінку за руку й водночас несе її туфлі на підборах, зроблена жінкою ззаду."
+    },
+    {
+      "source": [
+        "Online Income Strategist for Nigerian Students with Only a Smartphone",
+        "sultonolans",
+        "Act as an expert online income strategist. I'm a Nigerian student with only an Android smartphone, no laptop and little or no starting capital. Identify 10 realistic, lesser-known ways I can earn online. Prioritise opportunities with genuine demand, beginner-friendly entry requirements and international earning potential. Explain how to start each one, where to find clients, payment methods available in Nigeria, potential challenges and a 30-day action plan. No scams, unrealistic promises or paid courses."
+      ],
+      "title": "Стратег онлайн-заробітку для нігерійського студента зі смартфоном",
+      "category": "Бізнес",
+      "description": "Просить реалістичні ідеї онлайн-роботи без значного стартового капіталу.",
+      "example": "Уточни свої навички, час і доступні платіжні сервіси.",
+      "translation": "Дій як досвідчений стратег онлайн-заробітку. Я нігерійський студент, у мене є лише Android-смартфон, немає ноутбука, а стартовий капітал малий або відсутній. Визнач 10 реалістичних, менш відомих способів, якими я можу заробляти онлайн. Надавай пріоритет можливостям із реальним попитом, доступними для початківців вимогами до входу й міжнародним потенціалом заробітку. Поясни, як почати в кожному напрямі, де знайти клієнтів, які способи оплати доступні в Нігерії, потенційні труднощі та 30-денний план дій. Без шахрайства, нереалістичних обіцянок чи платних курсів."
+    },
+    {
+      "source": [
+        "how to become smart",
+        "abdulimran038",
+        "generate a unique video on how a person who was not initially smart to how the person can become smart. make this video 30 seconds long\n"
+      ],
+      "title": "Як стати розумнішим",
+      "category": "Навчання",
+      "description": "Просить коротке відео про розвиток здібностей через навчання.",
+      "example": "Попроси сюжет про формування звички до навчання.",
+      "translation": "Згенеруй унікальне відео про те, як людина, яка спочатку не була розумною, може стати розумною. Зроби це відео тривалістю 30 секунд.\n"
+    },
+    {
+      "source": [
+        "Single-Shot Speeder Chase Through a Cliffside Stone City Ending in a Waterfall Valley Reveal",
+        "f",
+        "Speeder chase across a cliff city (single continuous shot) From a monumental cliffside city carved into stone, the camera dives toward a tiny streak of light ripping along a narrow ledge-road. Lock-on: a speeder hugging the wall at insane speed. The camera slingshots ahead, whips back, then drops tight to the rear thrusters: heat haze, grit snapping off the ledge, warning lights flashing. A collapsing balcony rains debris; the rider snaps a last-inch swerve under a falling arch, then threads through hanging laundry lines and open windows in one fluid line. The camera darts through the same openings, staying glued to the motion. One final bend and sudden calm: the camera blasts outward into a reveal of the city opening onto a boundless waterfall-fed valley, mist turning into rainbow."
+      ],
+      "title": "Однокадрова погоня на спідері кам’яним містом на скелі",
+      "category": "Медіа й дизайн",
+      "description": "Описує фантастичне відео з безперервним рухом камери.",
+      "example": "Використай для оригінальної вигаданої кінематографічної сцени.",
+      "translation": "Погоня на спідері містом на скелі (один безперервний кадр). Від монументального міста, вирізьбленого в камені на схилі скелі, камера пірнає до крихітної смуги світла, що стрімко мчить вузькою дорогою на уступі. Захоплення цілі: спідер, який притискається до стіни на шалені́й швидкості. Камера різко виривається вперед, стрімко повертається назад, потім опускається впритул до задніх рушіїв: теплове марево, дрібне каміння злітає з уступу, блимають сигнальні вогні. Балкон, що обвалюється, засипає все уламками; водій в останню мить різко повертає під аркою, що падає, а потім в одному плавному русі прослизає крізь підвішені мотузки з білизною та відчинені вікна. Камера проноситься крізь ті самі отвори, невідривно слідуючи за рухом. Останній поворот і раптовий спокій: камера стрімко вилітає назовні, відкриваючи місто, що виходить до безмежної долини з водоспадами, де серпанок перетворюється на веселку."
+    },
+    {
+      "source": [
+        "Design a wellness resort ",
+        "arch240323010005ayush",
+        "I'm architecture student and I have a project of resort design in my design subject so this is my site and the north is upward side and the location is near Palampur Himachal Pradesh and no I have to design a resort in this site in which I hai to make a service room, reception, gazebo, open seating area 1 meditation hall, 4, 5 treatment room, 4 double cottages and 3 single cottages, 1 cafe and restaurant and \nalso design a good landscape, or garden"
+      ],
+      "title": "Концепція оздоровчого курорту",
+      "category": "Медіа й дизайн",
+      "description": "Містить перелік зон навчального архітектурного проєкту.",
+      "example": "Надай план ділянки, її обмеження й вимоги викладача.",
+      "translation": "Я студент архітектури, маю проєкт дизайну курорту з предмета проєктування. Це моя ділянка, північ угорі, місцезнаходження поблизу Палампура, Гімачал-Прадеш. Тепер мені потрібно спроєктувати на цій ділянці курорт, у якому я маю створити службове приміщення, рецепцію, альтанку, відкриту зону відпочинку, 1 зал для медитації, 4–5 процедурних кімнат, 4 двомісні котеджі та 3 одномісні котеджі, 1 кафе й ресторан, а також спроєктувати гарний ландшафт або сад."
+    },
+    {
+      "source": [
+        "Step-by-Step Assignment Helper with Screenshot Guidance",
+        "sandrachinwexx",
+        "finish this assignment. understand what the tutor wants me to do. visual step by step process of what to do. i prefer having claude. take screenshot of the task and circle where and what i should do next"
+      ],
+      "title": "Покроковий помічник із завданням та скриншотами",
+      "category": "Навчання",
+      "description": "Просить зрозуміти вимоги навчального завдання та пояснити наступні дії.",
+      "example": "Надай завдання й попроси навчальні покрокові підказки.",
+      "translation": "Заверши це завдання. Зрозумій, що викладач хоче, щоб я зробив. Покажи наочно покроковий процес, що робити. Я віддаю перевагу Claude. Зроби скриншот завдання й обведи, де й що мені потрібно зробити далі."
+    },
+    {
+      "source": [
+        "Screenshot-Guided GitHub Repo Edit Assistant",
+        "sandrachinwexx",
+        "take over my computer again. go to edge, i am currently on the github repo page. screenshot where i have to make these changes and what i have to change and insert. circle them and show me on the side. "
+      ],
+      "title": "Помічник із редагування репозиторію GitHub за скриншотами",
+      "category": "Технології",
+      "description": "Просить показати розташування потрібних змін у репозиторії.",
+      "example": "Відкрий власний репозиторій і надай перелік дозволених змін.",
+      "translation": "Знову візьми керування моїм комп’ютером. Перейди в Edge, зараз я перебуваю на сторінці репозиторію GitHub. Зроби скриншот того, де я маю внести ці зміни, що маю змінити й вставити. Обведи ці місця й покажи мені збоку."
+    },
+    {
+      "source": [
+        "CPA Program Marketing Campaign ",
+        "lewawi1234",
+        "to promote the upcoming Certified Public Accountant (CPA) program led by the Ethiopian Institute of Certified Public Accountants (ETiCPA)  "
+      ],
+      "title": "Маркетингова кампанія програми CPA",
+      "category": "Бізнес",
+      "description": "Формулює мету просування професійної навчальної програми.",
+      "example": "Надай підтверджені дати програми й опис цільової аудиторії.",
+      "translation": "Просувати майбутню програму Certified Public Accountant (CPA), яку проводить Ефіопський інститут сертифікованих публічних бухгалтерів (ETiCPA)."
+    },
+    {
+      "source": [
+        "10 seconds video",
+        "abdulimran038",
+        "A warm, playful 20-second indoor scene in a bright living room. A small boy, about 4 years old, in a yellow t-shirt, stands next to a smiling adult man with a smooth bald head who is sitting on a sofa. The boy looks up curiously, reaches out, and gently pats the man's bald head with both hands. He giggles and tilts his head in amazement. The man laughs warmly, leans his head down to let the boy touch it, and plays along with a funny surprised expression. The boy pats and rubs the head again, laughing louder. Natural soft daylight from a window, cozy home atmosphere, handheld camera feel, medium shot with a gentle push-in toward their faces, realistic skin tones, shallow depth of field, heartwarming and humorous mood, cinematic 4K."
+      ],
+      "title": "Тепла сімейна відеосцена",
+      "category": "Медіа й дизайн",
+      "description": "Описує короткий кумедний побутовий ролик.",
+      "example": "Використай для доброї вигаданої сімейної сцени.",
+      "translation": "Тепла, грайлива 20-секундна сцена в приміщенні світлої вітальні. Маленький хлопчик приблизно 4 років у жовтій футболці стоїть поруч з усміхненим дорослим чоловіком із гладкою лисою головою, який сидить на дивані. Хлопчик із цікавістю дивиться вгору, простягає руки й ніжно поплескує чоловіка по лисій голові обома руками. Він хихоче й нахиляє голову від подиву. Чоловік тепло сміється, нахиляє голову, щоб хлопчик міг до неї доторкнутися, і підігрує з кумедним здивованим виразом. Хлопчик знову поплескує й потирає голову, сміючись голосніше. Природне м’яке денне світло з вікна, затишна домашня атмосфера, відчуття ручної камери, середній план із ніжним наближенням до їхніх облич, реалістичні тони шкіри, мала глибина різкості, зворушливий і гумористичний настрій, кінематографічне 4K."
+    }
+  ]
+}
