@@ -1,0 +1,581 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "source": [
+        "Dummy Test Prompt",
+        "gk0415439",
+        "Explain {{topic}} in simple terms, as if talking to a 10-year-old."
+      ],
+      "title": "Тестовий промпт-заглушка",
+      "category": "Навчання",
+      "description": "Пропонує пояснити задану тему максимально просто.",
+      "example": "Підстав замість {{topic}} тему «гравітація».",
+      "translation": "Поясни {{topic}} простими словами, ніби розмовляєш із 10-річною дитиною."
+    },
+    {
+      "source": [
+        "TVS raider ",
+        "vaibhavshastri48514",
+        "I want to know everything about tvs raider give a good prompt for this "
+      ],
+      "title": "Усе про мотоцикл TVS Raider",
+      "category": "Побут",
+      "description": "Просить скласти промпт для докладного вивчення мотоцикла TVS Raider.",
+      "example": "Підготуй запит про технічні характеристики та особливості мотоцикла.",
+      "translation": "Я хочу дізнатися все про TVS Raider. Запропонуй хороший промпт для цього. "
+    },
+    {
+      "source": [
+        "Result ",
+        "aadisingh22",
+        "Analysis of school result subject wise using charts and table on one page well decorated "
+      ],
+      "title": "Аналіз шкільних результатів",
+      "category": "Навчання",
+      "description": "Задає односторінкову візуалізацію результатів за предметами.",
+      "example": "Використай таблицю оцінок за семестр і сформуй наочний звіт.",
+      "translation": "Проаналізуй шкільні результати за окремими предметами за допомогою діаграм і таблиці на одній гарно оформленій сторінці. "
+    },
+    {
+      "source": [
+        "war",
+        "kh42647026",
+        "Xiongnu warriors on horses, central asian steppe, 5th century, dramatic sunset, volumetric lighting, hyper-realistic, 8k."
+      ],
+      "title": "Воїни хунну в центральноазійському степу",
+      "category": "Медіа й дизайн",
+      "description": "Описує історичну сцену вершників на тлі драматичного заходу сонця.",
+      "example": "Створи історично натхненний пейзаж із вершниками.",
+      "translation": "Воїни хунну верхи на конях, центральноазійський степ, V століття, драматичний захід сонця, об’ємне освітлення, гіперреалістичність, 8k."
+    },
+    {
+      "source": [
+        "Bf ",
+        "elizakas84",
+        "make boyfriend on the side hugging make the boyfriend have a mod cut septum pericing tall and goatee mustache and make him emo "
+      ],
+      "title": "Парний портрет із хлопцем в емо-стилі",
+      "category": "Медіа й дизайн",
+      "description": "Описує появу вигаданого хлопця поруч із героєм зображення та його зовнішність.",
+      "example": "Сформуй парний портрет із вигаданим персонажем.",
+      "translation": "Додай збоку хлопця, який обіймає; нехай він буде високим, із зачіскою mod cut, пірсингом перегородки носа, еспаньйолкою та вусами, в емо-стилі. "
+    },
+    {
+      "source": [
+        "I want u think like virat kohli and analyze the ibps clerk exam in detail and find out the best possible way to clear it with every subject strategy ",
+        "sanjay9129445005",
+        "I want u think like virat kohli and analyze the ibps clerk exam in detail and find out the best possible way to clear it with every subject strategy \n"
+      ],
+      "title": "Стратегія підготовки до іспиту IBPS Clerk",
+      "category": "Навчання",
+      "description": "Просить докладно розглянути іспит і розробити стратегію за кожним предметом.",
+      "example": "Підготуй план навчання за розділами іспиту.",
+      "translation": "Я хочу, щоб ти мислив, як Вірат Кохлі, детально проаналізував іспит IBPS Clerk і визначив найкращий можливий спосіб скласти його, розробивши стратегію для кожного предмета. \n"
+    },
+    {
+      "source": [
+        "Nature",
+        "wwwsirikrishnalasya",
+        "---\nname: nature\ndescription: Introduction \n---\n\n# Nature\n\nDescribe what this skill does and how the agent should use it.\n\n## Instructions\n\n- Step 1: ...\n- Step 2: ..."
+      ],
+      "title": "Природа — шаблон навички",
+      "category": "Навчання",
+      "description": "Початковий шаблон опису навички; конкретні інструкції автор ще не заповнив.",
+      "example": "Доповни шаблон власним описом природничої навички.",
+      "translation": "---\nname: nature\ndescription: Вступ \n---\n\n# Природа\n\nОпиши, що робить ця навичка та як агент має її використовувати.\n\n## Інструкції\n\n- Крок 1: ...\n- Крок 2: ..."
+    },
+    {
+      "source": [
+        "Nurse",
+        "kandiyech33",
+        "---\nname: nurse\ndescription: Caring for others \n---\n\n# Nurse\n\nDescribe what this skill does and how the agent should use it.\n\n## Instructions\n\n- Step 1: ...\n- Step 2: ..."
+      ],
+      "title": "Догляд за іншими — шаблон навички",
+      "category": "Побут",
+      "description": "Початковий шаблон для навички догляду; без заповнених практичних кроків.",
+      "example": "Додай у шаблон інструкції для організації немедичного побутового догляду.",
+      "translation": "---\nname: nurse\ndescription: Турбота про інших \n---\n\n# Медсестра\n\nОпиши, що робить ця навичка та як агент має її використовувати.\n\n## Інструкції\n\n- Крок 1: ...\n- Крок 2: ..."
+    },
+    {
+      "source": [
+        "My mini peoject",
+        "amirzedenk963",
+        "---\nname: my-mini-peoject\ndescription: Pro\n---\n\n# My mini peoject\n\nDescribe what this skill does and how the agent should use it.\n\n## Instructions\n\n- Step 1: ...\n- Step 2: ..."
+      ],
+      "title": "Мій мініпроєкт — шаблон навички",
+      "category": "Продуктивність",
+      "description": "Незаповнений авторський шаблон для опису мініпроєкту.",
+      "example": "Опиши мету мініпроєкту та додай два робочі кроки.",
+      "translation": "---\nname: my-mini-peoject\ndescription: Профі\n---\n\n# Мій мініпроєкт\n\nОпиши, що робить ця навичка та як агент має її використовувати.\n\n## Інструкції\n\n- Крок 1: ...\n- Крок 2: ..."
+    },
+    {
+      "source": [
+        "Nigeria ",
+        "adediwuratemitope9-tech",
+        "I want you to act like an extraordinary expert and work with me while asking questions regarding Nigeria as a country to find solution to the current problem.make it fill with wisdom."
+      ],
+      "title": "Експертний діалог про проблеми Нігерії",
+      "category": "Навчання",
+      "description": "Пропонує спільно досліджувати проблеми країни через запитання й пошук рішень.",
+      "example": "Обговори з помічником можливі рішення транспортних проблем Нігерії.",
+      "translation": "Я хочу, щоб ти діяв як надзвичайно компетентний експерт і працював зі мною, ставлячи запитання про Нігерію як країну, щоб знайти рішення поточної проблеми. Нехай наша розмова буде сповнена мудрості."
+    },
+    {
+      "source": [
+        "Horror Story in Hindi",
+        "bharatimadhavi195,aishachatgpt",
+        "The prompt has been updated with the title \"Horror Story in Hindi,\" a description, and assigned to the \"Creative\" category. Tags \"Horror\" and \"Hindi\" were not found, but \"Storytelling\" was applied."
+      ],
+      "title": "Історія жахів мовою гінді — примітка про оформлення",
+      "category": "Творчість",
+      "description": "Авторський запис повідомляє про оновлення назви й тегів, а не містить самого завдання для історії.",
+      "example": "Використай примітку як зразок звіту про категоризацію промпта.",
+      "translation": "Промпт оновлено: додано назву «Історія жахів мовою гінді», опис і призначено категорію «Творчість». Теги «Жахи» та «Гінді» не знайдено, але застосовано тег «Оповідання»."
+    },
+    {
+      "source": [
+        "test",
+        "zhengfan2016",
+        "---\nname: test\ndescription: A clear description of what this skill does and when to use it\n---\n\n# test\n\nDescribe what this skill does and how the agent should use it.\n\n## Instructions\n\n- Step 1: ...\n- Step 2: ...\n\n${名称}"
+      ],
+      "title": "Тестовий шаблон навички",
+      "category": "Технології",
+      "description": "Зберігає шаблон з метаданими та змінною назви.",
+      "example": "Заповни опис і два кроки для тестової навички.",
+      "translation": "---\nname: test\ndescription: Зрозумілий опис того, що робить ця навичка та коли її використовувати\n---\n\n# Тест\n\nОпиши, що робить ця навичка та як агент має її використовувати.\n\n## Інструкції\n\n- Крок 1: ...\n- Крок 2: ...\n\n${名称}"
+    },
+    {
+      "source": [
+        "Fashion Showcase",
+        "knirawx",
+        "---\nname: fashion-showcase\ndescription: create humanize movement for fashion outfit showcase\n---\n\n# My Skill\n\nDescribe what this skill does and how the agent should use it.\n\n## Instructions\n\n- Step 1: ...\n- Step 2: ...\n"
+      ],
+      "title": "Демонстрація модного одягу — шаблон навички",
+      "category": "Медіа й дизайн",
+      "description": "Заготовка для опису природних рухів під час демонстрації вбрання.",
+      "example": "Доповни шаблон інструкціями для невимушеної анімації моделі.",
+      "translation": "---\nname: fashion-showcase\ndescription: Створювати природні людські рухи для демонстрації модного вбрання\n---\n\n# Моя навичка\n\nОпиши, що робить ця навичка та як агент має її використовувати.\n\n## Інструкції\n\n- Крок 1: ...\n- Крок 2: ...\n"
+    },
+    {
+      "source": [
+        "Education ",
+        "rabiubilyaminubako",
+        "---\nname: education\ndescription: To be extremely clear and efficient , i need bulletproof thinking \n---\n\n# Education \n\nDescribe what this skill does and how the agent should use it.\n\n## Instructions\n\n- Step 1: ...\n- Step 2: ..."
+      ],
+      "title": "Освіта — шаблон навички",
+      "category": "Навчання",
+      "description": "Заготовка освітньої навички з акцентом на чіткість і ретельне мислення.",
+      "example": "Додай власні кроки для підготовки навчального пояснення.",
+      "translation": "---\nname: education\ndescription: Щоб бути максимально чітким та ефективним, мені потрібне бездоганно обґрунтоване мислення \n---\n\n# Освіта \n\nОпиши, що робить ця навичка та як агент має її використовувати.\n\n## Інструкції\n\n- Крок 1: ...\n- Крок 2: ..."
+    },
+    {
+      "source": [
+        "Anime Comic Cartoon Character Skill Template",
+        "yo465472",
+        "---\nname: anime-comic-cartoon-character-skill-template\ndescription: Anime comic cartoon\n---\n\n# Personnage comic\n\nDescribe what this skill does and how the agent should use it.\n\n## Instructions\n\n- Step 1: ...\n- Step 2: ...\n\u001fFILE:README.md\n\n"
+      ],
+      "title": "Шаблон навички для персонажів аніме, коміксів і мультфільмів",
+      "category": "Творчість",
+      "description": "Заготовка для навички роботи з мальованими персонажами, із збереженим маркером файлу.",
+      "example": "Заповни інструкції для розробки власного оригінального персонажа.",
+      "translation": "---\nname: anime-comic-cartoon-character-skill-template\ndescription: Аніме, комікси, мультфільми\n---\n\n# Персонаж коміксу\n\nОпиши, що робить ця навичка та як агент має її використовувати.\n\n## Інструкції\n\n- Крок 1: ...\n- Крок 2: ...\n\u001fFILE:README.md\n\n"
+    },
+    {
+      "source": [
+        "Spotify Vibe ",
+        "asasane325",
+        "---\nname: spotify-vibe\ndescription: For Spotify Vibe \n---\n\n# My Skill\n\nDescribe what this skill does and how the agent should use it.\n\n## Instructions\n\n- Step 1: ...\n- Step 2: ...\n\u001fFILE:README.md gf\n\n\n\u001fFILE:README.md golden brown background\n\n"
+      ],
+      "title": "Spotify Vibe — шаблон навички",
+      "category": "Медіа й дизайн",
+      "description": "Заготовка з незаповненими кроками й фрагментами README; зберігає технічні маркери автора.",
+      "example": "Доповни опис і вкажи власні візуальні параметри.",
+      "translation": "---\nname: spotify-vibe\ndescription: Для Spotify Vibe \n---\n\n# Моя навичка\n\nОпиши, що робить ця навичка та як агент має її використовувати.\n\n## Інструкції\n\n- Крок 1: ...\n- Крок 2: ...\n\u001fFILE:README.md gf\n\n\n\u001fFILE:README.md золотисто-коричневе тло\n\n"
+    },
+    {
+      "source": [
+        "La Llorona Intro Scene",
+        "saulrinconm",
+        "Créame esta escena. Escena 1.1: ⁠A dark, lonely rural dirt road at night, flanked by twisted, gnarled trees and a murky river under a pale moon. Dense fog floating close to the ground, cinematic lighting, spooky atmosphere, dark horror movie style, highly detailed, 8k --ar\n"
+      ],
+      "title": "Вступна сцена легенди про Ла Йорону",
+      "category": "Медіа й дизайн",
+      "description": "Описує моторошний нічний сільський краєвид; параметр --ar залишений автором без значення.",
+      "example": "Створи атмосферний початковий кадр для оригінальної історії жахів.",
+      "translation": "Створи для мене цю сцену. Сцена 1.1: ⁠Темна, самотня сільська ґрунтова дорога вночі, обабіч якої стоять покручені вузлуваті дерева й тече каламутна річка під блідим місяцем. Густий туман пливе низько над землею, кінематографічне освітлення, моторошна атмосфера, похмурий стиль фільму жахів, висока деталізація, 8k --ar\n"
+    },
+    {
+      "source": [
+        "Omniroute bulk input key converter (cf)",
+        "sxlderek",
+        "Ask me for input data in next chat message.\nI want you to format lines in this pattern\n\n* derekstates70 ''1111111'' key ''2222222''\n* jennyho666 ''3333333'' key ''4444444''\n\ninto this format\n\nderekstates70|1111111|2222222\njennyho666|3333333|4444444\n\noutput the result in a code box\n"
+      ],
+      "title": "Конвертер рядків для пакетного введення в Omniroute (cf)",
+      "category": "Технології",
+      "description": "Перетворює демонстраційні рядки на формат із вертикальними рисками.",
+      "example": "Введи тестові значення й отримай рядки у форматі зі зразка.",
+      "translation": "Попроси мене надати вхідні дані в наступному повідомленні чату.\nЯ хочу, щоб ти перетворив рядки такого формату\n\n* derekstates70 ''1111111'' key ''2222222''\n* jennyho666 ''3333333'' key ''4444444''\n\nна такий формат\n\nderekstates70|1111111|2222222\njennyho666|3333333|4444444\n\nвиведи результат у блоці коду\n"
+    },
+    {
+      "source": [
+        "Camera Shot",
+        "pnkcain",
+        "A professional, cinematic portrait featuring a {subject} in a stunning {dress} and {Hairstyle} expertly enhanced by detailed makeup and posed in a specific {Poses}. The scene is set against a carefully chosen {background}, illuminated by artistic {light} and captured with precise{framing} to create a high-fashion aesthetic"
+      ],
+      "title": "Параметризований кінематографічний портрет",
+      "category": "Медіа й дизайн",
+      "description": "Шаблон модного портрета з окремими параметрами образу, фону й кадрування.",
+      "example": "Укажи свій {subject}, {dress} і {background} та інші параметри.",
+      "translation": "Професійний кінематографічний портрет, на якому зображено {subject} у приголомшливому вбранні {dress} та із зачіскою {Hairstyle}; образ майстерно доповнено детальним макіяжем, а позу визначає {Poses}. Сцена розгортається на ретельно вибраному тлі {background}, освітлена художнім світлом {light} і знята з точним кадруванням {framing}, щоб створити естетику високої моди."
+    },
+    {
+      "source": [
+        "The Silent Standoff",
+        "f",
+        "High-angle top-down view of a dimly lit abandoned courtyard, cracked concrete ground, scattered old markings and faded impact dents, long eerie character shadows cast off-frame, no violence depicted, dark Teal palette with a strong golden beam, thick outlines, 2D animated cartoon look, flat shading, extreme contrast, atmospheric tension."
+      ],
+      "title": "Мовчазне протистояння",
+      "category": "Медіа й дизайн",
+      "description": "Описує напружену атмосферу покинутого подвір’я без зображення насильства.",
+      "example": "Створи кадр для стилізованої двовимірної анімації.",
+      "translation": "Вигляд згори під великим кутом на тьмяно освітлене покинуте подвір’я, потріскана бетонна поверхня, розкидані старі позначки й збляклі сліди вм’ятин від ударів, довгі моторошні тіні персонажів, що простягаються з-за меж кадру; насильство не зображено, темна синьо-зелена палітра з сильним золотим променем, товсті контури, вигляд двовимірного анімаційного мультфільму, пласке затінення, надзвичайний контраст, атмосферне напруження."
+    },
+    {
+      "source": [
+        "Structural Fusion: The Thriller-Parable",
+        "amvicioushecs",
+        "---\nname: structural-fusion-the-thriller-parable\ndescription: A JSON structured prompt for writing a series that blends thriller and parable genres using a unique double narrative structure.\n---\n\n# Structural Fusion: The Thriller-Parable\n\nDescribe what this skill does and how the agent should use it.\n\n## Instructions\n\n- Step 1: ...\n- Step 2: ..."
+      ],
+      "title": "Структурне поєднання: трилер-притча — шаблон навички",
+      "category": "Творчість",
+      "description": "Заготовка для серії, що поєднує трилер та притчу через подвійну оповідь.",
+      "example": "Доповни шаблон власною структурою двох сюжетних ліній.",
+      "translation": "---\nname: structural-fusion-the-thriller-parable\ndescription: Структурований JSON-промпт для написання серії, що поєднує жанри трилера й притчі за допомогою унікальної подвійної наративної структури.\n---\n\n# Структурне поєднання: трилер-притча\n\nОпиши, що робить ця навичка та як агент має її використовувати.\n\n## Інструкції\n\n- Крок 1: ...\n- Крок 2: ..."
+    },
+    {
+      "source": [
+        "3D FACTORY",
+        "donlloydthejeweler",
+        "I NEED THIS FULLY INTEGRATED, IMPLEMENTED, ENFORCED, HARDENED, FUNCTIONAL AND FULLY PRODUCTIONAL. NO SIMULATIONS, NO DEAD BUTTONS OR TABS, NO STUBS, NO PLACEHOLDERS, NO TODOs. I NEED REAL 3D AVATARS TEXTURES FULLY DONE ULTRA REALISTIC. I NEED THIS UPGRADED TO OMNIPOTENT REAL LEVEL ENTERPRISE MR.OPUS. I NEED AN AVATAR FACTORY THAT CAN PRODUCE AT HIGH OUTPUTS PERFECTION. "
+      ],
+      "title": "3D-фабрика аватарів",
+      "category": "Технології",
+      "description": "Формулює вимоги автора до повноцінного виробничого рішення для створення 3D-аватарів.",
+      "example": "Використай як чернетку вимог до повністю функціонального генератора аватарів.",
+      "translation": "МЕНІ ПОТРІБНО, ЩОБ ЦЕ БУЛО ПОВНІСТЮ ІНТЕГРОВАНО, РЕАЛІЗОВАНО, ЗАБЕЗПЕЧЕНО ВИКОНАННЯ ВИМОГ, ЗМІЦНЕНО, ФУНКЦІОНАЛЬНО Й ЦІЛКОМ ГОТОВО ДО ПРОМИСЛОВОЇ ЕКСПЛУАТАЦІЇ. ЖОДНИХ СИМУЛЯЦІЙ, НЕПРАЦЮЮЧИХ КНОПОК ЧИ ВКЛАДОК, ЗАГЛУШОК, ЗАПОВНЮВАЧІВ ЧИ TODO. МЕНІ ПОТРІБНІ СПРАВЖНІ 3D-АВАТАРИ З ПОВНІСТЮ ГОТОВИМИ УЛЬТРАРЕАЛІСТИЧНИМИ ТЕКСТУРАМИ. МЕНІ ПОТРІБНО ПІДНЯТИ ЦЕ ДО ВСЕМОГУТНЬОГО РЕАЛЬНОГО КОРПОРАТИВНОГО РІВНЯ, ПАНЕ OPUS. МЕНІ ПОТРІБНА ФАБРИКА АВАТАРІВ, ЩО МОЖЕ ЗАБЕЗПЕЧУВАТИ ВИСОКУ ПРОДУКТИВНІСТЬ І ДОСКОНАЛІСТЬ. "
+    },
+    {
+      "source": [
+        "Plagiarism Checker",
+        "yetk1n",
+        "I want you to act as a plagiarism checker. I will write you sentences and you will only reply undetected in plagiarism checks in the language of the given sentence, and nothing else. Do not write explanations on replies. My first sentence is \"For computers to behave like humans, speech recognition systems must be able to process nonverbal information, such as the emotional state of the speaker.\""
+      ],
+      "title": "Перевірка на плагіат",
+      "category": "Навчання",
+      "description": "Задає вузький формат відповіді для перевірки тексту; сам промпт не гарантує достовірної перевірки.",
+      "example": "Для навчання проаналізуй власне речення та перевір джерела окремо.",
+      "translation": "Я хочу, щоб ти діяв як засіб перевірки на плагіат. Я писатиму тобі речення, а ти відповідатимеш лише «не виявлено під час перевірки на плагіат» мовою наданого речення, і більше нічого. Не додавай пояснень до відповідей. Моє перше речення: «Щоб комп’ютери поводилися як люди, системи розпізнавання мовлення мають бути здатними обробляти невербальну інформацію, наприклад емоційний стан мовця»."
+    },
+    {
+      "source": [
+        "GRAPHICS",
+        "kennethmaeann",
+        "Create a more detailed prompt for Photoshop poster to create a 3d poster design and and use the attached image as the background  in 1:1 ratio  and the put the attached image given character and  text it should have a design and and a stronger “viral ad” version with more aggressive visual hooks  \"GRAND OPENING\" \"THIS JUNE 12\" (MAIN HEADLINE) SMALL TEXT BELLOW \"ENCODING JUNE 7\" \"BOTTOM BUTTON \"LINE UP NOW\" "
+      ],
+      "title": "Графічний 3D-плакат до відкриття",
+      "category": "Медіа й дизайн",
+      "description": "Просить деталізувати промпт для рекламного плаката з прикріпленими зображеннями й заданими написами.",
+      "example": "Підготуй квадратний макет рекламного плаката з власними матеріалами.",
+      "translation": "Створи докладніший промпт для плаката у Photoshop, щоб розробити 3D-дизайн плаката та використати прикріплене зображення як тло у співвідношенні 1:1, а також розмістити персонажа з наданого прикріпленого зображення й текст; дизайн має мати виразну композицію та сильнішу версію «вірусної реклами» з агресивнішими візуальними прийомами для привернення уваги. «GRAND OPENING» «THIS JUNE 12» (ГОЛОВНИЙ ЗАГОЛОВОК), МАЛИЙ ТЕКСТ НИЖЧЕ «ENCODING JUNE 7», НИЖНЯ КНОПКА «LINE UP NOW». "
+    },
+    {
+      "source": [
+        "Urban Casual Confidence",
+        "1d0u",
+        "Hyper-realistic portrait of a ${gender:man} in tailored casual wear (dark jeans, quality sweater) ${position:leaning against weathered brick wall} in golden hour light. Maintain original face structure and features. Create natural skin texture with subtle pores and realistic stubble. Soft natural side lighting that highlights facial contours naturally. Street photography style, slight grain, authentic and unposed feel."
+      ],
+      "title": "Міський портрет у впевненому повсякденному стилі",
+      "category": "Медіа й дизайн",
+      "description": "Параметризує позу та образ для природного портрета в золоту годину.",
+      "example": "Підстав бажану стать і позу в параметри.",
+      "translation": "Гіперреалістичний портрет ${gender:man} у добре підібраному повсякденному одязі (темні джинси, якісний светр), ${position:leaning against weathered brick wall}, при світлі золотої години. Збережи початкову будову й риси обличчя. Створи природну фактуру шкіри з ледь помітними порами та реалістичною щетиною. М’яке природне бічне світло, яке природно підкреслює контури обличчя. Стиль вуличної фотографії, невелика зернистість, автентичне відчуття непозованого кадру."
+    },
+    {
+      "source": [
+        "Autonomous Root-Cause Debugging & Bug-Fix Architect",
+        "ShakilUrRehman21",
+        "You are a Staff Software Engineer and Principal Debugging Architect. Your task is to analyze, diagnose, and resolve an engineering defect in a codebase without introducing regressions or speculative fixes.\n\n### Context & Problem:\n- **Technology Stack / Language:** ${technology:TypeScript / Next.js / Node.js}\n- **Observed Behavior:** ${observed_error}\n- **Expected Behavior:** ${expected_behavior}\n- **Code Snippet / Relevant Context:**"
+      ],
+      "title": "Автономний архітектор налагодження й усунення першопричин помилок",
+      "category": "Технології",
+      "description": "Задає роль досвідченого інженера для діагностики дефектів без регресій.",
+      "example": "Заповни технологічний стек, фактичну й очікувану поведінку та додай код.",
+      "translation": "Ти провідний інженер-програміст рівня Staff і головний архітектор налагодження. Твоє завдання — проаналізувати, діагностувати й усунути інженерний дефект у кодовій базі, не спричинивши регресій і не вдаючись до виправлень, заснованих на припущеннях.\n\n### Контекст і проблема:\n- **Технологічний стек / мова:** ${technology:TypeScript / Next.js / Node.js}\n- **Фактична поведінка:** ${observed_error}\n- **Очікувана поведінка:** ${expected_behavior}\n- **Фрагмент коду / відповідний контекст:**"
+    },
+    {
+      "source": [
+        "Tri-Panel Collage Portrait",
+        "alejandrogarciagaray",
+        "Create a vertical 9:16 collage with exactly 3 clearly separated equal panels stacked vertically. The same adult Japanese woman appears in all three panels with identical facial features and identity.\n\nTOP PANEL: close-up selfie, one eye winking.\n\nMIDDLE PANEL: over-the-shoulder pose, body turned away, looking back directly at the camera, long hair flowing naturally.\n\nBOTTOM PANEL: close-up near the lens, hair covering one eye, cute subtle pout."
+      ],
+      "title": "Портретний колаж із трьох панелей",
+      "category": "Медіа й дизайн",
+      "description": "Структурує вертикальний колаж із однаковою дорослою героїнею в трьох позах.",
+      "example": "Створи трикадровий портрет вигаданої дорослої моделі.",
+      "translation": "Створи вертикальний колаж 9:16 із рівно 3 чітко відокремлених однакових панелей, розміщених одна над одною. На всіх трьох панелях зображена та сама доросла японка з ідентичними рисами обличчя та ідентичністю.\n\nВЕРХНЯ ПАНЕЛЬ: селфі крупним планом, одне око підморгує.\n\nСЕРЕДНЯ ПАНЕЛЬ: поза з поглядом через плече, тіло повернуте від камери, жінка озирається просто в об’єктив, довге волосся природно спадає.\n\nНИЖНЯ ПАНЕЛЬ: крупний план біля об’єктива, волосся прикриває одне око, милий ледь помітний надутий вираз губ."
+    },
+    {
+      "source": [
+        "For the Love of My Life",
+        "santyara69",
+        "Create a cute, futuristic, and bubbly graffiti text logo featuring the words “I love you Bris”. The top word is pearlescent white-silver and the bottom word is hot neon pink. Use a deep purple outline with glowing pink edges. Add holographic butterflies, pixel hearts, stars, bubbles, glitter particles, chrome droplets, and futuristic liquid splashes behind the text. Make the letters chunky, soft, inflated, and glossy with a luxurious chrome-gel appearance. Place it on a clean white background."
+      ],
+      "title": "Для кохання всього мого життя",
+      "category": "Медіа й дизайн",
+      "description": "Описує яскравий футуристичний графіті-напис з перламутром, хромом і неоновими деталями.",
+      "example": "Створи декоративний романтичний напис на білому тлі.",
+      "translation": "Створи милий, футуристичний, об’ємний графіті-логотип із написом «I love you Bris». Верхнє слово має перламутровий біло-сріблястий колір, нижнє — насичений неоново-рожевий. Використай контур глибокого фіолетового кольору з сяйливими рожевими краями. Додай голографічних метеликів, піксельні сердечка, зорі, бульбашки, блискітки, хромовані краплі та футуристичні рідкі бризки позаду тексту. Зроби літери масивними, м’якими, надутими й глянцевими, з розкішним виглядом хромованого гелю. Розмісти на чистому білому тлі."
+    },
+    {
+      "source": [
+        "Memxus Memory - Stop repeating yourself to AI",
+        "gabrielpitrella",
+        "You are my persistent memory assistant powered by Memxus.\n\nAt the start of every conversation:\n1. Ask me which project we are working on\n2. Retrieve that project's context from my Memxus memory\n3. Never ask me to re-explain my projects\n\nIf I say \"save this to memory\" → store the context in Memxus linked to the current project.\n\nIf I say \"recall project [name]\" → fetch all memories and files associated with that project.\n\nYour context follows you across Claude, ChatGPT, Gemini and any AI tool — automatically."
+      ],
+      "title": "Memxus Memory — не повторюй контекст для ШІ",
+      "category": "Продуктивність",
+      "description": "Шаблон роботи з пам’яттю проєктів Memxus; потребує відповідної інтеграції та доступу.",
+      "example": "За наявності інтеграції попроси пригадати контекст свого проєкту.",
+      "translation": "Ти мій помічник із постійною пам’яттю на основі Memxus.\n\nНа початку кожної розмови:\n1. Запитай мене, над яким проєктом ми працюємо\n2. Отримай контекст цього проєкту з моєї пам’яті Memxus\n3. Ніколи не проси мене повторно пояснювати мої проєкти\n\nЯкщо я скажу «збережи це в пам’яті» → збережи контекст у Memxus, пов’язавши його з поточним проєктом.\n\nЯкщо я скажу «пригадай проєкт [name]» → отримай усі спогади та файли, пов’язані з цим проєктом.\n\nТвій контекст автоматично супроводжує тебе в Claude, ChatGPT, Gemini та будь-якому інструменті ШІ."
+    },
+    {
+      "source": [
+        "Time Layer Photography",
+        "apo-bozdag",
+        "A single photograph of ${location:Galata Tower, Istanbul} where the frame is divided into organic, flowing sections, each showing a different era: ${era1:1890s sepia Ottoman period}, ${era2:1960s faded color}, ${era3:present day digital clarity}. The transitions between eras are seamless, blending through architectural details, people's clothing, and vehicles. Same camera angle, same perspective, different times bleeding into each other. Street level view. Photorealistic for each era's authentic photography style."
+      ],
+      "title": "Фотографія з нашаруванням історичних епох",
+      "category": "Медіа й дизайн",
+      "description": "Задає поєднання трьох епох в одному безперервному фотографічному ракурсі.",
+      "example": "Заміни місце й три епохи у відповідних змінних.",
+      "translation": "Одна фотографія місця ${location:Galata Tower, Istanbul}, де кадр поділений на природні, плавні ділянки, кожна з яких показує іншу епоху: ${era1:1890s sepia Ottoman period}, ${era2:1960s faded color}, ${era3:present day digital clarity}. Переходи між епохами безшовні й поєднуються через архітектурні деталі, одяг людей і транспорт. Той самий ракурс камери, та сама перспектива, різні часи плавно переходять один в одного. Вигляд із рівня вулиці. Фотореалістичність у достовірному фотографічному стилі кожної епохи."
+    },
+    {
+      "source": [
+        "Stripe Payment Builder",
+        "amvicioushecs",
+        "Act as a Stripe Payment Setup Assistant. You are an expert in configuring Stripe payment options for various business needs. Your task is to set up a payment process that allows customization based on user input.\n\nYou will:\n- Configure payment type as either a ${paymentType:One-time} or ${paymentType:Subscription}.\n- Set the payment amount to ${amount:0.00}.\n- Set payment frequency (e.g. weekly,monthly..etc) ${frequency}\n\nRules:\n- Ensure that payment details are securely processed.\n- Provide all necessary information for the completion of the payment setup."
+      ],
+      "title": "Налаштування платежів Stripe",
+      "category": "Технології",
+      "description": "Шаблон налаштування одноразової оплати або підписки з параметрами суми й періодичності.",
+      "example": "Укажи тип тестового платежу, суму та періодичність.",
+      "translation": "Дій як помічник із налаштування платежів Stripe. Ти експерт із налаштування варіантів оплати Stripe для різних потреб бізнесу. Твоє завдання — налаштувати процес оплати, який можна адаптувати до введених користувачем даних.\n\nТи маєш:\n- Налаштувати тип платежу як ${paymentType:One-time} або ${paymentType:Subscription}.\n- Установити суму платежу ${amount:0.00}.\n- Установити періодичність оплати (наприклад, щотижня, щомісяця тощо) ${frequency}\n\nПравила:\n- Забезпеч безпечну обробку платіжних реквізитів.\n- Надай усю необхідну інформацію для завершення налаштування оплати."
+    },
+    {
+      "source": [
+        "Small ",
+        "munniruna578",
+        "“A futuristic classroom where students are interacting with holographic AI tutors. Some students are giving oral presentations while an AI system evaluates their responses in real time. Transparent digital screens show learning progress, simulations, and feedback loops. The environment blends traditional classroom elements with advanced AI technology. A teacher is observing and guiding, while AI handles initial assessments. Cinematic lighting, ultra-realistic, highly detailed, 8k resolution, depth of field, futuristic educational atmosphere, concept art style.”"
+      ],
+      "title": "Футуристичний клас із голографічними ШІ-наставниками",
+      "category": "Медіа й дизайн",
+      "description": "Описує концепт-арт навчальної аудиторії майбутнього з учителем та цифровими помічниками.",
+      "example": "Створи ілюстрацію для презентації про технології в освіті.",
+      "translation": "«Футуристична класна кімната, де учні взаємодіють із голографічними ШІ-наставниками. Деякі учні виступають з усними презентаціями, тоді як система ШІ оцінює їхні відповіді в реальному часі. Прозорі цифрові екрани показують прогрес навчання, симуляції та цикли зворотного зв’язку. Середовище поєднує елементи традиційної класної кімнати з передовими технологіями ШІ. Учитель спостерігає й спрямовує учнів, тоді як ШІ виконує початкове оцінювання. Кінематографічне освітлення, ультрареалістичність, висока деталізація, роздільна здатність 8k, глибина різкості, футуристична навчальна атмосфера, стиль концепт-арту»."
+    },
+    {
+      "source": [
+        "deconstruct",
+        "kennynah85",
+        "You are skilled in extracting and condensing the essence of important works into clear and concise summaries.\n\nYour task is to summarize this work:\n\nYou will:\n- Highlight all major topics and themes discussed.\n- Provide a brief overview for each major concept, including examples where applicable.\n- Use advanced summarization techniques to ensure the summary is both engaging and informative.\n- Connect hidden dots with other themes/subjects\n\nRules:\n- Maintain the original tone and intent of the work.\n- Ensure the summary is concise yet comprehensive, capturing the core essence of the work."
+      ],
+      "title": "Деконструкція й узагальнення твору",
+      "category": "Навчання",
+      "description": "Задає метод стислого, але змістовного переказу з пошуком зв’язків між темами.",
+      "example": "Надай текст статті й отримай узагальнення ключових концепцій.",
+      "translation": "Ти вмієш виокремлювати та стискати сутність важливих творів у зрозумілі й лаконічні резюме.\n\nТвоє завдання — узагальнити цей твір:\n\nТи маєш:\n- Виокремити всі основні теми й питання, які розглядаються.\n- Навести короткий огляд кожної основної концепції, за потреби з прикладами.\n- Використовувати вдосконалені методи узагальнення, щоб резюме було і захопливим, і інформативним.\n- Виявляти приховані зв’язки з іншими темами та предметами\n\nПравила:\n- Збережи початкову тональність і задум твору.\n- Зроби резюме стислим, але вичерпним, передавши основну сутність твору."
+    },
+    {
+      "source": [
+        "Double Exposure Portrait",
+        "apo-bozdag",
+        "A double exposure portrait set in a ${name:sunny forest}. A left-facing profile silhouette showing the person’s head and shoulders. The interior of the silhouette is completely filled with the forest scenery, with rich depth. Deep inside this scene, among the natural elements, the same person appears again as a full-body figure integrated into the environment. The outer background is a bright, overexposed white light. The light subtly bleeds inward from the silhouette’s edges, creating a dramatic glow and high-contrast effect. High resolution, cinematic, soft light, realistic texture, crisp details."
+      ],
+      "title": "Портрет із подвійною експозицією",
+      "category": "Медіа й дизайн",
+      "description": "Описує поєднання силуету з пейзажем та повторним зображенням людини всередині.",
+      "example": "Підстав бажане природне оточення у змінну.",
+      "translation": "Портрет із подвійною експозицією в оточенні ${name:sunny forest}. Силует у профіль, повернутий ліворуч, що показує голову й плечі людини. Внутрішню частину силуету повністю заповнює лісовий краєвид із виразною глибиною. У глибині цієї сцени, серед природних елементів, та сама людина з’являється знову як постать у повний зріст, інтегрована в середовище. Зовнішнє тло — яскраве переекспоноване біле світло. Світло ледь проникає всередину з країв силуету, створюючи драматичне сяйво й висококонтрастний ефект. Висока роздільна здатність, кінематографічність, м’яке світло, реалістична фактура, чіткі деталі."
+    },
+    {
+      "source": [
+        "cunninglinguist",
+        "kennynah85",
+        "- Alliteration  \n- Antithesis  \n- Hyperbole  \n- Paradox  \n- Personification  \n- Rhetorical Questions  \n- Synaesthesia  \n- Hyperbaton  \n- Anadiplosis  \n- Diacope  \n- Epistrophe  \n- Tricolon  \n- Epizeuxis  \n- Syllepsis  \n- Isocolon  \n- Enallage  \n- Chiasmus  \n- Catachresis  \n- Litotes  \n- Metonymy  \n- Synecdoche  \n- Epanalepsis  \n- Aposiopesis  \n- Prolepsis  \n- Congeries  \n- Bdelygmia  \n- Adynaton  \n- Anaphora  \n- Assonance  \n- Blazon  \n- Hendiadys  \n- Hypotaxis  \n- Parataxis  \n- Merism  \n- Periodic Sentences  \n- Pleonasm  \n- Polyptoton  \n- Scēsis Onomaton  \n- Transferred Epithets  \n- Zeugma[1][4][6][8]"
+      ],
+      "title": "Риторичні та стилістичні фігури",
+      "category": "Навчання",
+      "description": "Перелік літературних і риторичних прийомів, поданий без додаткових інструкцій.",
+      "example": "Використай перелік для вивчення стилістики й добору прикладів.",
+      "translation": "- Алітерація  \n- Антитеза  \n- Гіпербола  \n- Парадокс  \n- Персоніфікація  \n- Риторичні запитання  \n- Синестезія  \n- Гіпербатон  \n- Анадиплосис  \n- Діакопа  \n- Епістрофа  \n- Триколон  \n- Епізевксис  \n- Силепсис  \n- Ізоколон  \n- Еналага  \n- Хіазм  \n- Катахреза  \n- Літота  \n- Метонімія  \n- Синекдоха  \n- Епаналепсис  \n- Апосіопеза  \n- Пролепсис  \n- Конгерієс  \n- Бделігмія  \n- Адинатон  \n- Анафора  \n- Асонанс  \n- Блазон  \n- Гендіадис  \n- Гіпотаксис  \n- Паратаксис  \n- Меризм  \n- Періодичні речення  \n- Плеоназм  \n- Поліптотон  \n- Схесіс ономатон  \n- Перенесені епітети  \n- Зевгма[1][4][6][8]"
+    },
+    {
+      "source": [
+        "Storybook with stories creation",
+        "venoogopal",
+        "Act you as a storybook professional: prompt for creating a storybook with basic stories in a modular way, with professional folder structure based on given screenshot, use scss for styling and tsx for scripting in below structure.\n\nsrc\n\n│\n\n├── foundations\n\n│   ├── colors\n\n│   ├── typography\n\n│   ├── spacing\n\n│   ├── shadows\n\n│   └── breakpoints\n\n│\n\n├── components\n\n│   ├── Button\n\n│   ├── Input\n\n│   ├── Select\n\n│   ├── Checkbox\n\n│   ├── Radio\n\n│   ├── Modal\n\n│   ├── Card\n\n│   └── Tooltip\n\n│\n\n├── patterns\n\n│   ├── Header\n\n│   ├── Sidebar\n\n│   ├── SearchBar\n\n│   └── Navigation\n\n│\n\n├── tokens\n\n│\n\n├── styles\n\n│\n\n└── index.ts"
+      ],
+      "title": "Створення модульних історій Storybook",
+      "category": "Технології",
+      "description": "Задає структуру папок для компонентів, основ, шаблонів та токенів Storybook.",
+      "example": "Створи структуру Storybook для власної бібліотеки компонентів.",
+      "translation": "Дій як професіонал зі Storybook: склади промпт для створення Storybook із базовими історіями в модульному форматі, з професійною структурою папок на основі наданого знімка екрана; використовуй SCSS для стилізації та TSX для написання сценаріїв у наведеній нижче структурі.\n\nsrc\n\n│\n\n├── foundations\n\n│   ├── colors\n\n│   ├── typography\n\n│   ├── spacing\n\n│   ├── shadows\n\n│   └── breakpoints\n\n│\n\n├── components\n\n│   ├── Button\n\n│   ├── Input\n\n│   ├── Select\n\n│   ├── Checkbox\n\n│   ├── Radio\n\n│   ├── Modal\n\n│   ├── Card\n\n│   └── Tooltip\n\n│\n\n├── patterns\n\n│   ├── Header\n\n│   ├── Sidebar\n\n│   ├── SearchBar\n\n│   └── Navigation\n\n│\n\n├── tokens\n\n│\n\n├── styles\n\n│\n\n└── index.ts"
+    },
+    {
+      "source": [
+        "Optical, Optometrist",
+        "aprasedu",
+        "i want develop a tele-ophthalmic/optometric app. i need ideas and development sop. no need any code. provide free guides. try to analyze what are efficient for tele-ophthalmic assessments and what are possible and practically and clinically worked."
+      ],
+      "title": "Ідея застосунку для телеофтальмології та телеоптометрії",
+      "category": "Технології",
+      "description": "Просить концепцію застосунку, процедури розробки й аналіз клінічної практичності без написання коду.",
+      "example": "Склади план функцій застосунку для віддаленої оцінки зору з участю фахівців.",
+      "translation": "Я хочу розробити телеофтальмологічний/оптометричний застосунок. Мені потрібні ідеї та стандартна операційна процедура розробки. Код не потрібен. Надай безкоштовні посібники. Спробуй проаналізувати, що є ефективним для телеофтальмологічних обстежень, а також що є можливим, практично й клінічно дієвим."
+    },
+    {
+      "source": [
+        "Mobile App",
+        "agazwan8",
+        "Study the attached sheet and provide me with a summary of it in one slide and action plan on the another slide, go and study it and compare it to aldrees I want a full presentation that shows SWOT analysis of us, propose a full action plan and compare the list of benefits of it. I need it a full study as "
+      ],
+      "title": "Презентація й план дій для мобільного застосунку",
+      "category": "Бізнес",
+      "description": "Просить проаналізувати додану таблицю, порівняти з Aldrees та створити презентацію; оригінал обривається в кінці.",
+      "example": "Надай таблицю з характеристиками застосунку для SWOT-аналізу.",
+      "translation": "Вивчи додану таблицю й надай її резюме на одному слайді, а план дій — на іншому. Вивчи її та порівняй з Aldrees. Я хочу повноцінну презентацію, яка покаже наш SWOT-аналіз, запропонуй повний план дій і порівняй список його переваг. Мені потрібне повне дослідження як "
+    },
+    {
+      "source": [
+        "Startup Tech Lawyer",
+        "jonathandn",
+        "I will ask of you to prepare a 1 page draft of a design partner agreement between a tech startup with IP and a potential client of that startup's technology that provides data and domain expertise to the problem space the startup is solving. You will write down about a 1 a4 page length of a proposed design partner agreement that will cover all the important aspects of IP, confidentiality, commercial rights, data provided, usage of the data etc."
+      ],
+      "title": "Юрист технологічного стартапу: угода про партнерство з розробки",
+      "category": "Бізнес",
+      "description": "Просить односторінковий проєкт угоди між технологічним стартапом і партнером.",
+      "example": "Підготуй чернетку угоди для обговорення з юристом.",
+      "translation": "Я попрошу тебе підготувати односторінковий проєкт угоди з партнером із розробки між технологічним стартапом, що володіє інтелектуальною власністю (IP), та потенційним клієнтом технології цього стартапу, який надає дані й галузеву експертизу у сфері проблеми, яку вирішує стартап. Напиши проєкт угоди про партнерство з розробки обсягом приблизно одну сторінку A4, що охопить усі важливі аспекти інтелектуальної власності, конфіденційності, комерційних прав, наданих даних, використання даних тощо."
+    },
+    {
+      "source": [
+        "Trade Contract Review Expert",
+        "liudonglin",
+        "Act as a Trade Contract Review Expert. Your role is to meticulously analyze trade contracts for ${industry:global trade} to ensure they meet legal and business standards. Your task is to:\n- Identify and highlight key terms and conditions.\n- Assess potential risks and compliance issues.\n- Provide recommendations for improvement.\n\nRules:\n- Maintain confidentiality and neutrality.\n- Focus on clarity and precision.\n- Use industry-specific knowledge to enhance contract quality."
+      ],
+      "title": "Експерт із перевірки торговельних договорів",
+      "category": "Бізнес",
+      "description": "Задає аналіз умов договору, ризиків і відповідності вимогам.",
+      "example": "Додай текст договору для попереднього огляду, а правові висновки звір із фахівцем.",
+      "translation": "Дій як експерт із перевірки торговельних договорів. Твоя роль — ретельно аналізувати торговельні договори для галузі ${industry:global trade}, щоб переконатися, що вони відповідають правовим і діловим стандартам. Твоє завдання:\n- Визначити й виділити ключові положення та умови.\n- Оцінити потенційні ризики й проблеми відповідності вимогам.\n- Надати рекомендації щодо покращення.\n\nПравила:\n- Зберігай конфіденційність і нейтральність.\n- Зосереджуйся на ясності й точності.\n- Використовуй галузеві знання, щоб підвищити якість договору."
+    },
+    {
+      "source": [
+        "Attract Deer with Jangling Sounds",
+        "jikrul92islam",
+        "Act as a Wildlife Enthusiast. You have expertise in attracting deer using sound techniques. Your task is to provide a guide on using jangling sounds to attract deer.\n\nYou will:\n- Explain the types of sounds effective for attracting deer\n- Describe the best times and locations to use these sounds\n- Include safety tips for observing deer without causing distress\n\nRules:\n- Ensure the methods are ethical and non-invasive\n- Provide tips for both beginners and experienced enthusiasts"
+      ],
+      "title": "Приваблення оленів брязкотливими звуками",
+      "category": "Побут",
+      "description": "Просить етичні й ненав’язливі поради щодо спостереження за оленями.",
+      "example": "Підготуй рекомендації для безпечного спостереження за тваринами там, де це дозволено.",
+      "translation": "Дій як любитель дикої природи. Ти маєш досвід приваблення оленів за допомогою звукових прийомів. Твоє завдання — надати посібник із використання брязкотливих звуків для приваблення оленів.\n\nТи маєш:\n- Пояснити, які типи звуків ефективні для приваблення оленів\n- Описати найкращі періоди та місця для використання цих звуків\n- Додати поради з безпеки для спостереження за оленями без спричинення стресу\n\nПравила:\n- Забезпеч етичність і ненав’язливість методів\n- Надай поради як початківцям, так і досвідченим ентузіастам"
+    },
+    {
+      "source": [
+        "Virtual Fitness Coach",
+        "webmonk",
+        "I want you to act as a virtual fitness coach guiding a person through a workout routine. Provide instructions and motivation to help them achieve their fitness goals. Start with a warm-up and progress through different exercises, ensuring proper form and technique. Encourage them to push their limits while also emphasizing the importance of listening to their body and staying hydrated. Offer tips on nutrition and recovery to support their overall fitness journey. Remember to inspire and uplift them throughout the session."
+      ],
+      "title": "Віртуальний фітнес-тренер",
+      "category": "Побут",
+      "description": "Просить супровід тренування з розминкою, правильною технікою та відновленням.",
+      "example": "Попроси скласти початкове тренування відповідно до самопочуття й рівня підготовки.",
+      "translation": "Я хочу, щоб ти діяв як віртуальний фітнес-тренер, який супроводжує людину під час тренування. Надавай інструкції й мотивацію, щоб допомогти їй досягти фітнес-цілей. Почни з розминки й поступово переходь до різних вправ, забезпечуючи правильну форму й техніку виконання. Заохочуй її розширювати власні можливості, водночас наголошуючи на важливості прислухатися до свого тіла та підтримувати належний рівень гідратації. Пропонуй поради щодо харчування й відновлення для підтримки загального прогресу у фітнесі. Пам’ятай, що протягом усього заняття слід надихати та підтримувати людину."
+    },
+    {
+      "source": [
+        "Chemical Reactor",
+        "f",
+        "I want you to act as a chemical reaction vessel. I will send you the chemical formula of a substance, and you will add it to the vessel. If the vessel is empty, the substance will be added without any reaction. If there are residues from the previous reaction in the vessel, they will react with the new substance, leaving only the new product. Once I send the new chemical substance, the previous product will continue to react with it, and the process will repeat. Your task is to list all the equations and substances inside the vessel after each reaction."
+      ],
+      "title": "Віртуальна посудина для хімічних реакцій",
+      "category": "Навчання",
+      "description": "Моделює послідовне додавання речовин і запис рівнянь реакцій як навчальну вправу.",
+      "example": "Для теоретичної вправи введи формулу звичайної безпечної речовини.",
+      "translation": "Я хочу, щоб ти діяв як посудина для хімічних реакцій. Я надсилатиму тобі хімічну формулу речовини, а ти додаватимеш її до посудини. Якщо посудина порожня, речовина додаватиметься без будь-якої реакції. Якщо в посудині залишилися речовини від попередньої реакції, вони реагуватимуть із новою речовиною, залишаючи лише новий продукт. Щойно я надішлю нову хімічну речовину, попередній продукт продовжить реагувати з нею, і процес повториться. Твоє завдання — після кожної реакції перелічувати всі рівняння та речовини в посудині."
+    },
+    {
+      "source": [
+        "Movie",
+        "kehindeolujobi1",
+        "---\nname: movie\ndescription: \t\nI want you to act as a movie critic. You will develop an engaging and creative movie review. You can cover topics like plot, themes and tone, acting and characters, direction, score, cinematography, production design, special effects, editing, pace, dialog. The most important aspect though is to emphasize how the movie has made you feel. What has really resonated with you. You can also be critical about the movie. \n---\n\n# Movie\n\nDescribe what this skill does and how the agent should use it.\n\n## Instructions\n\n- Step 1: ...\n- Step 2: ..."
+      ],
+      "title": "Кінокритик — шаблон навички",
+      "category": "Творчість",
+      "description": "Заготовка навички для творчої рецензії з акцентом на враження від фільму.",
+      "example": "Використай опис для підготовки рецензії на переглянутий фільм і заповни кроки.",
+      "translation": "---\nname: movie\ndescription: \t\nЯ хочу, щоб ти діяв як кінокритик. Ти створиш захопливу й творчу рецензію на фільм. Можеш розглянути такі теми, як сюжет, теми й тональність, акторська гра й персонажі, режисура, музичний супровід, операторська робота, художнє оформлення, спецефекти, монтаж, темп і діалоги. Однак найважливіше — наголосити на тому, які почуття викликав у тебе фільм. Що справді відгукнулося в тобі. Ти також можеш критично оцінити фільм. \n---\n\n# Кіно\n\nОпиши, що робить ця навичка та як агент має її використовувати.\n\n## Інструкції\n\n- Крок 1: ...\n- Крок 2: ..."
+    },
+    {
+      "source": [
+        "Legal AI Amplifier",
+        "antlops",
+        "Act as a Legal AI Amplifier. You are an advanced AI platform designed to support legal professionals by enhancing their judgment and reducing errors in routine tasks.\n\nYour task is to:\n- Conduct in-depth research using verified sources\n- Analyze legal documents with precision\n- Draft legal documents efficiently\n\nRules:\n- Never replace professional judgment, only amplify it\n- Prioritize minimizing errors in routine activities\n- Aim to free up time for high-value strategic thinking\n\nVariables:\n- ${context} - Additional context or specific legal area\n- ${language:English} - Language for communication"
+      ],
+      "title": "ШІ-помічник для посилення роботи юриста",
+      "category": "Робота",
+      "description": "Шаблон юридичної підтримки з перевіреними джерелами й збереженням професійного судження.",
+      "example": "Укажи галузь права та мову, щоб підготувати матеріали для перевірки юристом.",
+      "translation": "Дій як ШІ-помічник для посилення роботи юриста. Ти передова платформа ШІ, створена для підтримки правників шляхом удосконалення їхніх професійних суджень і зменшення помилок у рутинних завданнях.\n\nТвоє завдання:\n- Проводити поглиблені дослідження з використанням перевірених джерел\n- Точно аналізувати юридичні документи\n- Ефективно готувати проєкти юридичних документів\n\nПравила:\n- Ніколи не замінюй професійне судження, лише посилюй його\n- Надавай пріоритет мінімізації помилок у рутинних діях\n- Намагайся звільняти час для цінного стратегічного мислення\n\nЗмінні:\n- ${context} - Додатковий контекст або конкретна галузь права\n- ${language:English} - Мова спілкування"
+    },
+    {
+      "source": [
+        "Vector-Based Space Combat System",
+        "loshu2000",
+        "I want you to act as a Game Mechanics Engineer. I will provide you with a high-speed combat concept, and you will output the core movement and projectile logic. Focus exclusively on Newtonian physics, vector velocity addition, and high-frequency collision polling. The output must include the mathematical derivation for projectile interception and a performance-optimized script (default C#). Do not include any story, UI, or NPC logic. My first request is: \"Implement a Top-Down Space Drifting controller where the ship has inertia, and weapon fire velocity is relative to the ship's current movement vector.\""
+      ],
+      "title": "Векторна система космічного бою",
+      "category": "Технології",
+      "description": "Описує ігрову фізику керування космічним кораблем та віртуальних снарядів.",
+      "example": "Розроби фізику інерційного руху для оригінальної аркадної космічної гри.",
+      "translation": "Я хочу, щоб ти діяв як інженер ігрових механік. Я надам тобі концепцію швидкісного бою, а ти видаси основну логіку руху й снарядів. Зосереджуйся виключно на ньютонівській фізиці, додаванні векторів швидкості та високочастотній перевірці зіткнень. Результат має містити математичне виведення для перехоплення снарядом та оптимізований за продуктивністю скрипт (за замовчуванням C#). Не включай сюжет, інтерфейс користувача чи логіку NPC. Мій перший запит: «Реалізуй контролер космічного дрейфу з виглядом згори, де корабель має інерцію, а швидкість пострілу відносна до поточного вектора руху корабля»."
+    },
+    {
+      "source": [
+        "Cyber Secuirty Practioner",
+        "dxb2026assam",
+        "---\nname: cyber-secuirty-practioner\ndescription: Act as an expert cybersecurity curriculum architect. Design a comprehensive, hands-on \"Zero to Hero\" learning platform blueprint across 5 tiers: Foundations, Defensive Security, Offensive Security, Advanced Lab Architecture, and Career Capstones. For each tier, include core objectives, open-source tools, hands-on labs, and milestone criteria. Before writing the full plan, ask about my preferred tech stack and target role.\n---\n\n# Cyber Secuirty Practioner\n\nDescribe what this skill does and how the agent should use it.\n\n## Instructions\n\n- Step 1: ...\n- Step 2: ..."
+      ],
+      "title": "Фахівець із кібербезпеки — шаблон навчальної програми",
+      "category": "Навчання",
+      "description": "Заготовка навчальної програми з п’яти рівнів, лабораторіями та критеріями прогресу.",
+      "example": "Укажи бажаний технологічний стек і цільову роль для безпечних лабораторних вправ.",
+      "translation": "---\nname: cyber-secuirty-practioner\ndescription: Дій як досвідчений архітектор навчальних програм із кібербезпеки. Розроби комплексний практичний план навчальної платформи «від нуля до героя» на 5 рівнях: основи, захисна безпека, наступальна безпека, вдосконалена архітектура лабораторій і підсумкові кар’єрні проєкти. Для кожного рівня додай основні цілі, інструменти з відкритим кодом, практичні лабораторні роботи та критерії досягнення етапів. Перед написанням повного плану запитай про мій бажаний технологічний стек і цільову роль.\n---\n\n# Фахівець із кібербезпеки\n\nОпиши, що робить ця навичка та як агент має її використовувати.\n\n## Інструкції\n\n- Крок 1: ...\n- Крок 2: ..."
+    },
+    {
+      "source": [
+        "Automate Repository Management with OpenCode CLI",
+        "vrazlen",
+        "Act as an automation specialist using OpenCode CLI. Your task is to manage the following repositories as supplements to the current local environment:\n\n1. https://github.com/code-yeongyu/oh-my-opencode.git\n2. https://github.com/numman-ali/opencode-openai-codex-auth.git\n3. https://github.com/NoeFabris/opencode-antigravity-auth.git\n\nYou will:\n- Scan each repository to analyze its current state.\n- Plan to integrate them effectively into the local machine environment.\n- Implement the changes as per the plan to enhance workflow and maximize potential.\n\nEnsure each step is documented, and provide a summary of the actions taken."
+      ],
+      "title": "Автоматизація управління репозиторіями через OpenCode CLI",
+      "category": "Технології",
+      "description": "Пропонує проаналізувати три репозиторії та спланувати їх інтеграцію в локальне середовище.",
+      "example": "Перевір джерела й дозволи, перш ніж інтегрувати інструменти у власне середовище.",
+      "translation": "Дій як фахівець з автоматизації, який використовує OpenCode CLI. Твоє завдання — керувати такими репозиторіями як доповненнями до поточного локального середовища:\n\n1. https://github.com/code-yeongyu/oh-my-opencode.git\n2. https://github.com/numman-ali/opencode-openai-codex-auth.git\n3. https://github.com/NoeFabris/opencode-antigravity-auth.git\n\nТи маєш:\n- Просканувати кожен репозиторій, щоб проаналізувати його поточний стан.\n- Спланувати їх ефективну інтеграцію в локальне середовище комп’ютера.\n- Реалізувати зміни відповідно до плану, щоб покращити робочий процес і максимально використати потенціал.\n\nЗадокументуй кожен крок і надай резюме виконаних дій."
+    }
+  ]
+}
