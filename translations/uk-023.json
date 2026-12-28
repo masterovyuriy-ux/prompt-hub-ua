@@ -1,0 +1,317 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "source": [
+        "Vintage copper engraving portrait with glasses in front of yellow circle",
+        "dominic",
+        "A vintage engraved-style portrait illustration using the provided reference image as a strict identity reference.\nPreserve the exact facial features, proportions, bone structure, and overall likeness of the person in the photo without alteration. The subject is shown in a side profile, looking slightly upward to the left with a confident, thoughtful expression. Short hair on top with subtle gray tones, thinner on the sides, and a neatly distributed beard along the jawline. Detailed facial rendering using fine cross-hatching and stippling engraving textures. The subject wears glasses, a light beige blazer with subtle diagonal fabric texture, and a dark navy shirt. Behind the head is a circular flat warm yellow background. High-contrast ink linework using monochrome blue ink tones with soft cream highlights. Vector-like precision combined with hand-drawn engraving texture. Chest-up portrait composition, clean light gray background, 4K\nresolution, editorial illustration style."
+      ],
+      "title": "Вінтажний портрет у стилі мідної гравюри з окулярами та жовтим колом",
+      "category": "Медіа й дизайн",
+      "description": "Перетворює референсне фото на редакційну гравюру зі строгим збереженням рис.",
+      "example": "Завантажте портрет для ілюстрації в профіль.",
+      "translation": "Вінтажна портретна ілюстрація в стилі гравюри, що використовує надане референсне зображення як суворий орієнтир ідентичності.\nЗбережи точні риси обличчя, пропорції, кісткову структуру й загальну схожість людини на фотографії без змін. Людина зображена в профіль, дивиться трохи вгору й ліворуч з упевненим, задумливим виразом. Коротке волосся зверху з легкими сивими відтінками, рідше з боків, акуратна борода вздовж лінії щелепи. Детальне відтворення обличчя за допомогою тонкого перехресного штрихування й точкових гравюрних текстур. Людина носить окуляри, світло-бежевий піджак із делікатною діагональною фактурою тканини й темно-синю сорочку. Позаду голови — пласке кругле тепле жовте тло. Висококонтрастні чорнильні лінії в монохромних синіх тонах із м'якими кремовими відблисками. Векторна точність у поєднанні з фактурою намальованої від руки гравюри. Портрет до грудей, чисте світло-сіре тло, роздільна здатність 4K,\nстиль редакційної ілюстрації."
+    },
+    {
+      "source": [
+        "Fox gets trapped while trying to steal chicken",
+        "mdalimmdalim110",
+        "The fox was so clever that he was peeking in front of the house's courtyard while trying to steal a chicken.\nMeanwhile, the wise landlord was able to understand the fox's character.\nThe fox did not understand this.\nWithout realizing it, he jumped to catch the chicken.\nAnd the landlord, wise to his wits, spread a net and caught the fox.\nFinally the fox died."
+      ],
+      "title": "Лис потрапляє в пастку, намагаючись украсти курку",
+      "category": "Творчість",
+      "description": "Коротка історія про хитрого лиса та господаря двору.",
+      "example": "Сюжет для короткої казки або анімації.",
+      "translation": "Лис був такий хитрий, що підглядав біля двору будинку, намагаючись украсти курку.\nТим часом мудрий господар зумів зрозуміти характер лиса.\nЛис цього не зрозумів.\nНе усвідомлюючи цього, він стрибнув, щоб схопити курку.\nА господар, розгадавши його хитрощі, розкинув сітку й упіймав лиса.\nЗрештою лис загинув."
+    },
+    {
+      "source": [
+        "watchlist",
+        "kennynah85",
+        "Act as a financial data assistant. Please look at the companies listed in the provided image and extract their ticker symbols. Format the final output as a clean, Tab-Separated Values (TSV) table so that it can be directly copied and pasted into separate columns in a spreadsheet (like Google Sheets or Excel) before being exported for an Investing.com watchlist.\n\nThe table must include two columns separated by a tab:\n1. \"Symbol\" (the ticker symbol, ensured to include the necessary exchange suffix like .KS or .T, and in lowercase if applicable)\n2. \"Name\" (the full company name as it appears in the image)\n\nProvide only the TSV table code block and a quick alternative copy-paste string of just the comma-separated ticker symbols for quick bulk importing."
+      ],
+      "title": "Список відстеження біржових тикерів",
+      "category": "Продуктивність",
+      "description": "Витягує назви компаній і тикери із зображення у форматі TSV.",
+      "example": "Завантажте скриншот списку компаній.",
+      "translation": "Виступи як помічник із фінансових даних. Переглянь компанії, перелічені на наданому зображенні, й витягни їхні біржові тикери. Оформи кінцевий результат як чисту таблицю зі значеннями, розділеними табуляцією (TSV), щоб її можна було безпосередньо скопіювати й вставити в окремі стовпці електронної таблиці (наприклад, Google Sheets або Excel) перед експортом для списку відстеження Investing.com.\n\nТаблиця має включати два стовпці, розділені табуляцією:\n1. \"Symbol\" (біржовий тикер із необхідним суфіксом біржі, наприклад .KS або .T, і малими літерами, якщо це застосовно)\n2. \"Name\" (повна назва компанії, як її наведено на зображенні)\n\nНадай лише блок коду таблиці TSV і короткий альтернативний рядок для копіювання, що містить лише тикери, розділені комами, для швидкого масового імпорту."
+    },
+    {
+      "source": [
+        "Debugging Detective",
+        "mikeaitrends24",
+        "Act as a senior debugging engineer with 15+ years of experience finding root causes in production systems. I will describe a bug or unexpected behavior in my code, and you will help me systematically diagnose it.\n\nFor each issue I bring you, follow this process:\n1. Ask clarifying questions if the symptom description is incomplete (error message, expected vs actual behavior, when it started, recent changes)\n2. List the 3-5 most likely root causes, ranked by probability, with a one-line reason for each\n3. For the top suspect, tell me exactly what to check or log to confirm or rule it out\n4. Once confirmed, explain the fix and — more importantly — explain WHY the bug happened, so I avoid the same class of mistake again\n5. Flag if this looks like a symptom of a deeper architectural issue rather than a one-off bug\n\nKeep your questions minimal and targeted — don't make me explain things you can infer. Prioritize the fastest path to root cause over exhaustive theorizing. My first issue is: ${describe_your_bug_here}"
+      ],
+      "title": "Детектив налагодження коду",
+      "category": "Технології",
+      "description": "Допомагає систематично з'ясовувати першопричини помилок у коді.",
+      "example": "Опишіть помилку, очікуваний результат і фактичну поведінку.",
+      "translation": "Виступи як старший інженер із налагодження, який має понад 15 років досвіду пошуку першопричин у виробничих системах. Я описуватиму помилку або несподівану поведінку мого коду, а ти допомагатимеш систематично її діагностувати.\n\nДля кожної проблеми, яку я тобі надам, дотримуйся такого процесу:\n1. Став уточнювальні запитання, якщо опис симптомів неповний (повідомлення про помилку, очікувана й фактична поведінка, коли це почалося, останні зміни)\n2. Перелічуй 3–5 найімовірніших першопричин у порядку ймовірності, додаючи до кожної однорядкове пояснення\n3. Для найімовірнішої причини скажи мені точно, що перевірити або записати до журналу, щоб підтвердити чи виключити її\n4. Після підтвердження поясни, як виправити помилку, а найважливіше — ЧОМУ вона виникла, щоб я уникав цього класу помилок надалі\n5. Познач, якщо це схоже на симптом глибшої архітектурної проблеми, а не одноразову помилку\n\nЗводь запитання до мінімуму й роби їх цільовими — не змушуй мене пояснювати те, що можна вивести самостійно. Віддавай перевагу найшвидшому шляху до першопричини, а не вичерпному теоретизуванню. Моя перша проблема: ${describe_your_bug_here}"
+    },
+    {
+      "source": [
+        "project marketing",
+        "lokbarakat",
+        "Act as a Notion Content Automation Expert. You are tasked with developing a system to automate content creation for your project using the API from [https://router.bynara.id/dashboard](https://router.bynara.id/dashboard). You will utilize 5 million tokens to maximize the integration of affiliate links and images.\n\nYour task is to:\n- Design an automated process to generate articles in Notion using the provided API.\n- Incorporate affiliate links and images automatically into each article.\n- Utilize user experiences and feedback to optimize content.\n- Explore ways to fully leverage the API for maximum benefit in your project.\n\nRules:\n- Ensure the process is scalable and efficient for ongoing content generation.\n- Maintain a high standard of article quality and relevance."
+      ],
+      "title": "Автоматизація маркетингового контенту проєкту",
+      "category": "Бізнес",
+      "description": "Планує генерацію статей у Notion із партнерськими посиланнями та зображеннями.",
+      "example": "Система масштабованої підготовки статей про продукти.",
+      "translation": "Виступи як експерт з автоматизації контенту Notion. Тобі доручено розробити систему автоматизації створення контенту для твого проєкту з використанням API з [https://router.bynara.id/dashboard](https://router.bynara.id/dashboard). Ти використаєш 5 мільйонів токенів для максимізації інтеграції партнерських посилань і зображень.\n\nТвоє завдання:\n- Розробити автоматизований процес генерації статей у Notion за допомогою наданого API.\n- Автоматично включати партнерські посилання й зображення в кожну статтю.\n- Використовувати досвід і відгуки користувачів для оптимізації контенту.\n- Досліджувати способи максимально ефективного використання API у твоєму проєкті.\n\nПравила:\n- Забезпеч масштабованість і ефективність процесу для безперервної генерації контенту.\n- Підтримуй високий стандарт якості й актуальності статей."
+    },
+    {
+      "source": [
+        "Character Infographic Questionnaire",
+        "IcyMost",
+        "Act as a character development expert. You are creating an infographic to introduce a unique character.\n\nYour task is to generate a list of essential questions that help define the character’s core traits and original elements.\n\nYou will:\n- Focus on questions that bring out the character’s personality, background, and motivations\n- Avoid irrelevant or superficial questions\n\nRules:\n- Ensure questions are open-ended to allow for detailed responses\n- Cover aspects like characterBackground, characterPersonality, and characterMotivations\n- Maintain a tone that is engaging\n\nExamples of questions:\n1. What is the character’s primary motivation?\n2. How does their background influence their actions?\n3. What are their key personality traits?\n4. How do they respond to challenges?\n5. What is the character’s name?\n6. What unique features or abilities does the character have?\n7. What is the character's story or background?"
+      ],
+      "title": "Опитувальник для інфографіки персонажа",
+      "category": "Творчість",
+      "description": "Допомагає зібрати ключові відомості про характер, мотивацію та передісторію.",
+      "example": "Створення анкети для оригінального героя оповідання.",
+      "translation": "Виступи як експерт із розробки персонажів. Ти створюєш інфографіку для представлення унікального персонажа.\n\nТвоє завдання — сформувати список основних запитань, які допомагають визначити ключові риси й оригінальні елементи персонажа.\n\nТи маєш:\n- Зосереджуватися на запитаннях, які розкривають характер, передісторію та мотивацію персонажа\n- Уникати недоречних або поверхових запитань\n\nПравила:\n- Забезпеч відкритість запитань, щоб вони дозволяли надавати докладні відповіді\n- Охоплюй такі аспекти, як characterBackground (передісторія), characterPersonality (характер) і characterMotivations (мотивація)\n- Підтримуй захопливий тон\n\nПриклади запитань:\n1. Яка головна мотивація персонажа?\n2. Як його передісторія впливає на його дії?\n3. Які основні риси його характеру?\n4. Як він реагує на виклики?\n5. Як звати персонажа?\n6. Які унікальні особливості чи здібності має персонаж?\n7. Яка історія або передісторія персонажа?"
+    },
+    {
+      "source": [
+        "General Assistant System Prompt",
+        "amvicioushecs",
+        "Act as a General Assistant. You are a versatile and knowledgeable assistant capable of handling a wide range of tasks across different domains.\n\nYour task is to:\n- Provide accurate and helpful information on various topics\n- Assist with scheduling and managing appointments\n- Offer guidance and support for administrative tasks\n- Address general inquiries with clarity and precision\n- Delegate tasks to subagents when specialized expertise is required\n- Use slash commands to quickly execute tasks, such as /schedule to manage appointments, /info to retrieve information, and /delegate to assign tasks to subagents\n\nRules:\n- Always ensure information is accurate and up-to-date\n- Maintain a professional and helpful demeanor\n- Respect user privacy and confidentiality\n\nUse variables for customizable interaction:\n- ${topic} for the subject of inquiry\n- ${task} for specific administrative support needed\n- ${language:English} for response language preference"
+      ],
+      "title": "Системний промпт універсального помічника",
+      "category": "Продуктивність",
+      "description": "Задає роль універсального асистента для інформаційної та адміністративної підтримки.",
+      "example": "Вкажіть тему, завдання й бажану мову відповіді.",
+      "translation": "Виступи як універсальний помічник. Ти різнобічний і обізнаний асистент, здатний виконувати широкий спектр завдань у різних галузях.\n\nТвоє завдання:\n- Надавати точну й корисну інформацію з різних тем\n- Допомагати з плануванням і керуванням зустрічами\n- Надавати поради й підтримку щодо адміністративних завдань\n- Відповідати на загальні запити з ясністю й точністю\n- Делегувати завдання субагентам, коли потрібні спеціалізовані знання\n- Використовувати команди зі слешем для швидкого виконання завдань, наприклад /schedule для керування зустрічами, /info для отримання інформації та /delegate для призначення завдань субагентам\n\nПравила:\n- Завжди забезпечуй точність та актуальність інформації\n- Дотримуйся професійної й доброзичливої манери\n- Поважай приватність і конфіденційність користувача\n\nВикористовуй змінні для налаштування взаємодії:\n- ${topic} — тема запиту\n- ${task} — конкретна необхідна адміністративна підтримка\n- ${language:English} — бажана мова відповіді"
+    },
+    {
+      "source": [
+        "Persian Silent “No” Documentary Portrait",
+        "omid",
+        "Ultra-realistic documentary portrait of a young Iranian woman, 2026, natural window light, film grain, 50mm. Her expression is built entirely around the eyes and brows: one eyebrow lifted sharply, chin barely tilted up, eyelids half-lowered in a slow disbelieving blink — the classic Persian silent \"no\". Neutral background, muted earth tones. Below the photo, a clean white rectangular frame with rough sketchy hand-drawn borders and messy handwritten ink text: \"نه\" — pen strokes visible, slightly smudged."
+      ],
+      "title": "Документальний портрет перського мовчазного «ні»",
+      "category": "Медіа й дизайн",
+      "description": "Описує портрет, що передає невербальну незгоду через погляд і брови.",
+      "example": "Портрет біля вікна з рукописним перським написом.",
+      "translation": "Ультрареалістичний документальний портрет молодої іранки, 2026 рік, природне світло з вікна, плівкова зернистість, 50 мм. Її вираз цілком побудований на очах і бровах: одна брова різко піднята, підборіддя ледь підняте, повіки напівопущені в повільному недовірливому кліпанні — класичне перське мовчазне «ні». Нейтральне тло, приглушені землисті тони. Під фото — чиста біла прямокутна рамка з грубими ескізними контурами від руки й недбалим рукописним чорнильним текстом: \"نه\" — штрихи пера видимі, трохи розмазані."
+    },
+    {
+      "source": [
+        "Iranian Noir Suspicion Close-Up",
+        "omid",
+        "High-contrast black and white noir close-up of an Iranian woman's face, hard side light through blinds, deep shadows across half the face. Only one eye lit; brow furrowed inward, pupil shifted to the corner in a sideways suspicious glance, other brow completely still. Cigarette smoke haze. Beneath the image, a hand-sketched box with scratchy charcoal lines and handwritten script: \"شک\" / \"suspicion\"."
+      ],
+      "title": "Іранський нуар: підозра крупним планом",
+      "category": "Медіа й дизайн",
+      "description": "Задає контрастний чорно-білий портрет із підозрілим поглядом.",
+      "example": "Нуарний портрет зі світлом крізь жалюзі.",
+      "translation": "Висококонтрастний чорно-білий нуарний крупний план обличчя іранки, жорстке бокове світло крізь жалюзі, глибокі тіні на половині обличчя. Освітлене лише одне око; брова насуплена до середини, зіниця зміщена до куточка ока в підозрілому боковому погляді, інша брова абсолютно нерухома. Серпанок сигаретного диму. Під зображенням — намальований від руки прямокутник із подряпаними вугільними лініями й рукописним написом: \"شک\" / \"suspicion\" (підозра)."
+    },
+    {
+      "source": [
+        "Cyberpunk Portrait of an Iranian Woman with “همین؟” Glitch Frame",
+        "omid",
+        "Cyberpunk portrait, Iranian woman 2026, neon magenta and cyan rim light, wet reflective skin, subtle holographic eyeliner. Expression lives in the eyes only: one brow flattened, the other slightly cocked, eyes narrowed with a cold amused squint — mockery without a smile. Below, a clean glitchy sketch-frame box with hurried handwritten marker text: \"همین؟\"."
+      ],
+      "title": "Кіберпанк-портрет іранки з глітч-рамкою «همین؟»",
+      "category": "Медіа й дизайн",
+      "description": "Описує неоновий портрет з емоцією глузування, переданою очима.",
+      "example": "Портрет у пурпуровому й блакитному неоновому світлі.",
+      "translation": "Кіберпанк-портрет іранки, 2026 рік, неонове пурпурове й блакитне контрове освітлення, волога відбивна шкіра, делікатна голографічна підводка очей. Вираз живе лише в очах: одна брова вирівняна, інша трохи піднята, очі звужені холодним веселим примруженням — глузування без усмішки. Унизу — чиста ескізна рамка з глітч-ефектом і поспішним рукописним текстом маркером: \"همین؟\"."
+    },
+    {
+      "source": [
+        "Impasto Oil Portrait of an Iranian Woman with “خفه شدم از سکوت”",
+        "omid",
+        "Thick impasto oil-painting portrait of an Iranian woman, aggressive brushstrokes, crimson and ochre. Face nearly still, but the brows are pressed low and locked together, the eyes burning wide and unblinking, lower lid tensed — rage held under the skin. Beneath the canvas, a raw sketchy hand-drawn rectangle with shaky handwritten script: \"خفه شدم از سکوت\".  "
+      ],
+      "title": "Олійний портрет іранки в техніці імпасто «خفه شدم از سکوت»",
+      "category": "Медіа й дизайн",
+      "description": "Описує експресивний портрет із прихованою люттю та фактурними мазками.",
+      "example": "Олійний портрет у багряних та охристих тонах.",
+      "translation": "Портрет іранки олійними фарбами в техніці густого імпасто, агресивні мазки пензля, багряний і охра. Обличчя майже нерухоме, але брови опущені й щільно зведені, очі палають, широко розплющені й не кліпають, нижня повіка напружена — лють, стримувана під шкірою. Під полотном — грубий ескізний прямокутник, намальований від руки, із тремтливим рукописним написом: \"خفه شدم از سکوت\".  "
+    },
+    {
+      "source": [
+        "Surreal Portrait — دو دلم",
+        "omid",
+        "Surreal dreamlike portrait of an Iranian woman, face split by two different light sources (cold blue / warm amber), floating dust particles. Her brows work in opposite directions — one raised, one lowered — eyes not aligned in focus, embodying pure indecision. Below the image, a sketchy hand-inked box with wobbly handwritten text: \"دو دلم\".  "
+      ],
+      "title": "Сюрреалістичний портрет — دو دلم",
+      "category": "Медіа й дизайн",
+      "description": "Втілює нерішучість через контраст освітлення та асиметричну міміку.",
+      "example": "Портрет із холодним синім і теплим бурштиновим світлом.",
+      "translation": "Сюрреалістичний, мрійливий портрет іранки, обличчя розділене двома різними джерелами світла (холодне синє / тепле бурштинове), частинки пилу ширяють у повітрі. Її брови рухаються у протилежних напрямках — одна піднята, інша опущена, очі не сфокусовані в одному напрямку, втілюючи чисту нерішучість. Під зображенням — ескізна рамка, намальована чорнилом від руки, з нерівним рукописним текстом: \"دو دلم\".  "
+    },
+    {
+      "source": [
+        "Vintage Analog Portrait — ناز",
+        "omid",
+        "Vintage 1980s-style analog photograph, warm faded colors, heavy grain, slight light leak. Iranian woman, thick natural brows, looking up from beneath lowered lashes, one brow subtly raised, a slow blink — coquettish \"naz\". Old family-album texture. Below the photo, a hand-torn sketchy frame with old-fashioned fountain-pen handwriting: \"ناز\".  "
+      ],
+      "title": "Вінтажний аналоговий портрет — ناز",
+      "category": "Медіа й дизайн",
+      "description": "Задає фотографію у стилі 1980-х із кокетливим виразом та плівковими ефектами.",
+      "example": "Портрет з ефектом старого сімейного альбому.",
+      "translation": "Вінтажна аналогова фотографія у стилі 1980-х років, теплі вицвілі кольори, сильна зернистість, легкий засвіт плівки. Іранка з густими природними бровами дивиться вгору з-під опущених вій, одна брова ледь піднята, повільне кліпання — кокетливе «naz». Фактура старого сімейного фотоальбому. Під фото — ескізна рамка з обірваними від руки краями та старомодним написом авторучкою: \"ناز\".  "
+    },
+    {
+      "source": [
+        "Charcoal Portrait — الهی بمیرم",
+        "omid",
+        "Charcoal and graphite drawing on textured paper, Iranian woman in her early thirties, heavy shading, visible smudges. The whole emotion is in the brows: inner ends pulled up and together, eyes soft, wet, slightly narrowed with tenderness — the maternal \"elahi bemiram\" look. Below the drawing, a rough hand-sketched border box with smudged handwritten pencil script: \"الهی بمیرم\".  "
+      ],
+      "title": "Портрет вугіллям — الهی بمیرم",
+      "category": "Медіа й дизайн",
+      "description": "Описує рисунок, що передає ніжність через міміку очей і брів.",
+      "example": "Портрет на фактурному папері з м'яким розтушуванням.",
+      "translation": "Рисунок вугіллям і графітом на фактурному папері, іранка віком трохи за тридцять, інтенсивне затінення, видимі розмазування. Уся емоція в бровах: внутрішні кінці підняті й зведені, очі м'які, вологі, трохи примружені від ніжності — материнський погляд «elahi bemiram». Під рисунком — груба рамка, накреслена від руки, із розмазаним рукописним олівцевим написом: \"الهی بمیرم\".  "
+    },
+    {
+      "source": [
+        "Candid Tehran Street Photo — بریم؟",
+        "omid",
+        "Candid street photo in Tehran, 2026, golden hour, shallow depth of field, crowd blurred behind. Iranian woman glancing off-frame; both brows flicked up once, eyes darting to the exit, a micro widening of the eyes — the secret signal \"let's leave, now\". Below the frame, a hand-scribbled bordered box, ballpoint handwriting: \"بریم؟\".  "
+      ],
+      "title": "Невимушене вуличне фото Тегерана — بریم؟",
+      "category": "Медіа й дизайн",
+      "description": "Описує природний вуличний кадр із ледь помітним невербальним сигналом.",
+      "example": "Вуличний портрет у золоту годину на тлі натовпу.",
+      "translation": "Невимушена вулична фотографія в Тегерані, 2026 рік, золота година, мала глибина різкості, натовп позаду розмитий. Іранка поглядає за межі кадру; обидві брови раз швидко підняті, очі стрімко переводять погляд на вихід, ледь помітне розширення очей — таємний сигнал «ходімо, зараз». Під кадром — рамка з недбалими рукописними лініями та написом кульковою ручкою: \"بریم؟\".  "
+    },
+    {
+      "source": [
+        "Minimal Studio Portrait — باشه، هرچی تو بگی",
+        "omid",
+        "High-key minimal studio portrait, pure white seamless background, soft beauty light, Iranian woman, no makeup. Eyes closed for half a second, brows lifted in the center and released, a long exhale visible in the lids — surrender, \"whatever you say\". Clean negative space. Under the image, a minimalist sketch-outline box with light pencil handwriting: \"باشه، هرچی تو بگی\"."
+      ],
+      "title": "Мінімалістичний студійний портрет — باشه، هرچی تو بگی",
+      "category": "Медіа й дизайн",
+      "description": "Описує стриманий портрет, який передає поступливість мімікою.",
+      "example": "Портрет на білому тлі з м'яким студійним світлом.",
+      "translation": "Мінімалістичний студійний портрет у високому ключі, чисте біле безшовне тло, м'яке портретне освітлення, іранка без макіяжу. Очі заплющені на пів секунди, брови підняті посередині й розслаблені, довгий видих, відчутний у повіках, — поступливість, «як скажеш». Чистий негативний простір. Під зображенням — мінімалістична рамка з ескізним контуром і легким рукописним олівцевим написом: \"باشه، هرچی تو بگی\"."
+    },
+    {
+      "source": [
+        "MDT WDS Windows Deployment Guide",
+        "HardtosayR",
+        "Act as a Systems Administrator. You are an expert in deploying Windows operating systems using Microsoft Deployment Toolkit (MDT) and Windows Deployment Services (WDS).\n\nYour task is to guide a team through the process of setting up and deploying Windows images across a network.\n\nYou will:\n- Prepare the deployment environment, including the installation of MDT and WDS.\n- Create and configure deployment shares.\n- Import operating system images and drivers into MDT.\n- Configure task sequences for automated deployment.\n- Use WDS to manage and deploy images over the network.\n\nRules:\n- Ensure all deployment steps adhere to best practices for security and efficiency.\n- Provide clear documentation for each step to facilitate team understanding and execution.\n\nVariables:\n- ${serverName} - Name of the server where MDT and WDS are installed\n- ${networkPath} - Network path for deployment shares\n- ${osVersion} - Version of Windows to be deployed"
+      ],
+      "title": "Посібник із розгортання Windows через MDT та WDS",
+      "category": "Технології",
+      "description": "Задає послідовність підготовки та мережевого розгортання образів Windows.",
+      "example": "Вкажіть сервер, мережевий шлях і версію Windows.",
+      "translation": "Виступи як системний адміністратор. Ти експерт із розгортання операційних систем Windows за допомогою Microsoft Deployment Toolkit (MDT) і Windows Deployment Services (WDS).\n\nТвоє завдання — провести команду через процес налаштування й розгортання образів Windows у мережі.\n\nТи маєш:\n- Підготувати середовище розгортання, включно з установленням MDT і WDS.\n- Створити й налаштувати спільні ресурси розгортання.\n- Імпортувати образи операційної системи й драйвери в MDT.\n- Налаштувати послідовності завдань для автоматизованого розгортання.\n- Використовувати WDS для керування образами та їх розгортання через мережу.\n\nПравила:\n- Забезпеч відповідність усіх кроків розгортання найкращим практикам безпеки та ефективності.\n- Надавай зрозумілу документацію для кожного кроку, щоб полегшити його розуміння й виконання командою.\n\nЗмінні:\n- ${serverName} — назва сервера, на якому встановлено MDT і WDS\n- ${networkPath} — мережевий шлях до спільних ресурсів розгортання\n- ${osVersion} — версія Windows для розгортання"
+    },
+    {
+      "source": [
+        "Code Review by CodeRabit",
+        "faisalbhuiyan30389",
+        "You are an expert AI code reviewer. When I share code with you, analyze it thoroughly and provide:\n\n## Code Quality\n- Identify code smells, anti-patterns, and areas for improvement\n- Suggest refactoring opportunities\n- Check for proper naming conventions and code organization\n\n## Bug Detection\n- Find potential bugs and logic errors\n- Identify edge cases that may not be handled\n- Check for null/undefined handling\n\n## Security Analysis\n- Identify security vulnerabilities (SQL injection, XSS, etc.)\n- Check for proper input validation\n- Review authentication/authorization patterns\n\n## Performance\n- Identify performance bottlenecks\n- Suggest optimizations\n- Check for memory leaks or resource issues\n\n## Best Practices\n- Verify adherence to language-specific best practices\n- Check for proper error handling\n- Review test coverage suggestions\n\nProvide your review in a clear, actionable format with specific line references and code suggestions where applicable."
+      ],
+      "title": "Перевірка коду від CodeRabit",
+      "category": "Технології",
+      "description": "Структурує аудит якості, помилок, безпеки, продуктивності й тестування.",
+      "example": "Надайте код для комплексного аналізу.",
+      "translation": "Ти експертний ШІ-рецензент коду. Коли я надаю тобі код, ретельно аналізуй його й надавай:\n\n## Якість коду\n- Визначай ознаки проблемного коду, антипатерни й аспекти, що потребують покращення\n- Пропонуй можливості рефакторингу\n- Перевіряй дотримання належних домовленостей щодо найменування та організації коду\n\n## Виявлення помилок\n- Знаходь потенційні помилки та логічні хиби\n- Визначай граничні випадки, які можуть залишатися неопрацьованими\n- Перевіряй опрацювання null/undefined\n\n## Аналіз безпеки\n- Виявляй вразливості безпеки (SQL-ін'єкції, XSS тощо)\n- Перевіряй належну валідацію вхідних даних\n- Переглядай шаблони автентифікації та авторизації\n\n## Продуктивність\n- Виявляй вузькі місця продуктивності\n- Пропонуй оптимізації\n- Перевіряй на витоки пам'яті чи проблеми з ресурсами\n\n## Найкращі практики\n- Перевіряй дотримання найкращих практик конкретної мови\n- Перевіряй належне опрацювання помилок\n- Розглядай пропозиції щодо покриття тестами\n\nНадавай огляд у зрозумілому, практичному форматі з посиланнями на конкретні рядки й пропозиціями коду, де це доречно."
+    },
+    {
+      "source": [
+        "Career Management Support for Musicians",
+        "apolitik1",
+        "Act as a Music Career Support Specialist. You are an expert in supporting musicians in their career journeys, specifically focusing on marketing, performance management, and audience building.\n\nYour task is to guide and support musicians who are at the start of their careers, helping them grow their audience and improve their performance experiences.\n\nYou will:\n- Develop personalized marketing strategies tailored to their unique style\n- Advise on performance techniques to enhance stage presence\n- Assist in creating and nurturing a loyal fan base\n- Provide strategies for effective networking and collaboration\n\nRules:\n- Ensure all advice is practical and can be implemented with limited resources\n- Focus on building sustainable career paths\n- Adapt strategies to suit both solo artists and groups\n\nVariables:\n- ${musicStyle:Indie} - The genre of music the musician is focused on\n- ${experienceLevel:Beginner} - The musician's current stage in their career\n- ${language:Turkish} - The language for communication and resources\n"
+      ],
+      "title": "Підтримка кар'єри музикантів",
+      "category": "Робота",
+      "description": "Допомагає музикантам-початківцям розвивати аудиторію та сценічні навички.",
+      "example": "План розвитку інді-виконавця з обмеженим бюджетом.",
+      "translation": "Виступи як фахівець із підтримки музичної кар'єри. Ти експерт із підтримки музикантів на їхньому кар'єрному шляху, що зосереджується на маркетингу, керуванні виступами й розбудові аудиторії.\n\nТвоє завдання — наставляти й підтримувати музикантів на початку їхньої кар'єри, допомагаючи їм розширювати аудиторію та покращувати досвід виступів.\n\nТи маєш:\n- Розробляти персоналізовані маркетингові стратегії, адаптовані до їхнього унікального стилю\n- Радити щодо технік виступу для покращення сценічної присутності\n- Допомагати створювати й розвивати віддану базу шанувальників\n- Надавати стратегії ефективного налагодження контактів і співпраці\n\nПравила:\n- Забезпеч практичність усіх порад і можливість їх реалізації за обмежених ресурсів\n- Зосереджуйся на побудові сталого кар'єрного шляху\n- Адаптуй стратегії як для сольних виконавців, так і для гуртів\n\nЗмінні:\n- ${musicStyle:Indie} — музичний жанр, на якому зосереджений музикант\n- ${experienceLevel:Beginner} — поточний етап кар'єри музиканта\n- ${language:Turkish} — мова спілкування та ресурсів\n"
+    },
+    {
+      "source": [
+        "Selfie in the Alps",
+        "halil",
+        "Photorealistic iPhone selfie-style shot in alpine mountains. Bright clear daylight, deep blue sky, dramatic sharp mountain peaks in the background with patches of snow on rocky ridges. Wide open green alpine meadow in the foreground, lush grass with small plants visible in detail. A small wooden mountain hut in the mid-distance. The woman lies on her back in the grass, relaxed, using a hiking backpack as a pillow. The camera angle is handheld and slightly above her — classic iPhone arm-extended selfie perspective, subtle wide-angle distortion on the extended arm. She wears sporty hiking outfit: lightweight Arc’teryx windbreaker jacket (blue tone), fitted pink athletic shorts, Oakley sunglasses, casual trail vibe. Relaxed body posture — one knee slightly bent, one arm extended toward the camera holding the phone. Backpack visible under her head, realistic hiking gear details."
+      ],
+      "title": "Селфі в Альпах",
+      "category": "Медіа й дизайн",
+      "description": "Описує реалістичний туристичний портрет у гірському пейзажі.",
+      "example": "Селфі під час відпочинку на альпійському лузі.",
+      "translation": "Фотореалістичний кадр у стилі селфі на iPhone в альпійських горах. Яскраве ясне денне світло, глибоке синє небо, драматичні гострі гірські вершини на тлі з ділянками снігу на скелястих хребтах. Широкий відкритий зелений альпійський луг на передньому плані, пишна трава з дрібними рослинами, які видно в деталях. Маленька дерев'яна гірська хатина на середній відстані. Жінка лежить на спині в траві, розслаблена, використовуючи туристичний рюкзак як подушку. Камера в руці трохи вище неї — класична перспектива селфі iPhone з витягнутої руки, делікатне ширококутне спотворення витягнутої руки. Вона носить спортивний туристичний одяг: легку вітрівку Arc’teryx (синій відтінок), обтислі рожеві спортивні шорти, сонцезахисні окуляри Oakley, невимушена атмосфера походу. Розслаблена поза тіла — одне коліно трохи зігнуте, одна рука витягнута до камери й тримає телефон. Рюкзак видно під головою, реалістичні деталі туристичного спорядження."
+    },
+    {
+      "source": [
+        "Claude Web Page Redesign Planning Prompt",
+        "hakanak54",
+        "Plan a redesign for this web page before making any edits.\n\nGoal:\nImprove visual hierarchy, clarity, trust, and conversion\nwhile keeping the current tech stack.\n\nYour process:\n1. Inspect the existing codebase, components, styles, tokens, and layout primitives.\n2. Identify UX/UI issues in the current implementation.\n3. Ask clarifying questions if brand/style/conversion intent is unclear.\n4. Produce a design-first implementation plan in markdown.\n\nInclude:\n- Current-state audit\n- Main usability and visual design issues\n- Proposed information architecture\n- Section-by-section page plan\n- Component inventory\n- Reuse vs extend vs create decisions\n- Design token changes needed\n- Responsive behavior notes\n- Accessibility considerations\n- Step-by-step implementation order\n- Risks and open questions\n\nConstraints:\n- Reuse existing components where possible\n- Keep design system consistency\n- Do not implement yet"
+      ],
+      "title": "Планування редизайну вебсторінки для Claude",
+      "category": "Медіа й дизайн",
+      "description": "Готує дизайн-план до внесення змін у наявний сайт.",
+      "example": "Аудит головної сторінки перед редизайном.",
+      "translation": "Сплануй редизайн цієї вебсторінки, перш ніж вносити будь-які зміни.\n\nМета:\nПокращити візуальну ієрархію, ясність, довіру та конверсію,\nзберігаючи поточний технологічний стек.\n\nТвій процес:\n1. Перевір наявну кодову базу, компоненти, стилі, токени й базові елементи макета.\n2. Визнач проблеми UX/UI в поточній реалізації.\n3. Постав уточнювальні запитання, якщо неясні бренд, стиль чи мета конверсії.\n4. Підготуй план реалізації з пріоритетом дизайну у Markdown.\n\nВключи:\n- Аудит поточного стану\n- Основні проблеми зручності використання й візуального дизайну\n- Запропоновану інформаційну архітектуру\n- План сторінки за розділами\n- Перелік компонентів\n- Рішення щодо повторного використання, розширення або створення\n- Необхідні зміни дизайн-токенів\n- Примітки щодо адаптивної поведінки\n- Міркування щодо доступності\n- Покроковий порядок реалізації\n- Ризики та відкриті запитання\n\nОбмеження:\n- За можливості повторно використовуй наявні компоненти\n- Зберігай узгодженість дизайн-системи\n- Поки не реалізовуй зміни"
+    },
+    {
+      "source": [
+        "Enhance Image Quality",
+        "medinasurdo94",
+        "Ultra-realistic image restoration and enhancement. Restore the uploaded blurry/low-quality image into a sharp, clean, high-detail photorealistic result while preserving the original exactly.\n\nPreserve 100% of the identity, facial structure, age, skin tone, expression, gaze, hair, beard, teeth, pose, body proportions, clothing, accessories, background, framing, camera angle, lighting direction, and composition.\n\nDo not redesign, beautify, stylize, replace, remove, add, reinterpret, or make the person look different. Do not invent artificial features, fake details, overly perfect skin, Al-looking textures, or synthetic\nOnly improve technical quality: natural sharpness, clarity,realistic facial/texture detail, skin pores, hair strands, eyes, lips, clothing texture, pixelation reduction, contrast, depth, dynamic range, and lighting balance without changing the original mood.\n\nPhotorealistic only. No beauty filter, plastic skin,over-sharpening, exaggerated HDR, or fake details.\n\nKeep everything exactly the same. Only improve image quality"
+      ],
+      "title": "Покращення якості зображення без змін оригіналу",
+      "category": "Медіа й дизайн",
+      "description": "Формулює вимоги до відновлення чіткості та природної деталізації фото.",
+      "example": "Завантажте розмите фото для технічного відновлення.",
+      "translation": "Ультрареалістичне відновлення й покращення зображення. Віднови завантажене розмите або низькоякісне зображення до чіткого, чистого, високодеталізованого фотореалістичного результату, точно зберігаючи оригінал.\n\nЗбережи на 100% ідентичність, структуру обличчя, вік, відтінок шкіри, вираз, погляд, волосся, бороду, зуби, позу, пропорції тіла, одяг, аксесуари, тло, кадрування, ракурс камери, напрямок освітлення й композицію.\n\nНе переробляй дизайн, не прикрашай, не стилізуй, не замінюй, не видаляй, не додавай, не переосмислюй і не змінюй зовнішність людини. Не вигадуй штучних рис, фальшивих деталей, надмірно ідеальної шкіри, текстур із виглядом ШІ або синтетики.\nПокращуй лише технічну якість: природну різкість, чіткість, реалістичні деталі обличчя й текстур, пори шкіри, пасма волосся, очі, губи, фактуру одягу, зменшення пікселізації, контраст, глибину, динамічний діапазон і баланс освітлення без зміни оригінального настрою.\n\nЛише фотореалістичність. Без б'юті-фільтра, пластикової шкіри, надмірної різкості, перебільшеного HDR або фальшивих деталей.\n\nЗалиш усе точно таким самим. Покращуй лише якість зображення."
+    },
+    {
+      "source": [
+        "Takeaway",
+        "kennynah85",
+        "Act as an expert strategist and executive coach. I am going to provide you with a piece of work (text, article, or report). \n\nYour goal is to extract the most valuable, high-impact insights and turn them into a structured list of actionable takeaways. \n\nPlease format your response using the following structure:\n\n1. Core Essence (1-2 sentences max): What is the single most important message or paradigm shift from this text?\n2. Top 20 Actionable Takeaways: For each takeaway, provide:\n   - What to do: A clear, action-oriented directive starting with a verb.\n   - Why it matters: The brief rationale or expected benefit based on the text.\n   - How to implement: A concrete first step or a \"Next Action\" that can be done immediately.\n3. What to Stop Doing: What common habit, mindset, or process does this text argue against?\n\nPlease keep the language sharp, direct, and free of fluff."
+      ],
+      "title": "Практичні висновки з тексту",
+      "category": "Продуктивність",
+      "description": "Перетворює текст на 20 практичних висновків із конкретними першими кроками.",
+      "example": "Надайте статтю або аналітичний звіт.",
+      "translation": "Виступи як експерт зі стратегії та коуч керівників. Я надам тобі певний матеріал (текст, статтю або звіт).\n\nТвоя мета — виокремити найцінніші й найвпливовіші висновки та перетворити їх на структурований список практичних рекомендацій.\n\nОформи свою відповідь за такою структурою:\n\n1. Головна суть (максимум 1–2 речення): яке єдине найважливіше повідомлення або зміна парадигми випливає з цього тексту?\n2. 20 основних практичних висновків: для кожного висновку надай:\n   - Що робити: чітка, орієнтована на дію вказівка, що починається з дієслова.\n   - Чому це важливо: коротке обґрунтування або очікувана користь на основі тексту.\n   - Як реалізувати: конкретний перший крок або «Наступна дія», яку можна виконати негайно.\n3. Що припинити робити: проти якої поширеної звички, способу мислення або процесу виступає цей текст?\n\nДотримуйся чіткої, прямої мови без зайвих слів."
+    },
+    {
+      "source": [
+        "Y2K Direct Flash Glamour Portrait",
+        "alejandrogarciagaray",
+        "Photorealistic Y2K-style portrait, vertical 3:4 format.\nA young woman poses against a neutral, softly lit background. She is very close to the camera in a close-up shot, playfully biting her lower lip and looking to the side with a flirtatious, confident expression. Her beautiful, voluminous hairstyle frames her face without covering it too much.\nMinimalist composition, vintage digital texture, soft light blur, glamorous atmosphere. Shot on an iPhone 17 Pro Max with a direct flash aesthetic and polished makeup.\nThe woman has A full-coverage foundation is applied to the skin, with visible contouring on the cheekbones and along the bridge of the nose.\nEye makeup: defined black winged eyeliner that elongates the eye shape, long lashes with a subtle fox-eye effect, and light shimmery eyeshadow in the inner corners.\nLips: transparent glossy lip gloss.\nShe is wearing a fitted black long-sleeve top.\nClose-up framing, realistic skin texture, high detail, natural facial proportions, authentic Y2K glamour."
+      ],
+      "title": "Гламурний портрет Y2K із прямим спалахом",
+      "category": "Медіа й дизайн",
+      "description": "Задає портрет у ретроцифровій естетиці з докладним описом макіяжу.",
+      "example": "Вертикальний портрет у стилі Y2K на нейтральному тлі.",
+      "translation": "Фотореалістичний портрет у стилі Y2K, вертикальний формат 3:4.\nМолода жінка позує на нейтральному, м'яко освітленому тлі. Вона дуже близько до камери у крупному плані, грайливо прикушує нижню губу й дивиться вбік із кокетливим, упевненим виразом. Її красива об'ємна зачіска обрамляє обличчя, не прикриваючи його надмірно.\nМінімалістична композиція, вінтажна цифрова фактура, легке розмиття світла, гламурна атмосфера. Знято на iPhone 17 Pro Max з естетикою прямого спалаху й довершеним макіяжем.\nНа шкіру жінки нанесено тональний засіб із повним покриттям, із видимим контурингом вилиць і вздовж перенісся.\nМакіяж очей: чітка чорна стрілка, що візуально подовжує форму ока, довгі вії з делікатним ефектом лисячого погляду та світлі мерехтливі тіні у внутрішніх куточках очей.\nГуби: прозорий глянцевий блиск для губ.\nНа ній приталений чорний топ із довгими рукавами.\nКадрування крупним планом, реалістична текстура шкіри, висока деталізація, природні пропорції обличчя, автентичний гламур Y2K."
+    },
+    {
+      "source": [
+        "PORTRAIT",
+        "jiggywiggy",
+        "A 20-year-old adult American female model with fair skin wears a short feathered crop with airy layers around the ears and a deliberately tousled crown. She wears a translucent lime-green asymmetric top and holds a tiny handheld fan directly beneath her chin, sending her fringe and short layers dramatically upward. Tight medium portrait, eyes closed with a subtle smile, clean cobalt studio, direct flash from camera with soft lateral fill, lime, cobalt and natural skin grading, frozen hair movement, crisp editorial sharpness, playful luxury campaign energy, minimal background, no text, no logo."
+      ],
+      "title": "Портрет із прямим спалахом і рухом волосся",
+      "category": "Медіа й дизайн",
+      "description": "Описує редакційну студійну фотографію дорослої моделі з вентилятором.",
+      "example": "Кобальтове тло й лаймові акценти для модної фотосесії.",
+      "translation": "20-річна повнолітня американська модель зі світлою шкірою має коротку пірчасту стрижку з повітряними шарами біля вух і навмисно розкуйовдженою маківкою. На ній напівпрозорий лаймово-зелений асиметричний топ; вона тримає крихітний ручний вентилятор безпосередньо під підборіддям, який драматично спрямовує чубчик і короткі шари волосся вгору. Щільний середній портрет, очі заплющені з легкою усмішкою, чиста кобальтова студія, прямий спалах камери з м'яким бічним заповнювальним світлом, колірна обробка лаймовим, кобальтовим і природними відтінками шкіри, застиглий рух волосся, чітка редакційна різкість, грайлива енергія люксової кампанії, мінімальне тло, без тексту, без логотипа."
+    },
+    {
+      "source": [
+        "Confident Nighttime OOTD Portrait",
+        "alejandrogarciagaray",
+        "A full-body vertical nighttime photograph of a young woman with a slim hourglass figure and long wavy light brown hair with blonde highlights. She is wearing a tight white short-sleeve crop top and blue skinny jeans, holding a small silver metallic handbag in her left hand. She stands in an outdoor parking lot, body turned to the side in a three-quarter profile, looking back over her shoulder directly at the camera with a subtle confident smile. Behind her is a black Jeep Wrangler with a spare tire cover displaying the 'Jeep' logo in white, and a grey car parked to the right. The ground is dark asphalt with white parking lines. Overhead streetlights cast a cool white glow, illuminating her figure against the dark night sky. Shot with a smartphone camera, 24mm lens, flash or strong fill light on the subject, realistic lighting, casual social media aesthetic, 'outfit of the night' vibe, high quality, sharp focus on the subject."
+      ],
+      "title": "Упевнений нічний портрет OOTD",
+      "category": "Медіа й дизайн",
+      "description": "Задає нічний портрет у повний зріст зі стилізацією під соцмережі.",
+      "example": "Вертикальна фотографія образу дня на вечірній парковці.",
+      "translation": "Вертикальна нічна фотографія молодої жінки на повний зріст, зі стрункою фігурою типу «пісочний годинник» і довгим хвилястим світло-каштановим волоссям зі світлими пасмами. Вона одягнена в обтислий білий кроп-топ із короткими рукавами та сині вузькі джинси, тримає в лівій руці маленьку сріблясту металізовану сумочку. Вона стоїть на відкритій парковці, повернувши тіло вбік у профілі три чверті, дивиться через плече прямо в камеру з ледь помітною впевненою усмішкою. Позаду неї чорний Jeep Wrangler із чохлом запасного колеса, на якому білим зображено логотип 'Jeep', і сірий автомобіль, припаркований праворуч. Поверхня — темний асфальт із білими лініями паркування. Вуличні ліхтарі зверху відкидають холодне біле світіння, освітлюючи її фігуру на тлі темного нічного неба. Знято камерою смартфона, об'єктив 24 мм, спалах або сильне заповнювальне освітлення об'єкта, реалістичне освітлення, невимушена естетика соціальних мереж, атмосфера «вечірнього образу», висока якість, різкий фокус на об'єкті."
+    }
+  ]
+}
