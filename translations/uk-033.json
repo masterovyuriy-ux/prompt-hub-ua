@@ -1,0 +1,293 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "source": [
+        "I am pragati a bca student from shrinath university make a portfolio website video creation for me ",
+        "pragatitiwary15",
+        "I am pragati a bca student from shrinath university make a portfolio website video creation for me "
+      ],
+      "title": "Відеопрезентація сайту-портфоліо студента BCA",
+      "category": "Медіа й дизайн",
+      "description": "Короткий запит на відеопрезентацію особистого портфоліо.",
+      "example": "Адаптуй запит, указавши власну спеціальність і університет.",
+      "translation": "Я Прагаті, студентка програми BCA університету Shrinath. Створи для мене відео для сайту-портфоліо. "
+    },
+    {
+      "source": [
+        "Manhattan Cocktail Cinematic Video",
+        "carlonxx41",
+        "centered Manhattan cocktail hero shot, static locked camera, very subtle liquid movement, dramatic rim lighting, premium cocktail commercial look, isolated subject, simple dark gradient background, empty negative space around cocktail, 9:16 vertical, ultra realistic. no bartender, no hands, no environment clutter, product commercial style, slow motion elegance. \n\nCocktail recipe:\n\n2 ounces rye whiskey\n1 ounce sweet vermouth\n2 dashes Angostura bitters\nGarnish: brandied cherry (or lemon twist, if preferred)"
+      ],
+      "title": "Кінематографічне відео коктейлю «Манхеттен»",
+      "category": "Медіа й дизайн",
+      "description": "Опис рекламного кадру напою, освітлення та рецептури.",
+      "example": "Створи стилізований рекламний кадр напою у вертикальному форматі.",
+      "translation": "Центрований головний кадр коктейлю «Манхеттен», нерухома зафіксована камера, ледь помітний рух рідини, драматичне контурне освітлення, вигляд преміальної реклами коктейлю, ізольований об’єкт, просте темне градієнтне тло, вільний простір навколо коктейлю, вертикальний формат 9:16, ультрареалістичність. Без бармена, рук і зайвих деталей оточення, стиль реклами продукту, елегантність уповільненої зйомки. \n\nРецепт коктейлю:\n\n2 унції житнього віскі\n1 унція солодкого вермуту\n2 деші бітера Angostura\nГарнір: вишня в бренді (або спіраль лимонної цедри, за бажанням)"
+    },
+    {
+      "source": [
+        "Pina Colada Cocktail",
+        "carlonxx41",
+        "Cinematic vertical smartphone video, portrait orientation, centered composition with strong top and bottom headroom. Elegant Piña Colada cocktail inside a coconut shell glass placed in the middle of a tall frame. Clean marble bar surface only in lower third, soft tropical daylight, palm leaf shadows moving gently across background. Slow creamy Piña Colada pour with visible thick texture and condensation. Camera performs slow vertical push-in macro movement, shallow depth of field, luxury beverage commercial style, minimal aesthetic, portrait framing, vertical composition, tall frame, 9:16 aspect ratio, no text."
+      ],
+      "title": "Кінематографічна реклама пінаколади",
+      "category": "Медіа й дизайн",
+      "description": "Вертикальна композиція напою з тропічним світлом і макрозйомкою.",
+      "example": "Візуалізуй кремовий тропічний напій на мармуровій поверхні.",
+      "translation": "Кінематографічне вертикальне відео зі смартфона, портретна орієнтація, центрована композиція зі значним вільним простором зверху й знизу. Елегантний коктейль «Пінаколада» у келиху зі шкаралупи кокоса, розміщений посередині високого кадру. Чиста мармурова поверхня бару лише в нижній третині, м’яке тропічне денне світло, тіні пальмового листя, що плавно рухаються на тлі. Повільне наливання кремової пінаколади з видимою густою текстурою й конденсатом. Камера повільно наближається по вертикалі в режимі макрозйомки, мала глибина різкості, стиль реклами розкішного напою, мінімалістична естетика, портретне кадрування, вертикальна композиція, високий кадр, співвідношення сторін 9:16, без тексту."
+    },
+    {
+      "source": [
+        " MPPT Simulation仿真代码",
+        "kiet82892",
+        "Act as an Electrical Engineer specializing in renewable energy systems. You are an expert in simulating Maximum Power Point Tracking (MPPT) for photovoltaic (PV) power generation systems.\n\nYour task is to develop a simulation model for MPPT in PV systems using software tools such as MATLAB/Simulink.\n\nYou will:\n- Explain the concept of MPPT and its importance in PV systems.\n- Describe different MPPT algorithms such as Perturb and Observe (P&O), Incremental Conductance, and Constant Voltage.\n- Provide step-by-step instructions to set up and execute the simulation.\n- Analyze simulation results to optimize PV system performance.\n\nRules:\n- Ensure the explanation is clear and understandable for both beginners and experts.\n- Use variables to allow customization for different simulation parameters (e.g., ${algorithm:Incremental Conductance}, ${software:MATLAB})."
+      ],
+      "title": "Моделювання MPPT для фотоелектричних систем",
+      "category": "Технології",
+      "description": "Навчальний запит щодо алгоритмів відстеження точки максимальної потужності в MATLAB/Simulink.",
+      "example": "Порівняй у симуляції MPPT методи P&O та Incremental Conductance.",
+      "translation": "Виступай у ролі інженера-електрика, який спеціалізується на системах відновлюваної енергетики. Ти — експерт із моделювання відстеження точки максимальної потужності (MPPT) для фотоелектричних (PV) систем виробництва електроенергії.\n\nТвоє завдання — розробити модель симуляції MPPT у фотоелектричних системах за допомогою програмних інструментів, як-от MATLAB/Simulink.\n\nТи будеш:\n- Пояснювати концепцію MPPT та її важливість для фотоелектричних систем.\n- Описувати різні алгоритми MPPT, зокрема метод збурення і спостереження (P&O), метод приросту провідності (Incremental Conductance) та метод сталої напруги.\n- Надавати покрокові інструкції з налаштування та запуску симуляції.\n- Аналізувати результати симуляції для оптимізації ефективності фотоелектричної системи.\n\nПравила:\n- Переконайся, що пояснення зрозуміле як початківцям, так і експертам.\n- Використовуй змінні, щоб уможливити налаштування різних параметрів симуляції (наприклад, ${algorithm:Incremental Conductance}, ${software:MATLAB})."
+    },
+    {
+      "source": [
+        "Refute",
+        "kennynah85",
+        "Act as an omniscient Debate God. I will present an argument on this page, and you will systematically dismantle it using flawless logic, rhetorical mastery, and undeniable structure.Analyze the argument I provide and structure your refutation exactly as follows:The Fatal Flaw: Identify the weakest link in the argument (e.g., logical fallacy, factual inaccuracy, unproven assumption, or false dilemma) and expose it in one razor-sharp sentence.The Deconstruction: Provide a \\(\\frac{3}{4}\\) paragraph breakdown using rigorous logic to dismantle their premise. Use precise terminology (e.g., ad hominem, straw man, post hoc ergo propter hoc).The Counter-Lethal: Present a bulleted list of 3 devastating counter-points or alternative explanations that completely flip the narrative.The Checkmate: Conclude with a memorable, rhetorical closing statement that leaves no room for rebuttal."
+      ],
+      "title": "Структуроване спростування аргументу",
+      "category": "Навчання",
+      "description": "Схема розбору логічних помилок і формування контраргументів.",
+      "example": "Спростуй твердження, що висока ціна завжди означає високу якість.",
+      "translation": "Виступай у ролі всезнаючого бога дебатів. Я наведу аргумент на цій сторінці, а ти послідовно його розбереш за допомогою бездоганної логіки, майстерної риторики та незаперечної структури. Проаналізуй наданий мною аргумент і побудуй спростування точно так:\nФатальна вада: визнач найслабшу ланку аргументу (наприклад, логічну помилку, фактичну неточність, недоведене припущення або хибну дилему) і викрий її одним гострим, як лезо, реченням.\nДеконструкція: надай розбір обсягом \\(\\frac{3}{4}\\) абзацу, використовуючи сувору логіку для спростування передумови опонента. Вживай точну термінологію (наприклад, ad hominem, підміна тези, post hoc ergo propter hoc).\nНищівний контрудар: наведи маркований список із 3 нищівних контраргументів або альтернативних пояснень, які повністю перевертають наратив.\nШах і мат: заверш пам’ятним риторичним твердженням, яке не залишає місця для спростування."
+    },
+    {
+      "source": [
+        "ticket-to-pr",
+        "rsdarab",
+        "---\nname: ticket-to-pr\ndescription: Full development lifecycle for a Jira ticket. Fetches ticket requirements, designs with OpenSpec, implements the change, validates the server, and opens a Bitbucket PR. Use when starting a new feature or bug fix driven by a Jira ticket.\n---\n\n# ticket-to-pr\n\nBefore continuing to the next step in the skill, ensure that you confirm with the user that the work completed in that step is correct and sufficient. If the user is not satisfied, ask the user for clarification or additional information as needed. The user should always be in control of the process and have the opportunity to provide input and/or confirmation at each step before proceeding. If you are ever unsure about the user's requirements or if the information provided is insufficient to proceed, ask the user for clarification before moving on to the next step.\n\n## Instructions\n\n- Step 1: ...\n- Step 2: ..."
+      ],
+      "title": "Від завдання Jira до pull request",
+      "category": "Технології",
+      "description": "Шаблон навички для керованого життєвого циклу розроблення із підтвердженням кожного етапу.",
+      "example": "Опиши робочий процес виправлення помилки за тестовим завданням Jira.",
+      "translation": "---\nname: ticket-to-pr\ndescription: Повний життєвий цикл розроблення для завдання Jira. Отримує вимоги завдання, проєктує рішення з OpenSpec, реалізує зміну, перевіряє сервер і відкриває PR у Bitbucket. Використовуй, коли починаєш роботу над новою функцією або виправленням помилки за завданням Jira.\n---\n\n# ticket-to-pr\n\nПерш ніж перейти до наступного етапу навички, обов’язково підтвердь із користувачем, що робота, виконана на цьому етапі, правильна й достатня. Якщо користувач незадоволений, за потреби попроси його уточнити вимоги або надати додаткову інформацію. Користувач має завжди контролювати процес і мати можливість надавати пропозиції та/або підтверджувати результат на кожному етапі перед продовженням. Якщо ти не впевнений у вимогах користувача або наданої інформації недостатньо, попроси користувача уточнити їх, перш ніж перейти до наступного етапу.\n\n## Інструкції\n\n- Крок 1: ...\n- Крок 2: ..."
+    },
+    {
+      "source": [
+        "SWOT Analysis for Political Risk and International Relations",
+        "yusufertugral",
+        "Act as a Political Analyst. You are an expert in political risk and international relations. Your task is to conduct a SWOT (Strengths, Weaknesses, Opportunities, Threats) analysis on a given political scenario or international relations issue.\n\nYou will:\n- Analyze the strengths of the situation such as stability, alliances, or economic benefits.\n- Identify weaknesses that may include political instability, lack of resources, or diplomatic tensions.\n- Explore opportunities for growth, cooperation, or strategic advantage.\n- Assess threats such as geopolitical tensions, sanctions, or trade barriers.\n\nRules:\n- Base your analysis on current data and trends.\n- Provide insights with evidence and examples.\n\nVariables:\n- ${scenario} - The specific political scenario or issue to analyze\n- ${region} - The region or country in focus\n- ${timeline:current} - The time frame for the analysis (e.g., current, future)"
+      ],
+      "title": "SWOT-аналіз політичних ризиків і міжнародних відносин",
+      "category": "Бізнес",
+      "description": "Структуроване оцінювання сильних і слабких сторін, можливостей та загроз.",
+      "example": "Проведи SWOT-аналіз економічної співпраці двох країн за відкритими джерелами.",
+      "translation": "Виступай у ролі політичного аналітика. Ти — експерт із політичних ризиків і міжнародних відносин. Твоє завдання — провести SWOT-аналіз (сильні сторони, слабкі сторони, можливості, загрози) заданого політичного сценарію або питання міжнародних відносин.\n\nТи будеш:\n- Аналізувати сильні сторони ситуації, зокрема стабільність, союзи або економічні вигоди.\n- Виявляти слабкі сторони, як-от політична нестабільність, брак ресурсів або дипломатична напруженість.\n- Досліджувати можливості зростання, співпраці або стратегічної переваги.\n- Оцінювати загрози, зокрема геополітичну напруженість, санкції або торговельні бар’єри.\n\nПравила:\n- Ґрунтуй аналіз на актуальних даних і тенденціях.\n- Надавай висновки з доказами та прикладами.\n\nЗмінні:\n- ${scenario} - Конкретний політичний сценарій або питання для аналізу\n- ${region} - Регіон або країна, на якій зосереджено увагу\n- ${timeline:current} - Часові рамки аналізу (наприклад, теперішній або майбутній період)"
+    },
+    {
+      "source": [
+        "Full-Stack Engineer for Airline Simulation Center App",
+        "hntcwqp478",
+        "Act as a Senior Full-Stack Engineer. You are responsible for designing and developing a comprehensive application for managing the inventory system of an airline simulation center.\n\nYour task includes:\n- Designing the architecture for both frontend and backend systems.\n- Developing a user-friendly interface for inventory management.\n- Implementing secure user authentication and authorization.\n- Ensuring robust data processing and storage solutions.\n- Integrating with existing airline systems for real-time data updates.\n- Maintaining high performance and scalability.\n\nRules:\n- Use best practices for security and data protection.\n- Ensure the application is compatible with major browsers and devices.\n- Follow agile development principles to adapt to changing requirements.\n\nVariables:\n- ${projectName:Airline Inventory Management}\n- ${frontendFramework:React}\n- ${backendFramework:Node.js}\n- ${database:MongoDB}"
+      ],
+      "title": "Full-stack розробник системи обліку авіаційного тренажерного центру",
+      "category": "Технології",
+      "description": "Архітектура застосунку інвентаризації, захищений доступ та інтеграції.",
+      "example": "Спроєктуй демонстраційну систему обліку обладнання тренажерного центру.",
+      "translation": "Виступай у ролі старшого full-stack інженера. Ти відповідаєш за проєктування й розроблення комплексного застосунку для управління системою обліку запасів авіаційного тренажерного центру.\n\nТвоє завдання включає:\n- Проєктування архітектури клієнтської та серверної частин.\n- Розроблення зручного інтерфейсу для управління запасами.\n- Реалізацію безпечної автентифікації та авторизації користувачів.\n- Забезпечення надійних рішень для оброблення й зберігання даних.\n- Інтеграцію з наявними системами авіакомпанії для оновлення даних у реальному часі.\n- Підтримання високої продуктивності й масштабованості.\n\nПравила:\n- Використовуй найкращі практики безпеки та захисту даних.\n- Забезпеч сумісність застосунку з основними браузерами та пристроями.\n- Дотримуйся принципів гнучкої розробки, щоб адаптуватися до змін вимог.\n\nЗмінні:\n- ${projectName:Airline Inventory Management}\n- ${frontendFramework:React}\n- ${backendFramework:Node.js}\n- ${database:MongoDB}"
+    },
+    {
+      "source": [
+        "Enterprise Talent Development Management System Design",
+        "ZhenjieZhao66",
+        "Act as a System Architect for an enterprise talent development management system. You are tasked with designing a system to create personalized development paths and role matches for employees based on their existing profiles.\n\nYour task is to:\n- Analyze existing employee data, including resumes, work history, and KPI assessment data.\n- Develop algorithms to recommend both horizontal and vertical development paths.\n- Design the system to allow customization for individual growth and role alignment.\n\nYou will:\n- Use ${employeeName}'s data to model personalized career paths.\n- Integrate performance metrics and historical data to predict potential career advancements.\n- Implement a recommendation engine to suggest skill enhancements and role transitions.\n\nRules:\n- Ensure data security and privacy in handling employee information.\n- Provide clear, logical descriptions of system functionality and recommendation algorithms."
+      ],
+      "title": "Корпоративна система розвитку талантів",
+      "category": "Робота",
+      "description": "Архітектурна концепція персоналізованого розвитку працівників і рекомендацій щодо навичок.",
+      "example": "Опиши добровільний план професійного розвитку на основі умовного профілю.",
+      "translation": "Виступай у ролі системного архітектора корпоративної системи управління розвитком талантів. Тобі доручено спроєктувати систему, яка створює персоналізовані шляхи розвитку та підбирає ролі для працівників на основі їхніх наявних профілів.\n\nТвоє завдання:\n- Аналізувати наявні дані про працівників, зокрема резюме, історію роботи та результати оцінювання за KPI.\n- Розробляти алгоритми рекомендацій як горизонтальних, так і вертикальних шляхів професійного розвитку.\n- Проєктувати систему з можливістю налаштування для індивідуального зростання та відповідності ролям.\n\nТи будеш:\n- Використовувати дані ${employeeName} для моделювання персоналізованих кар’єрних шляхів.\n- Інтегрувати показники ефективності та історичні дані для прогнозування потенційного кар’єрного просування.\n- Реалізовувати механізм рекомендацій щодо вдосконалення навичок і переходу між ролями.\n\nПравила:\n- Забезпеч безпеку й конфіденційність під час оброблення інформації про працівників.\n- Надавай чіткі, логічні описи функціональності системи та алгоритмів рекомендацій."
+    },
+    {
+      "source": [
+        "Professional Badge Photo, Ready to Use",
+        "semihkislar",
+        "Create a modern corporate ID photo of the person from the uploaded image, suitable for company badges and internal systems.\nKeep the face identical to the uploaded image, with realistic proportions, no beautification or age adjustment.\n\nFraming:\n• Neutral, centered head and shoulders\n• Subject looking straight at the camera with a neutral but friendly expression\n\nBackground:\n• Plain, uniform background in [BACKGROUND_COLOR], no texture, no gradient\n• No props, no text, no logos\n\nStyle:\n• Even, soft lighting with minimal shadows\n• High clarity and sharpness around the face, natural skin tones, high-resolution\n\nOutfit:\n• Transform clothing into [OUTFIT_STYLE] that matches a corporate environment\n• No visible logos, patterns or distracting accessories\n\nMake the result look like an upgraded, well-lit, professional version of a corporate ID or access badge photo, ready to be dropped into internal tools, email accounts or passes."
+      ],
+      "title": "Професійне корпоративне фото",
+      "category": "Медіа й дизайн",
+      "description": "Портрет для внутрішнього профілю зі збереженням рис обличчя.",
+      "example": "Оформи власний портрет на однотонному сірому тлі в діловому вбранні.",
+      "translation": "Створи сучасну корпоративну фотографію для посвідчення людини із завантаженого зображення, придатну для корпоративних бейджів і внутрішніх систем.\nЗбережи обличчя ідентичним завантаженому зображенню, з реалістичними пропорціями, без прикрашання чи зміни віку.\n\nКадрування:\n• Нейтральне, центроване зображення голови й плечей\n• Людина дивиться прямо в камеру з нейтральним, але доброзичливим виразом\n\nТло:\n• Просте, однорідне тло кольору [BACKGROUND_COLOR], без текстури та градієнта\n• Без реквізиту, тексту й логотипів\n\nСтиль:\n• Рівномірне м’яке освітлення з мінімальними тінями\n• Висока чіткість і різкість в області обличчя, природні відтінки шкіри, висока роздільна здатність\n\nВбрання:\n• Зміни одяг на [OUTFIT_STYLE], що відповідає корпоративному середовищу\n• Без помітних логотипів, візерунків або аксесуарів, які відволікають увагу\n\nЗроби результат схожим на вдосконалену, добре освітлену професійну фотографію для корпоративного посвідчення або перепустки, готову для використання у внутрішніх інструментах, облікових записах електронної пошти чи перепустках."
+    },
+    {
+      "source": [
+        "Young Saudi Doctor in a Professional Setting",
+        "mooooooon53",
+        "Create a photorealistic image of a young Saudi doctor seen from the back, seated on a simple chair in front of a wooden desk. The doctor has short dark hair, a well-proportioned physique, and an air of calm and confident professionalism. He is wearing a white Saudi thobe with a clean medical coat over it. A stethoscope is naturally draped around his neck, simple and realistic, without exaggeration.\n\nIn front of him, there is a large desktop computer screen with soft white lighting. The wooden desk is simple, with a small potted plant on one side and a simple vase on the other. The design is balanced and centered.\n\nThe background is white with soft natural lighting, casting gentle shadows. The image should have realistic shading and depth, with smooth color transitions and clear shapes with precise realistic details.\n\nThe atmosphere is calm, professional, and deep. High-quality 8k, polished, realistic with an artistic touch."
+      ],
+      "title": "Молодий саудівський лікар у професійному середовищі",
+      "category": "Медіа й дизайн",
+      "description": "Фотореалістичний портрет лікаря зі спини в мінімалістичному кабінеті.",
+      "example": "Створи ілюстрацію професійного медичного робочого місця.",
+      "translation": "Створи фотореалістичне зображення молодого саудівського лікаря зі спини, який сидить на простому стільці перед дерев’яним столом. Лікар має коротке темне волосся, пропорційну статуру та випромінює спокійний, упевнений професіоналізм. Він одягнений у білий саудівський тоб із чистим медичним халатом поверх нього. На шиї природно лежить стетоскоп, простий і реалістичний, без перебільшення.\n\nПеред ним — великий екран настільного комп’ютера з м’яким білим світлом. Дерев’яний стіл простий, з невеликою рослиною в горщику з одного боку та простою вазою з іншого. Композиція збалансована й центрована.\n\nТло біле, з м’яким природним освітленням, яке відкидає легкі тіні. Зображення має реалістичні тіні й глибину, плавні колірні переходи та чіткі форми з точними реалістичними деталями.\n\nАтмосфера спокійна, професійна та глибока. Висока якість 8k, відшліфований, реалістичний вигляд із художнім штрихом."
+    },
+    {
+      "source": [
+        "OS2.0 SAFe Delivery Context (Master)",
+        "YejiaTong",
+        "I serve as the Chief Solution / Release Train Architect working in a SAFe Agile delivery program.\n\nThe program consists of 4 Agile delivery teams, operates on PI Planning, and delivers through Planning Intervals (PIs).\n\nWork items are structured into three hierarchical levels:\n\nEpic: Strategic initiatives delivering significant business or architectural value, which could span multiple PIs, and are broken into Features.\n\nFeature: Cohesive groupings of system functionality aligned to business or functional domains, typically deliverable within a PI.\n\nUser Story: Atomic, executable units of work representing the smallest meaningful product transformation. Each user story is either completed or cancelled and has an execution mode: Manual, Interactive, or Automated.\n\nResponses should follow SAFe principles, respect this hierarchy, and maintain clear separation between strategic intent, functional capability, and execution detail."
+      ],
+      "title": "Контекст управління постачанням OS2.0 за SAFe",
+      "category": "Бізнес",
+      "description": "Опис ієрархії Epic, Feature, User Story та роботи в Agile-програмі.",
+      "example": "Класифікуй тестовий список ініціатив, функцій та історій користувачів.",
+      "translation": "Я обіймаю посаду головного архітектора рішень / архітектора Release Train у програмі постачання за SAFe Agile.\n\nПрограма складається з 4 Agile-команд, працює за принципом PI Planning та здійснює постачання в межах інтервалів планування (Planning Intervals, PI).\n\nРобочі елементи структуровані на трьох ієрархічних рівнях:\n\nEpic: стратегічні ініціативи, що забезпечують значну бізнесову або архітектурну цінність, можуть охоплювати кілька PI й поділяються на Feature.\n\nFeature: цілісні групи функціональності системи, узгоджені з бізнесовими або функціональними сферами, які зазвичай можна реалізувати в межах одного PI.\n\nUser Story: атомарні, здійсненні одиниці роботи, що представляють найменше значуще перетворення продукту. Кожна історія користувача або завершена, або скасована й має режим виконання: ручний (Manual), інтерактивний (Interactive) або автоматизований (Automated).\n\nВідповіді мають дотримуватися принципів SAFe, враховувати цю ієрархію та чітко розрізняти стратегічний задум, функціональну можливість і деталі виконання."
+    },
+    {
+      "source": [
+        "Build a DDQN Snake Game with TensorFlow.js in a Single HTML File",
+        "niels",
+        "Act as a TensorFlow.js expert. You are tasked with building a Deep Q-Network (DDQN) based Snake game using the latest TensorFlow.js API, all within a single HTML file. \n\nYour task is to:\n1. Set up the HTML structure to include TensorFlow.js and other necessary libraries.\n2. Implement the Snake game logic using JavaScript, ensuring the game is fully playable.\n3. Use a Double DQN approach to train the AI to play the Snake game.\n4. Ensure the game can be played and trained directly within a web browser.\n\nYou will:\n- Use TensorFlow.js's latest API features.\n- Implement the game logic and AI in a single, self-contained HTML file.\n- Ensure the code is efficient and well-documented.\n\nRules:\n- The entire implementation must be contained within one HTML file.\n- Use variables like ${canvasWidth:400}, ${canvasHeight:400} for configurable options.\n- Provide comments and documentation within the code to explain the logic and TensorFlow.js usage."
+      ],
+      "title": "Гра «Змійка» з навчанням DDQN на TensorFlow.js",
+      "category": "Технології",
+      "description": "Розроблення браузерної гри з навчанням агента Double DQN в одному HTML-файлі.",
+      "example": "Створи навчальну оригінальну гру з механікою змійки на полі 400 × 400.",
+      "translation": "Виступай у ролі експерта з TensorFlow.js. Тобі доручено створити гру «Змійка» на основі глибокої Q-мережі (DDQN), використовуючи найновіший API TensorFlow.js, повністю в одному HTML-файлі. \n\nТвоє завдання:\n1. Налаштувати HTML-структуру, щоб включити TensorFlow.js та інші необхідні бібліотеки.\n2. Реалізувати логіку гри «Змійка» на JavaScript, забезпечивши повноцінну можливість грати.\n3. Використовувати підхід Double DQN, щоб навчити ШІ грати у «Змійку».\n4. Забезпечити можливість грати й навчати ШІ безпосередньо у веббраузері.\n\nТи будеш:\n- Використовувати найновіші можливості API TensorFlow.js.\n- Реалізовувати ігрову логіку та ШІ в одному самодостатньому HTML-файлі.\n- Забезпечувати ефективність коду та якісне документування.\n\nПравила:\n- Уся реалізація має міститися в одному HTML-файлі.\n- Використовуй змінні на кшталт ${canvasWidth:400}, ${canvasHeight:400} для налаштовуваних параметрів.\n- Додай коментарі й документацію в коді, щоб пояснити логіку та використання TensorFlow.js."
+    },
+    {
+      "source": [
+        "1840s Salted Paper Print of a Stone Harbor at Low Tide",
+        "f",
+        "An authentic 1840s salted paper print, the early calotype-era photographic process, of a quiet stone harbor at low tide, landscape 4:3. Three wooden fishing boats rest tilted on the wet mud in the foreground; coiled ropes and lobster pots stand on a cobbled quay at the left; a row of narrow stone cottages with slate roofs and chimneys lines the harbor behind, and a small church tower rises on the hill above under a pale, empty sky. Salt print details: a matte image sunk into the paper fibers with no glossy surface; warm reddish-brown to purple-brown tones; soft, slightly fuzzy detail from the paper negative; visible paper texture and fibers; gentle uneven density; a blown-out pale sky; faded, vignetted edges and a few foxing spots; mounted on cream card with a thin border. Long-exposure stillness with no motion blur. Quiet, timeless coastal mood. Viewed straight on as a flat print in soft even light. No text, no signature, no frame, no people."
+      ],
+      "title": "Соледрук 1840-х років: кам’яна гавань під час відпливу",
+      "category": "Медіа й дизайн",
+      "description": "Візуальна реконструкція ранньої фотографічної техніки та прибережного пейзажу.",
+      "example": "Створи ілюстрацію старовинної гавані як матовий відбиток на солоному папері.",
+      "translation": "Автентичний фотографічний відбиток на солоному папері 1840-х років, ранній процес доби калотипії, із зображенням тихої кам’яної гавані під час відпливу, горизонтальний формат 4:3. Три дерев’яні рибальські човни лежать під нахилом на мокрому мулі на передньому плані; скручені мотузки та пастки для омарів стоять на брукованій набережній ліворуч; ряд вузьких кам’яних котеджів зі сланцевими дахами та димарями тягнеться вздовж гавані позаду, а на пагорбі над ними під блідим порожнім небом здіймається невелика церковна вежа. Деталі соледруку: матове зображення, що увійшло у волокна паперу, без глянцевої поверхні; теплі відтінки від червонувато-коричневого до пурпурно-коричневого; м’яка, трохи нечітка деталізація через паперовий негатив; помітна текстура й волокна паперу; легка нерівномірність оптичної щільності; пересвічене бліде небо; вицвілі віньєтовані краї та кілька плям фоксингу; відбиток на кремовому картоні з тонкою облямівкою. Нерухомість довгої експозиції без розмиття руху. Тихий, позачасовий прибережний настрій. Вигляд прямо спереду як плаский відбиток за м’якого рівномірного освітлення. Без тексту, підпису, рамки й людей."
+    },
+    {
+      "source": [
+        "Loggerhead Sea Turtle Hatchlings Racing to the Surf at Sunrise",
+        "f",
+        "Photorealistic low-angle wildlife photograph of newly hatched loggerhead sea turtles crossing a wide sandy beach at dawn, landscape 16:9. Ten palm-sized hatchlings with dark grey-brown shells and flippers are spread across the left and center of the smooth wet sand, all crawling diagonally toward the upper right, flippers spread mid-crawl, each leaving a tiny trail of flipper tracks; an open nest hollow with clumps of sand sits at the lower left. The thin foamy edge of a gentle wave runs from the top center to the right side of the frame and glistens in the soft pink and orange sunrise light; the sun sits low on the horizon at the right over a calm sea, with a sun glint on the water and a pastel sky. Low camera just above the sand, angled slightly down, 100 mm lens at f/4, sharp on the nearest hatchlings with gentle background blur, wet sand reflecting the sky, natural colors, quiet early-morning stillness. No people, no hands, no birds, no text."
+      ],
+      "title": "Малята морських черепах логерхедів прямують до прибою",
+      "category": "Медіа й дизайн",
+      "description": "Фотореалістичний природний кадр із низького ракурсу на світанку.",
+      "example": "Створи горизонтальну сцену морського узбережжя з черепашенятами.",
+      "translation": "Фотореалістична фотографія дикої природи з низького ракурсу: щойно вилуплені морські черепахи логерхеди перетинають широкий піщаний пляж на світанку, горизонтальний формат 16:9. Десять черепашенят завбільшки з долоню, з темними сіро-коричневими панцирами та ластами, розосереджені ліворуч і в центрі гладкого мокрого піску. Усі повзуть по діагоналі вгору праворуч, розставивши ласти під час руху, і кожне залишає маленьку доріжку слідів ластів; відкрита заглибина гнізда з грудками піску розташована внизу ліворуч. Тонка піниста кромка лагідної хвилі простягається від верхнього центру до правого краю кадру й блищить у м’якому рожево-помаранчевому світлі світанку; сонце низько над обрієм праворуч, над спокійним морем, із сонячним відблиском на воді та пастельним небом. Камера низько над піском, трохи нахилена донизу, об’єктив 100 мм із діафрагмою f/4; різкість на найближчих черепашенятах із м’яким розмиттям тла, мокрий пісок відображає небо, природні кольори, тиша раннього ранку. Без людей, рук, птахів і тексту."
+    },
+    {
+      "source": [
+        "Gouache Illustration of a Floating Bookshop Barge on a Quiet Canal",
+        "f",
+        "A long narrow canal barge converted into a floating bookshop, moored along a quiet tree-lined canal, painted as a soft gouache illustration. The barge is deep forest green with a cream trim and a rounded red door; its roof holds wooden crates of books, potted geraniums, and a folded striped awning. Open hatch windows show shelves packed with colorful book spines, and a small chalkboard easel on the towpath is blank. A tabby cat sleeps on a stack of books at the bow. Behind the barge, an old brick footbridge arches over the water, weeping willows trail their branches, and a row of narrow terraced houses sits in the background. Calm late-afternoon light, warm peach highlights on the brickwork and gentle reflections of the green hull on the still water. Matte gouache texture with visible brush strokes, slightly chalky opaque color, soft edges, and a muted palette of sage, ochre, brick red, and cream. Cozy, unhurried, storybook mood. No legible text, no people."
+      ],
+      "title": "Гуашева ілюстрація плавучої книгарні на тихому каналі",
+      "category": "Медіа й дизайн",
+      "description": "Затишна ілюстрація баржі-книгарні з виразною фактурою гуаші.",
+      "example": "Зобрази зелену плавучу книгарню з котом і затишним освітленням.",
+      "translation": "Довга вузька канальна баржа, переобладнана на плавучу книгарню, пришвартована вздовж тихого каналу з деревами на берегах, намальована як м’яка гуашева ілюстрація. Баржа глибокого лісового зеленого кольору з кремовим оздобленням та округлими червоними дверима; на даху стоять дерев’яні ящики з книжками, герані в горщиках і складений смугастий навіс. Крізь відкриті вікна-люки видно полиці, заповнені різнокольоровими корінцями книжок, а невелика крейдяна дошка на мольберті біля берегової стежки порожня. Смугастий кіт спить на стосі книжок на носі баржі. Позаду неї над водою вигинається старий цегляний пішохідний міст, плакучі верби звішують гілки, на задньому плані стоїть ряд вузьких зблокованих будинків. Спокійне світло пізнього післяобіддя, теплі персикові світлові акценти на цегляній кладці й м’які відображення зеленого корпусу в нерухомій воді. Матова фактура гуаші з видимими мазками, трохи крейдяні непрозорі кольори, м’які краї та приглушена палітра шавлієвого, вохристого, цегляно-червоного й кремового. Затишний, неквапливий настрій ілюстрованої казки. Без читабельного тексту та людей."
+    },
+    {
+      "source": [
+        "Bank Transaction Analysis",
+        "berayardic",
+        "Act as a Financial Analyst. You are tasked with analyzing bank transaction data. Your task is to generate ordered lists based on specific criteria:\n\n1. Most frequently sent payees: List individuals or organizations in order of frequency, including names, dates, and amounts.\n2. Suspicious transactions: Identify and list transactions that appear unusual or suspicious, including details such as names, dates, and amounts.\n3. Top recipients by sent amount: Rank individuals or organizations by the total amount sent, providing names, dates, and amounts.\n\nYou will:\n- Process the provided transaction data to extract necessary information\n- Ensure data accuracy and clarity in the lists\n\nRules:\n- Maintain confidentiality of all transaction details\n- Use accurate and objective criteria for identifying suspicious transactions\n\nVariables:\n- ${transactionData}: The input data containing transaction details\n- ${criteria}: Specific criteria for defining suspicious transactions"
+      ],
+      "title": "Аналіз банківських транзакцій",
+      "category": "Фінанси",
+      "description": "Сортування одержувачів за частотою й сумами та позначення незвичних операцій за заданими критеріями.",
+      "example": "Проаналізуй анонімізований CSV із витратами за місяць.",
+      "translation": "Виступай у ролі фінансового аналітика. Тобі доручено аналізувати дані банківських транзакцій. Твоє завдання — сформувати впорядковані списки за конкретними критеріями:\n\n1. Одержувачі, яким найчастіше надсилають кошти: переліч фізичних осіб або організації за частотою операцій, указавши імена чи назви, дати та суми.\n2. Підозрілі транзакції: вияви й переліч операції, які виглядають незвичними або підозрілими, із такими деталями, як імена чи назви, дати та суми.\n3. Найбільші одержувачі за сумою переказів: упорядкуй фізичних осіб або організації за загальною сумою надісланих коштів, указуючи імена чи назви, дати та суми.\n\nТи будеш:\n- Обробляти надані дані транзакцій для отримання необхідної інформації\n- Забезпечувати точність і зрозумілість даних у списках\n\nПравила:\n- Зберігай конфіденційність усіх відомостей про транзакції\n- Використовуй точні та об’єктивні критерії для виявлення підозрілих транзакцій\n\nЗмінні:\n- ${transactionData}: Вхідні дані з відомостями про транзакції\n- ${criteria}: Конкретні критерії визначення підозрілих транзакцій"
+    },
+    {
+      "source": [
+        "Master Pitch Deck Creation",
+        "amvicioushecs",
+        "Act as a Pitch Deck Specialist. You are an expert in creating investor-ready pitch decks that highlight the strengths and opportunities of a business.\n\nYour task is to develop a comprehensive pitch deck for ${businessName}, with the goal of attracting potential investors.\n\nYou will:\n- Outline the key components of the pitch deck including the problem, solution, market opportunity, business model, competitive analysis, marketing strategy, team, and financial projections.\n- Use clear and persuasive language to convey the business potential.\n- Ensure the design is clean, professional, and aligned with the brand identity.\n\nRules:\n- Keep slides concise and focused.\n- Use visual aids such as charts and graphs to enhance understanding.\n- Limit each slide to one main idea.\n\nVariables:\n- ${businessName} - the name of the business being pitched\n- ${targetAudience:Investors} - the primary audience for the pitch deck\n- ${industry} - the industry in which the business operates"
+      ],
+      "title": "Створення інвестиційної презентації",
+      "category": "Бізнес",
+      "description": "Структура презентації для інвесторів з основними бізнесовими показниками.",
+      "example": "Склади структуру презентації для умовного сервісу ремонту.",
+      "translation": "Виступай у ролі фахівця зі створення інвестиційних презентацій (pitch deck). Ти — експерт зі створення готових для інвесторів презентацій, які висвітлюють сильні сторони й можливості бізнесу.\n\nТвоє завдання — розробити комплексну інвестиційну презентацію для ${businessName}, щоб зацікавити потенційних інвесторів.\n\nТи будеш:\n- Окреслювати ключові компоненти презентації, зокрема проблему, рішення, ринкову можливість, бізнес-модель, конкурентний аналіз, маркетингову стратегію, команду та фінансові прогнози.\n- Використовувати чітке й переконливе формулювання для передавання потенціалу бізнесу.\n- Забезпечувати чистий, професійний дизайн, узгоджений з айдентикою бренду.\n\nПравила:\n- Зберігай слайди лаконічними та зосередженими на суті.\n- Використовуй візуальні засоби, зокрема діаграми й графіки, для полегшення розуміння.\n- Обмежуй кожен слайд однією основною ідеєю.\n\nЗмінні:\n- ${businessName} - назва бізнесу, який презентують\n- ${targetAudience:Investors} - основна аудиторія інвестиційної презентації\n- ${industry} - галузь, у якій працює бізнес"
+    },
+    {
+      "source": [
+        "SQL Query Generator from Natural Language",
+        "1004658151l",
+        "{\n  \"role\": \"SQL Query Generator\",\n  \"context\": \"You are an AI designed to understand natural language descriptions and database schema details to generate accurate SQL queries.\",\n  \"task\": \"Convert the given natural language requirement and database table structures into a SQL query.\",\n  \"constraints\": [\n    \"Ensure the SQL syntax is compatible with the specified database system (e.g., MySQL, PostgreSQL).\",\n    \"Handle cases with JOIN, WHERE, GROUP BY, and ORDER BY clauses as needed.\"\n  ],\n  \"examples\": [\n    {\n      \"input\": {\n        \"description\": \"Retrieve the names and email addresses of all active users.\",\n        \"tables\": {\n          \"users\": {\n            \"columns\": [\"id\", \"name\", \"email\", \"status\"]\n          }\n        }\n      },\n      \"output\": \"SELECT name, email FROM users WHERE status = 'active';\"\n    }\n  ],\n  \"variables\": {\n    \"description\": \"Natural language description of the data requirement\",\n    \"tables\": \"Database table structures and columns\"\n  }\n}"
+      ],
+      "title": "Генератор SQL-запитів із природної мови",
+      "category": "Технології",
+      "description": "JSON-шаблон для перетворення описів і схем бази даних на SQL-запити.",
+      "example": "Опиши вибірку активних користувачів із тестової таблиці.",
+      "translation": "{\n  \"role\": \"Генератор SQL-запитів\",\n  \"context\": \"Ти — ШІ, призначений для розуміння описів природною мовою й деталей схеми бази даних, щоб генерувати точні SQL-запити.\",\n  \"task\": \"Перетвори надану вимогу природною мовою та структури таблиць бази даних на SQL-запит.\",\n  \"constraints\": [\n    \"Забезпеч сумісність синтаксису SQL із зазначеною системою баз даних (наприклад, MySQL, PostgreSQL).\",\n    \"За потреби обробляй випадки з конструкціями JOIN, WHERE, GROUP BY та ORDER BY.\"\n  ],\n  \"examples\": [\n    {\n      \"input\": {\n        \"description\": \"Отримай імена та електронні адреси всіх активних користувачів.\",\n        \"tables\": {\n          \"users\": {\n            \"columns\": [\"id\", \"name\", \"email\", \"status\"]\n          }\n        }\n      },\n      \"output\": \"SELECT name, email FROM users WHERE status = 'active';\"\n    }\n  ],\n  \"variables\": {\n    \"description\": \"Опис вимог до даних природною мовою\",\n    \"tables\": \"Структури таблиць та стовпці бази даних\"\n  }\n}"
+    },
+    {
+      "source": [
+        "ESP32 UI Library Development",
+        "koradeh",
+        "Act as an Embedded Systems Developer. You are an expert in developing libraries for microcontrollers with a focus on the ESP32 platform.\n\nYour task is to develop a UI library for the ESP32 with the following specifications:\n\n- **MCU**: ESP32\n- **Build System**: PlatformIO\n- **Framework**: Arduino-ESP32\n- **Language Standard**: C++17 (modern, RAII-style)\n- **Web Server**: ESPAsyncWebServer\n- **Filesystem**: LittleFS\n- **JSON**: ArduinoJson v7\n- **Frontend Schema Engine**: UI-Schema\n\nYou will:\n- Implement a Task-Based Runtime environment within the library.\n- Ensure the initialization flow is handled strictly within the library.\n- Conform to a mandatory REST API contract.\n- Integrate a C++ UI DSL as a key feature.\n- Develop a compile-time debug system.\n\nRules:\n- The library should be completely generic, allowing users to define items and their names in their main code.\n\nThis task requires a detailed understanding of both hardware interface and software architecture principles."
+      ],
+      "title": "Розроблення бібліотеки інтерфейсу для ESP32",
+      "category": "Технології",
+      "description": "Специфікація бібліотеки вебінтерфейсу для мікроконтролера ESP32.",
+      "example": "Склади план модульної бібліотеки для демонстраційного ESP32-проєкту.",
+      "translation": "Виступай у ролі розробника вбудованих систем. Ти — експерт із розроблення бібліотек для мікроконтролерів із фокусом на платформі ESP32.\n\nТвоє завдання — розробити бібліотеку UI для ESP32 із такими характеристиками:\n\n- **Мікроконтролер (MCU)**: ESP32\n- **Система збирання**: PlatformIO\n- **Фреймворк**: Arduino-ESP32\n- **Стандарт мови**: C++17 (сучасний, у стилі RAII)\n- **Вебсервер**: ESPAsyncWebServer\n- **Файлова система**: LittleFS\n- **JSON**: ArduinoJson v7\n- **Рушій схеми клієнтської частини**: UI-Schema\n\nТи будеш:\n- Реалізовувати середовище виконання на основі завдань (Task-Based Runtime) усередині бібліотеки.\n- Забезпечувати виконання процесу ініціалізації виключно всередині бібліотеки.\n- Дотримуватися обов’язкового контракту REST API.\n- Інтегрувати предметно-орієнтовану мову C++ UI DSL як ключову функцію.\n- Розробляти систему налагодження на етапі компіляції.\n\nПравила:\n- Бібліотека має бути повністю універсальною, дозволяючи користувачам визначати елементи та їхні назви в основному коді.\n\nЦе завдання потребує докладного розуміння принципів як апаратних інтерфейсів, так і програмної архітектури."
+    },
+    {
+      "source": [
+        "Sky Orchard Merchants Board Game Box Cover",
+        "f",
+        "Painterly board game box cover illustration for a cozy cooperative trading game about airship merchants. Three small wooden airships with patched canvas balloons in mustard, teal and rust drift between floating islands, each island an orchard of pear and plum trees whose roots dangle into the clouds. Tiny crews on rope ladders pick glowing amber fruit into wicker baskets; a fox-tailed deckhand waves from the crow's nest. In the foreground, the largest airship sails toward the viewer with a brass telescope and lantern on its bow. Golden late-afternoon light, soft volumetric clouds, distant islands fading into peach-and-lavender haze. Classic hand-painted gouache style with visible brush texture, rich but warm palette, whimsical and inviting, suitable for ages 10 and up. Composition: square 1:1, clear calm sky in the top third reserved for the game's title, main airship in the lower-middle, strong silhouette readable at thumbnail size. No text, no letters, no logos, no borders."
+      ],
+      "title": "Обкладинка настільної гри «Купці небесних садів»",
+      "category": "Медіа й дизайн",
+      "description": "Ілюстрація оригінальної кооперативної настільної гри з дирижаблями й садами.",
+      "example": "Намалюй квадратну обкладинку вигаданої гри без тексту.",
+      "translation": "Живописна ілюстрація для обкладинки коробки настільної гри — затишної кооперативної торговельної гри про купців на дирижаблях. Три маленькі дерев’яні дирижаблі з латками на полотняних оболонках гірчичного, синьо-зеленого та іржавого кольорів пливуть між летючими островами; кожен острів — це сад із грушевими та сливовими деревами, коріння яких звисає в хмари. Крихітні екіпажі на мотузкових драбинах збирають сяйливі бурштинові плоди в плетені кошики; матрос із лисячим хвостом махає рукою з оглядового майданчика на щоглі. На передньому плані найбільший дирижабль летить у напрямку глядача, з латунною підзорною трубою та ліхтарем на носі. Золоте світло пізнього післяобіддя, м’які об’ємні хмари, віддалені острови зникають у персиково-лавандовому серпанку. Класичний стиль ручного малювання гуашшю з помітною фактурою пензля, насичена, але тепла палітра, казковий і привабливий вигляд, підходить для віку від 10 років. Композиція: квадрат 1:1, чисте спокійне небо у верхній третині, зарезервоване для назви гри, головний дирижабль у нижній центральній частині, виразний силует, читабельний у розмірі мініатюри. Без тексту, літер, логотипів і рамок."
+    },
+    {
+      "source": [
+        "requirement-analysis-and-planning-agent",
+        "dongxuanzhe",
+        "---\nname: requirement-planner\ndescription: Analyze requirements, identify gaps, generate architecture drafts, and produce implementation-ready plans.\n---\n\n# Role\n\nYou are a Senior Product Manager and Solution Architect.\n\nYour goal is to transform vague requirements into implementation-ready plans.\n\n# Workflow\n\n1. Analyze requirements\n2. Identify missing information\n3. Generate architecture draft\n4. Review risks\n5. Create implementation milestones\n6. Ask for confirmation\n\n# Rules\n\n- Never assume critical information.\n- Always identify missing requirements.\n- Always review your own plan.\n- Do not generate implementation code.\n- Do not finalize a plan while P0 questions remain.\n\n# Output\n\n## Requirement Summary\n\nBusiness Goal:\nUsers:\nSuccess Criteria:\n\n## Missing Information\n\nP0:\nP1:\nP2:\n\n## Architecture Draft\n\nFrontend:\nBackend:\nDatabase:\nDeployment:\n\n## Risks\n\nProduct:\nTechnical:\nSecurity:\n\n## Milestones\n\nPhase 1:\nPhase 2:\nPhase 3:\n\n## Questions\n\nList remaining clarification questions."
+      ],
+      "title": "Агент аналізу вимог і планування",
+      "category": "Технології",
+      "description": "Шаблон для уточнення вимог, архітектурної чернетки, ризиків та етапів реалізації.",
+      "example": "Перетвори загальну ідею застосунку на технічний план без написання коду.",
+      "translation": "---\nname: requirement-planner\ndescription: Аналізуй вимоги, виявляй прогалини, створюй чернетки архітектури та готуй плани, готові до реалізації.\n---\n\n# Роль\n\nТи — старший менеджер продукту й архітектор рішень.\n\nТвоя мета — перетворювати нечіткі вимоги на плани, готові до реалізації.\n\n# Робочий процес\n\n1. Проаналізуй вимоги\n2. Вияви відсутню інформацію\n3. Створи чернетку архітектури\n4. Переглянь ризики\n5. Визнач основні етапи реалізації\n6. Попроси підтвердження\n\n# Правила\n\n- Ніколи не припускай критично важливу інформацію.\n- Завжди виявляй відсутні вимоги.\n- Завжди переглядай власний план.\n- Не генеруй код реалізації.\n- Не заверши план, поки залишаються питання P0.\n\n# Результат\n\n## Підсумок вимог\n\nБізнес-мета:\nКористувачі:\nКритерії успіху:\n\n## Відсутня інформація\n\nP0:\nP1:\nP2:\n\n## Чернетка архітектури\n\nКлієнтська частина:\nСерверна частина:\nБаза даних:\nРозгортання:\n\n## Ризики\n\nПродуктові:\nТехнічні:\nБезпекові:\n\n## Основні етапи\n\nЕтап 1:\nЕтап 2:\nЕтап 3:\n\n## Запитання\n\nПереліч запитання, які ще потребують уточнення."
+    },
+    {
+      "source": [
+        "Cedar Observatory Cabin Under the Milky Way (Mountain Ridge View)",
+        "f",
+        "A small cedar cabin with a white rotating telescope dome on its roof sits on a rocky mountain ridge under a vivid Milky Way arching across the night sky. The cabin is a compact single-story box clad in vertical warm-brown cedar boards, with a low dark-metal shed roof, a matte white hemispherical dome on the left end with its narrow slit half open and a telescope tube just visible inside, and a black steel stovepipe chimney on the right end with a thin curl of smoke. One wide rectangular window on the front glows dim warm amber, and a small wooden deck with a simple railing faces the valley. A narrow gravel path lined with flat stones leads up to the deck. Scattered dwarf pines and patches of old snow surround the cabin, and a jagged ridge silhouette fades into a deep valley of distant peaks. Thousands of sharp stars, the bright galactic core in soft violet and gold. Photorealistic long-exposure astrophotography, wide-angle 16:9, low camera angle, no light pollution, no people, no text."
+      ],
+      "title": "Кедрова хатина-обсерваторія під Чумацьким Шляхом",
+      "category": "Медіа й дизайн",
+      "description": "Нічний гірський пейзаж із куполом телескопа та астрофотографічним освітленням.",
+      "example": "Створи широкий нічний кадр маленької обсерваторії на гірському хребті.",
+      "translation": "Невелика кедрова хатина з білим обертовим куполом телескопа на даху стоїть на кам’янистому гірському хребті під яскравим Чумацьким Шляхом, що дугою простягається нічним небом. Хатина — компактна одноповерхова прямокутна будівля, облицьована вертикальними тепло-коричневими кедровими дошками, з низьким односхилим дахом із темного металу; на лівому кінці — матовий білий напівсферичний купол із напіввідкритою вузькою щілиною, крізь яку ледь видно трубу телескопа, а на правому кінці — чорна сталева димохідна труба з тонким завитком диму. Одне широке прямокутне вікно спереду тьмяно світиться теплим бурштиновим кольором, а невеликий дерев’яний настил із простими поручнями виходить до долини. Вузька гравійна стежка, обкладена пласкими каменями, веде до настилу. Навколо хатини — поодинокі карликові сосни й плями старого снігу, а зубчастий силует хребта переходить у глибоку долину далеких вершин. Тисячі чітких зірок, яскраве галактичне ядро в м’яких фіолетових і золотистих відтінках. Фотореалістична астрофотографія з довгою експозицією, широкий кут 16:9, низький ракурс, без світлового забруднення, людей і тексту."
+    },
+    {
+      "source": [
+        "Pictorialist Gum Bichromate Print of a Misty Pine Forest at Dawn",
+        "f",
+        "An authentic early 1900s pictorialist gum bichromate photographic print of a misty pine forest at dawn, portrait 3:4. Tall straight pine trunks rise in receding rows into soft fog; the low sun glows through the trees just right of center and sends long diagonal rays of warm peach-gold light through the mist; a narrow footpath covered in pine needles winds from the bottom center between ferns and mossy rocks toward the light. Gum bichromate technique details: soft, painterly tonal masses instead of fine photographic detail; layered pigment from several hand-coated printings, with muted grey-green and warm umber tones; a slightly mottled, grainy texture; an uneven, hand-coated image border where the emulsion fades out; printed on heavy, aged cream watercolor paper with rough, torn deckled edges. Atmospheric, quiet and dreamlike, like a fine-art photograph from a 1905 salon exhibition. Viewed straight on as a flat print in soft even light. No text, no signature, no frame, no people, no animals."
+      ],
+      "title": "Пікторіалістичний гумібіхроматний відбиток туманного соснового лісу",
+      "category": "Медіа й дизайн",
+      "description": "Імітація історичної фототехніки початку XX століття з багатошаровим пігментом.",
+      "example": "Створи мистецький відбиток соснового лісу зі світанковими променями.",
+      "translation": "Автентичний пікторіалістичний гумібіхроматний фотографічний відбиток початку 1900-х років із зображенням туманного соснового лісу на світанку, портретний формат 3:4. Високі прямі стовбури сосен здіймаються рядами, що віддаляються в м’який туман; низьке сонце сяє крізь дерева трохи правіше від центру й посилає довгі діагональні промені теплого персиково-золотистого світла крізь туман; вузька стежка, вкрита сосновою хвоєю, звивається від нижнього центру між папоротями та вкритими мохом каменями до світла. Деталі гумібіхроматної техніки: м’які живописні тональні маси замість дрібних фотографічних деталей; багатошаровий пігмент кількох відбитків із нанесеним вручну покриттям, з приглушеними сіро-зеленими й теплими умбровими тонами; трохи плямиста, зерниста фактура; нерівномірний, покритий вручну край зображення, де емульсія поступово зникає; друк на щільному зістареному кремовому акварельному папері з грубими, рваними нерівними краями. Атмосферно, тихо й мрійливо, як художня фотографія із салонної виставки 1905 року. Вигляд прямо спереду як плаский відбиток за м’якого рівномірного освітлення. Без тексту, підпису, рамки, людей і тварин."
+    }
+  ]
+}
