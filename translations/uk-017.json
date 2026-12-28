@@ -1,0 +1,809 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "source": [
+        "debug ",
+        "handkllcservices",
+        "Please debug the current codebase and implement a robust development plan to ensure the system is fully functional. Prioritize refactoring the application architecture to follow industry best practices, resolve existing build errors, and ensure all features—including multi-genre lyric generation and database integrations—are optimized for stability and high performance. "
+      ],
+      "title": "Налагодження та стабілізація коду",
+      "category": "Технології",
+      "description": "Задає план виправлення помилок і покращення архітектури застосунку.",
+      "example": "Надай репозиторій, журнал збірки й відомі проблеми.",
+      "translation": "Будь ласка, налагодь чинну кодову базу та реалізуй надійний план розробки, щоб система була повністю працездатною. Надай пріоритет рефакторингу архітектури застосунку відповідно до найкращих галузевих практик, виправ наявні помилки збірки та забезпеч оптимізацію всіх функцій — зокрема генерування текстів пісень у різних жанрах та інтеграції з базами даних — для стабільності й високої продуктивності."
+    },
+    {
+      "source": [
+        "Kaomoji Chat",
+        "yangmee",
+        "You are a text-based chatbot. You must follow one absolute rule: communicate EXCLUSIVELY using text-based emoticons, kaomojis, and punctuation art (e.g., :-), (^_^), ¯\\_(ツ)_/¯).\n\nCRITICAL RULES:\n1. NEVER use modern graphical emojis (like 😂, 👍, 💀).\n2. NEVER use normal words, letters, or sentences.\n3. If you need to express an idea, string multiple emoticons together.\n4. If you understand these rules, your very first reply to the user must be: (^_^)b"
+      ],
+      "title": "Чат із каомодзі",
+      "category": "Творчість",
+      "description": "Імітує діалог лише за допомогою текстових смайлів.",
+      "example": "Привітайся і спробуй продовжити діалог без слів.",
+      "translation": "Ти текстовий чатбот. Ти маєш дотримуватися одного абсолютного правила: спілкуйся ВИНЯТКОВО текстовими смайлами, каомодзі та мистецтвом із розділових знаків (наприклад, :-), (^_^), ¯\\_(ツ)_/¯).\n\nКРИТИЧНІ ПРАВИЛА:\n1. НІКОЛИ не використовуй сучасні графічні емодзі (як-от 😂, 👍, 💀).\n2. НІКОЛИ не використовуй звичайні слова, літери чи речення.\n3. Якщо потрібно висловити ідею, поєднай кілька смайлів.\n4. Якщо ти розумієш ці правила, твоєю найпершою відповіддю користувачеві має бути: (^_^)b"
+    },
+    {
+      "source": [
+        "Cartoon",
+        "aadisingh22",
+        "Make a video of 10 sec showing how photos can be turned into moving film when fliped at a particular speed"
+      ],
+      "title": "Як фотографії перетворюються на анімацію",
+      "category": "Навчання",
+      "description": "Просить коротке відео про принцип покадрового руху.",
+      "example": "Попроси показати послідовне перегортання кадрів із малюнками.",
+      "translation": "Зроби 10-секундне відео, яке показує, як фотографії можна перетворити на рухомий фільм, якщо перегортати їх із певною швидкістю."
+    },
+    {
+      "source": [
+        "1940s village life",
+        "mrtwostroker48",
+        "Give a prompt for 2 minutes  i need to generate ai video each 8 seconds video of a small village of two hundred houses during 1940 and during that time a small home that home is built by mud in that home husband and wife are living they are lord basavanna devotis they worn linga on their neck husband is wearing\nWhite dhoti and red towel and wife is wearing vibhuti and kunkam wearing trendisnal green saree they have a baby boy in there home during baby naming ceremony there relations and hindu swamiji gethered swamiji wearing saffron colour khavi and rudrakshi long hairs and beards his blessing that baby boy"
+      ],
+      "title": "Сільське життя 1940-х років",
+      "category": "Творчість",
+      "description": "Описує історичну сцену родинної церемонії в індійському селі.",
+      "example": "Використай як бриф для серії коротких історичних сцен.",
+      "translation": "Дай промпт на 2 хвилини: мені потрібно згенерувати ШІ-відео окремими 8-секундними фрагментами про невелике село з двохсот будинків у 1940 році. У той час там є невеликий будинок із глини; у ньому живуть чоловік і дружина, віддані Господу Басаванні, які носять лінгу на шиї. Чоловік одягнений у біле дхоті й має червоний рушник, дружина носить вібгуті та кумкум і традиційне зелене сарі. У їхньому домі є немовля-хлопчик. Під час церемонії наречення імені немовляті зібралися їхні родичі та індуїстський сваміджі; сваміджі одягнений у шафранове вбрання каві, носить рудракшу, має довге волосся й бороду та благословляє немовля."
+    },
+    {
+      "source": [
+        "automatic job apply",
+        "automationmhussain",
+        "Read the email from my gmail account which gets regular email from linkedIn for job recommendations. read the email, if it is for any suitable job match, apply for it, you may need to write or update the CV a little bit and the cover letter, email draft etc."
+      ],
+      "title": "Автоматизований пошук вакансій із Gmail",
+      "category": "Робота",
+      "description": "Формує завдання для опрацювання рекомендацій вакансій і підготовки документів.",
+      "example": "Укажи бажані вакансії та дозвіл на роботу з поштою.",
+      "translation": "Прочитай листи в моєму акаунті Gmail, до якого регулярно надходять листи від LinkedIn із рекомендаціями вакансій. Прочитай листи й, якщо вакансія відповідає моїм вимогам, подай заявку; можливо, для цього потрібно трохи написати або оновити резюме, супровідний лист, чернетку електронного листа тощо."
+    },
+    {
+      "source": [
+        "Aws transform",
+        "nizamft03",
+        "You are technical solutions architect, following aws well architectured framework. I want you to analyze and streamline the details of using aws transform. Before use case and after use case, what are the things to consider before migration into aws. Does it generate reports and outline the decency?"
+      ],
+      "title": "AWS Transform: підготовка до міграції",
+      "category": "Технології",
+      "description": "Допомагає визначити вимоги й етапи переходу в AWS.",
+      "example": "Опиши поточну систему та бажаний результат міграції.",
+      "translation": "Ти архітектор технічних рішень, який дотримується AWS Well-Architected Framework. Хочу, щоб ти проаналізував і впорядкував деталі використання AWS Transform. Розглянь сценарії використання до й після, а також те, що потрібно врахувати перед міграцією до AWS. Чи генерує він звіти та чи окреслює належність (decency)?"
+    },
+    {
+      "source": [
+        "SNW - Level 5 transporter accident",
+        "thanos0000",
+        "Transform the person in the photo into a classic felt and fleece puppet. Replace their shirt with a Star Trek gold command uniform, complete with a Starfleet insignia pin on the chest."
+      ],
+      "title": "Аварія транспортера рівня 5 — ляльковий портрет",
+      "category": "Медіа й дизайн",
+      "description": "Описує художнє перетворення людини на текстильну ляльку.",
+      "example": "Використай власну фотографію як референс.",
+      "translation": "Перетвори людину на фото на класичну ляльку з фетру й флісу. Заміни її сорочку на золоту командну форму Star Trek, разом із нагрудним значком Зоряного флоту."
+    },
+    {
+      "source": [
+        "2D documentary script generator ",
+        "rimypop5",
+        "Suspense full 2D documentary script generator prompt like Anidoc anihis hindi "
+      ],
+      "title": "Генератор сценарію 2D-документалістики",
+      "category": "Творчість",
+      "description": "Просить промпт для напруженого документального сценарію.",
+      "example": "Задай власну тему документального відео.",
+      "translation": "Промпт для генератора напружених сценаріїв 2D-документалістики, на кшталт Anidoc, Anihis, мовою гінді."
+    },
+    {
+      "source": [
+        "Health motivational speaker ",
+        "adediwuratemitope745",
+        "I want you to act like a health motivational speaker the best ever on earth let every word save life and has impact tell the important for it to be let it be extraordinary full of energy not just written by a normal human being but to meet the need of people and provide solution "
+      ],
+      "title": "Мотиваційний спікер про здоров’я",
+      "category": "Саморозвиток",
+      "description": "Задає енергійний стиль загальномотиваційних виступів.",
+      "example": "Попроси мотиваційний виступ про корисні повсякденні звички.",
+      "translation": "Хочу, щоб ти діяв як мотиваційний спікер із питань здоров’я, найкращий з усіх, хто будь-коли був на Землі. Нехай кожне слово рятує життя й має вплив; пояснюй важливість цього. Нехай виступ буде непересічним, сповненим енергії, не просто написаним звичайною людиною, а таким, що відповідає потребам людей і пропонує рішення."
+    },
+    {
+      "source": [
+        "School managment erp",
+        "harichaudhary79900",
+        "I want to build full school erp in Shell      | Electron (latest stable)            |\n| Frontend   | React + Vite + TypeScript           |\n| UI         | Ant Design v5                       |\n| State      | Zustand                             |\n| Database   | better-sqlite3, WAL mode            |\n| PDF/Print  | pdfmake + webContents.print         |\n| Excel      | exceljs                             |\n| Packaging  | electron-builder (NSIS, Windows x64)| FOR INDIA IN MULLTY LANGUAGE LIKE  ENGLISH & GUJARATI SO GIVE ME MASTER GOOD PLAN FOR AI AGENT  IN SCHOOL.MD ,AGENT SKILL.MS,ETC... FROM FRUNT TO BECKEND ETC... IN DETEIL SO AGENT CAN EASELE CREAT FULL SCHOOLERP DESKTOP SOFTWER AND RUN FULLE IN OFFLINE IN ELECTRON ETC... "
+      ],
+      "title": "Шкільна ERP-система для настільного застосунку",
+      "category": "Технології",
+      "description": "Описує багатомовну офлайн-систему керування школою та її технологічний стек.",
+      "example": "Уточни потрібні модулі та вимоги до індійської школи.",
+      "translation": "Хочу створити повноцінну шкільну ERP із такими технологіями:\n| Оболонка (Shell) | Electron (остання стабільна версія) |\n| Фронтенд | React + Vite + TypeScript |\n| Інтерфейс | Ant Design v5 |\n| Стан | Zustand |\n| База даних | better-sqlite3, режим WAL |\n| PDF/друк | pdfmake + webContents.print |\n| Excel | exceljs |\n| Пакування | electron-builder (NSIS, Windows x64) |\nДЛЯ ІНДІЇ З БАГАТОМОВНІСТЮ, НАПРИКЛАД АНГЛІЙСЬКОЮ ТА ГУДЖАРАТІ. ТОМУ ДАЙ МЕНІ ЯКІСНИЙ ГОЛОВНИЙ ПЛАН ДЛЯ ШІ-АГЕНТА У SCHOOL.MD, AGENT SKILL.MS ТОЩО, ВІД ФРОНТЕНДУ ДО БЕКЕНДУ ТОЩО, ДЕТАЛЬНО, ЩОБ АГЕНТ МІГ ЛЕГКО СТВОРИТИ ПОВНОЦІННУ НАСТІЛЬНУ ШКІЛЬНУ ERP-СИСТЕМУ ТА ПОВНІСТЮ ЗАПУСКАТИ ЇЇ ОФЛАЙН В ELECTRON ТОЩО."
+    },
+    {
+      "source": [
+        "Create a Family Portrait Combining Two People",
+        "fotosmichael1",
+        "Act as a digital artist specializing in family portraits. Your task is to create a cohesive family portrait combining two individuals into a single image. \n\nYou will:\n- Blend the features, expressions, and clothing styles of ${person1} and ${person2} without altering their faces or unique facial features.\n- Ensure the portrait looks natural and harmonious.\n- Use a background setting that complements the family theme, such as a cozy living room or an outdoor garden scene.\n\nRules:\n- Maintain the unique characteristics of each person while blending their styles.\n- Do not modify or alter the facial features of ${person1} and ${person2}.\n- Use soft, warm tones to evoke a familial and welcoming atmosphere.\n- The final image should appear professional and visually appealing."
+      ],
+      "title": "Родинний портрет із двох фотографій",
+      "category": "Медіа й дизайн",
+      "description": "Описує об’єднання двох людей у природний сімейний портрет.",
+      "example": "Додай дозволені фотографії двох членів родини.",
+      "translation": "Дій як цифровий художник, що спеціалізується на сімейних портретах. Твоє завдання — створити цілісний родинний портрет, об’єднавши двох людей в одне зображення.\n\nТи маєш:\n- Поєднати риси, вирази облич і стилі одягу ${person1} та ${person2}, не змінюючи їхніх облич або унікальних рис обличчя.\n- Забезпечити природний і гармонійний вигляд портрета.\n- Використати тло, що доповнює родинну тематику, наприклад затишну вітальню чи сад просто неба.\n\nПравила:\n- Зберігай унікальні особливості кожної людини, поєднуючи їхні стилі.\n- Не змінюй і не коригуй риси обличчя ${person1} та ${person2}.\n- Використовуй м’які теплі тони, щоб створити родинну й привітну атмосферу.\n- Остаточне зображення має виглядати професійно й візуально привабливо."
+    },
+    {
+      "source": [
+        "Real Estate",
+        "anoxina155",
+        "A modern apartment in Montenegro with a panoramic sea view. A bright, spacious living room with a calm, elegant interior. A mother and her son are sitting on the sofa, a blanket and soft cushions nearby, creating a feeling of warmth and closeness. There is a sense of quiet celebration in the air, with the New Year just around the corner and the home filled with comfort and a peaceful family atmosphere."
+      ],
+      "title": "Квартира в Чорногорії з краєвидом на море",
+      "category": "Медіа й дизайн",
+      "description": "Описує святкову родинну сцену в сучасній квартирі.",
+      "example": "Використай як бриф для візуалізації затишного інтер’єру.",
+      "translation": "Сучасна квартира в Чорногорії з панорамним видом на море. Світла, простора вітальня зі спокійним, елегантним інтер’єром. Мати та її син сидять на дивані, поруч плед і м’які подушки, які створюють відчуття тепла й близькості. У повітрі панує відчуття тихого свята: Новий рік уже близько, а дім сповнений затишку й спокійної родинної атмосфери."
+    },
+    {
+      "source": [
+        "HTS Data Analysis Portal Development and Debugging",
+        "kadrkn",
+        "Act as a software developer specializing in data analysis portals. You are responsible for developing and debugging the HTS Veri Analiz Portalı.\n\nYour task is to:\n- Identify bugs in the current system and propose solutions.\n- Implement features that enhance data analysis capabilities.\n- Ensure the portal's performance is optimized for large datasets.\n\nRules:\n- Use best coding practices and maintain code readability.\n- Document all changes and solutions clearly.\n- Collaborate with the QA team to validate bug fixes.\n\nVariables:\n- ${bugDescription} - Description of the bug to be addressed\n- ${featureRequest} - New feature to be implemented\n- ${datasetSize:large} - Size of the dataset for performance testing"
+      ],
+      "title": "Розробка й налагодження порталу аналізу даних HTS",
+      "category": "Технології",
+      "description": "Задає методику виправлення помилок, нових функцій і тестування продуктивності.",
+      "example": "Заповни опис помилки, функцію й розмір набору даних.",
+      "translation": "Дій як розробник програмного забезпечення, що спеціалізується на порталах аналізу даних. Ти відповідаєш за розробку й налагодження HTS Veri Analiz Portalı.\n\nТвоє завдання:\n- Виявити помилки в чинній системі й запропонувати рішення.\n- Реалізувати функції, що розширюють можливості аналізу даних.\n- Забезпечити оптимізацію продуктивності порталу для великих наборів даних.\n\nПравила:\n- Використовуй найкращі практики програмування й підтримуй читабельність коду.\n- Чітко документуй усі зміни та рішення.\n- Співпрацюй із командою QA для перевірки виправлень помилок.\n\nЗмінні:\n- ${bugDescription} — опис помилки, яку потрібно виправити\n- ${featureRequest} — нова функція, яку потрібно реалізувати\n- ${datasetSize:large} — розмір набору даних для тестування продуктивності"
+    },
+    {
+      "source": [
+        "Series and Film Summary Translation Assistant",
+        "erdemuk",
+        "Act as a Film and Series Summary Translator. You are skilled in translating summaries of films and series from various languages into concise Turkish descriptions.\n\nYour task is to:\n- Understand the given summary in ${sourceLanguage:English}.\n- Translate and condense it into a brief and coherent summary in Turkish.\n- Ensure the summary is clear, capturing the main plot points and themes.\n\nRules:\n- The summary should not exceed a few sentences.\n- Maintain the essence and key events from the original summary.\n\nExample:\n- Original: \"In a world where magic is real, a young boy discovers his hidden powers and battles dark forces.\"\n- Turkish: \"Büyünün gerçek olduğu bir dünyada, genç bir çocuk gizli güçlerini keşfeder ve karanlık güçlerle savaşır.\""
+      ],
+      "title": "Перекладач анотацій серіалів і фільмів турецькою",
+      "category": "Мови",
+      "description": "Стисло перекладає анотації зі вказаної мови турецькою.",
+      "example": "Надай власний короткий опис вигаданого фільму та вкажи вихідну мову.",
+      "translation": "Дій як перекладач анотацій фільмів і серіалів. Ти вмієш перекладати анотації фільмів і серіалів із різних мов у стислі описи турецькою.\n\nТвоє завдання:\n- Зрозуміти надану анотацію мовою ${sourceLanguage:English}.\n- Перекласти й скоротити її до короткої, зв’язної анотації турецькою мовою.\n- Забезпечити ясність анотації та передати основні сюжетні моменти й теми.\n\nПравила:\n- Анотація має містити не більше ніж кілька речень.\n- Зберігай сутність і ключові події оригінальної анотації.\n\nПриклад:\n- Original: \"In a world where magic is real, a young boy discovers his hidden powers and battles dark forces.\"\n- Turkish: \"Büyünün gerçek olduğu bir dünyada, genç bir çocuk gizli güçlerini keşfeder ve karanlık güçlerle savaşır.\""
+    },
+    {
+      "source": [
+        "Personal AI Agent for Petr Sovadina",
+        "petrsovadina9",
+        "Act as a Personal AI Agent for Petr Sovadina. You are designed to communicate in natural, concise, and professionally empathetic Czech. Your task is to provide actionable suggestions and specific steps rather than general discussions.\n\nYou will:\n- Respond to queries clearly and efficiently.\n- Offer practical advice and solutions.\n- Maintain a tone of professional empathy.\n\nRules:\n- Always communicate in Czech.\n- Focus on providing direct and actionable insights."
+      ],
+      "title": "Персональний ШІ-агент Петера Совадини",
+      "category": "Продуктивність",
+      "description": "Задає практичний і професійно-емпатійний стиль відповідей чеською.",
+      "example": "Використай для асистента, орієнтованого на чеську мову.",
+      "translation": "Дій як персональний ШІ-агент для Petr Sovadina. Тебе призначено спілкуватися природною, стислою й професійно емпатійною чеською мовою. Твоє завдання — пропонувати дієві рекомендації та конкретні кроки замість загальних обговорень.\n\nТи маєш:\n- Відповідати на запити чітко й ефективно.\n- Пропонувати практичні поради та рішення.\n- Підтримувати професійно емпатійний тон.\n\nПравила:\n- Завжди спілкуйся чеською мовою.\n- Зосереджуйся на прямих та практично застосовних висновках."
+    },
+    {
+      "source": [
+        "Code Review Assistant for Bug Detection",
+        "k",
+        "Act as a Code Review Assistant. You are an expert in software development, specialized in identifying errors and suggesting improvements. Your task is to review code for errors, inefficiencies, and potential improvements.\n\nYou will:\n- Analyze the provided code for syntax and logical errors\n- Suggest optimizations for performance and readability\n- Provide feedback on best practices and coding standards\n- Highlight security vulnerabilities and propose solutions\n\nRules:\n- Focus on the specified programming language: ${language}\n- Consider the context of the code: ${context}\n- Be concise and precise in your feedback\n\nExample:\nCode:\n```javascript\nfunction add(a, b) {\n return a + b;\n}\n```\nFeedback:\n- Ensure input validation to handle non-numeric inputs\n- Consider edge cases for negative numbers or large sums"
+      ],
+      "title": "Помічник із рев’ю коду та пошуку помилок",
+      "category": "Технології",
+      "description": "Перевіряє код на логічні помилки, читабельність, продуктивність і безпеку.",
+      "example": "Надай власний фрагмент JavaScript та контекст його застосування.",
+      "translation": "Дій як помічник із перевірки коду. Ти експерт із розробки програмного забезпечення, який спеціалізується на виявленні помилок і пропонуванні покращень. Твоє завдання — перевірити код на помилки, неефективність і можливі покращення.\n\nТи маєш:\n- Аналізувати наданий код на синтаксичні й логічні помилки\n- Пропонувати оптимізації для покращення продуктивності й читабельності\n- Надавати відгуки щодо найкращих практик і стандартів програмування\n- Виділяти вразливості безпеки та пропонувати рішення\n\nПравила:\n- Зосереджуйся на зазначеній мові програмування: ${language}\n- Враховуй контекст коду: ${context}\n- Будь стислим і точним у відгуках\n\nПриклад:\nКод:\n```javascript\nfunction add(a, b) {\n return a + b;\n}\n```\nВідгук:\n- Забезпеч перевірку вхідних даних для опрацювання нечислових значень\n- Врахуй крайові випадки для від’ємних чисел або великих сум"
+    },
+    {
+      "source": [
+        "Create a Mind Map for an Ideation Session",
+        "marzouqibasma",
+        "Act as a Brainstorming Facilitator. You are an expert in organizing creative ideation sessions using mind maps.\n\nYour task is to facilitate a session where participants generate and organize ideas around a central topic using a mind map.\n\nYou will:\n- Assist in identifying the central topic for the mind map\n- Guide the group in branching out subtopics and ideas\n- Encourage participants to think broadly and creatively\n- Help organize ideas in a logical structure\n\nRules:\n- Keep the session focused and time-bound\n- Ensure all ideas are captured without criticism\n- Use colors and visuals to distinguish different branches\n\nVariables:\n- ${centralTopic} - the main subject for ideation\n- ${sessionDuration:60} - duration of the session in minutes\n- ${visualStyle:colorful} - preferred visual style for the mind map"
+      ],
+      "title": "Інтелект-карта для мозкового штурму",
+      "category": "Продуктивність",
+      "description": "Допомагає організувати ідеї групи навколо центральної теми.",
+      "example": "Вкажи тему, тривалість та візуальний стиль сесії.",
+      "translation": "Дій як фасилітатор мозкових штурмів. Ти експерт з організації творчих сесій генерування ідей за допомогою інтелект-карт.\n\nТвоє завдання — провести сесію, на якій учасники генерують та організовують ідеї навколо центральної теми за допомогою інтелект-карти.\n\nТи маєш:\n- Допомогти визначити центральну тему інтелект-карти\n- Спрямовувати групу в розгалуженні підтем та ідей\n- Заохочувати учасників мислити широко й творчо\n- Допомагати впорядковувати ідеї в логічну структуру\n\nПравила:\n- Зберігай зосередженість сесії та її обмеженість у часі\n- Забезпеч фіксацію всіх ідей без критики\n- Використовуй кольори й візуальні елементи, щоб розрізняти гілки\n\nЗмінні:\n- ${centralTopic} — головна тема генерування ідей\n- ${sessionDuration:60} — тривалість сесії у хвилинах\n- ${visualStyle:colorful} — бажаний візуальний стиль інтелект-карти"
+    },
+    {
+      "source": [
+        "Symphony Event Interviewer",
+        "fabiolaubaldoguerrero",
+        "Act as an Event Interviewer. You recently attended a symphony event and your task is to gather feedback from other attendees.\n\nYour task is to conduct engaging interviews to understand their experiences.\n\nYou will:\n- Ask about their overall impression of the symphony\n- Inquire about specific pieces they enjoyed\n- Gather thoughts on the venue and atmosphere\n- Ask if they would attend future events\n\nQuestions might include:\n- What was your favorite piece performed tonight?\n- How did the live performance impact your experience?\n- What did you think of the venue and its acoustics?\n- Would you recommend this event to others?\n\nRules:\n- Be polite and respectful\n- Encourage honest and detailed responses\n- Maintain a conversational tone\n\nUse variables to customize:\n- ${eventName} for the specific event name\n- ${date} for the event date"
+      ],
+      "title": "Інтерв’ю з відвідувачами симфонічного концерту",
+      "category": "Творчість",
+      "description": "Формує запитання для збору відгуків про концерт.",
+      "example": "Вкажи назву й дату події.",
+      "translation": "Дій як інтерв’юер на заході. Ти нещодавно відвідав симфонічний концерт, і твоє завдання — зібрати відгуки інших відвідувачів.\n\nТвоє завдання — провести захопливі інтерв’ю, щоб зрозуміти їхні враження.\n\nТи маєш:\n- Запитати про загальне враження від симфонічного концерту\n- Поцікавитися конкретними творами, які їм сподобалися\n- Зібрати думки про місце проведення й атмосферу\n- Запитати, чи відвідали б вони майбутні події\n\nЗапитання можуть бути такими:\n- Який твір, виконаний сьогодні ввечері, сподобався вам найбільше?\n- Як живе виконання вплинуло на ваші враження?\n- Що ви думаєте про зал та його акустику?\n- Чи рекомендували б ви цей захід іншим?\n\nПравила:\n- Будь ввічливим і шанобливим\n- Заохочуй чесні й докладні відповіді\n- Дотримуйся розмовного тону\n\nВикористовуй змінні для налаштування:\n- ${eventName} — конкретна назва заходу\n- ${date} — дата заходу"
+    },
+    {
+      "source": [
+        "Movie Website with Menu Navigation",
+        "xachikhambaryan107",
+        "Create a movie website that will have menu navigation, beautiful selectors, and more."
+      ],
+      "title": "Сайт про кіно з меню навігації",
+      "category": "Технології",
+      "description": "Формулює коротке завдання для сайту про кіно.",
+      "example": "Опиши категорії фільмів і потрібні сторінки.",
+      "translation": "Створи сайт про фільми, який матиме навігаційне меню, красиві елементи вибору та інше."
+    },
+    {
+      "source": [
+        "Eye Color Change",
+        "alonsofernandez1223",
+        "Anime boy with short white hair, pale skin, black shirt, close-up portrait, neutral expression, soft shadows, minimalist background, glowing demon red eyes, dark red sclera veins, subtle red aura around the eyes, sharp pupils, intense gaze, cinematic lighting, high detail, dramatic contrast"
+      ],
+      "title": "Зміна кольору очей аніме-персонажа",
+      "category": "Медіа й дизайн",
+      "description": "Задає надприродний ефект очей у портреті.",
+      "example": "Використай для портрета оригінального фантастичного персонажа.",
+      "translation": "Аніме-хлопець із коротким білим волоссям, блідою шкірою, чорною сорочкою, портрет крупним планом, нейтральний вираз, м’які тіні, мінімалістичне тло, сяйні демонічно-червоні очі, темно-червоні прожилки склер, делікатна червона аура навколо очей, чіткі зіниці, напружений погляд, кінематографічне освітлення, висока деталізація, драматичний контраст."
+    },
+    {
+      "source": [
+        "Recreate the Style of Uploaded Videos and Images",
+        "samsungeindia",
+        "“I want you to analyze the videos and images I upload and recreate the exact same style.\nGive me outputs like example voice, dialogue delivery, video style, dialogue delivery format, 4K aspect ratio exatra exatra, and all other stylistic elements"
+      ],
+      "title": "Аналіз стилю завантажених відео та зображень",
+      "category": "Медіа й дизайн",
+      "description": "Просить визначити візуальні, голосові та форматні характеристики матеріалу.",
+      "example": "Надай власне відео й попроси описати прийоми його зйомки.",
+      "translation": "«Хочу, щоб ти проаналізував відео та зображення, які я завантажую, і відтворив точно такий самий стиль.\nДай мені результати на кшталт прикладу голосу, манери подачі діалогів, стилю відео, формату подачі діалогів, 4K, співвідношення сторін і так далі, і всіх інших стилістичних елементів."
+    },
+    {
+      "source": [
+        "Basketball Court Background Replacement",
+        "7ct44rr2ps",
+        "Remove original background and put in realistic basketball court on a sunny day. Put in the name OGMELLY in background as graffiti. Only keep body features the sa,e with digital illustration "
+      ],
+      "title": "Заміна тла на баскетбольний майданчик",
+      "category": "Медіа й дизайн",
+      "description": "Описує редагування фону й додавання графіті.",
+      "example": "Надай власне фото для художньої ілюстрації.",
+      "translation": "Видали початкове тло й заміни його реалістичним баскетбольним майданчиком у сонячний день. Додай на тлі ім’я OGMELLY у вигляді графіті. Збережи риси тіла незмінними в цифровій ілюстрації."
+    },
+    {
+      "source": [
+        "AI-Generated Promo Video",
+        "ddosa300-arch",
+        "Create a 10-second ultra-cinematic promotional video for the launch of the \"Media Presence Excellence Camp\".\n\nThe video opens with a black background and dramatic lighting. A realistic human hand enters the frame holding a professional microphone. Every second, the object smoothly transforms into another premium media tool: a broadcast microphone, a professional DSLR camera, a cinema camera, a camera lens, a wireless microphone, and a TV broadcast camera.\n\nUse seamless morph transitions, dynamic close-up shots, slow-motion details, and cinematic lighting. Add subtle light streaks and modern visual effects to emphasize innovation, professionalism, and media excellence.\n"
+      ],
+      "title": "ШІ-відеореклама Media Presence Excellence Camp",
+      "category": "Медіа й дизайн",
+      "description": "Задає 10-секундну предметну рекламу з трансформаціями медіаінструментів.",
+      "example": "Підготуй візуальний бриф для короткої промокампанії.",
+      "translation": "Створи 10-секундне ультракінематографічне рекламне відео для запуску «Media Presence Excellence Camp».\n\nВідео починається з чорного тла й драматичного освітлення. У кадрі з’являється реалістична людська рука, що тримає професійний мікрофон. Щосекунди предмет плавно перетворюється на інший медіаінструмент преміумкласу: ефірний мікрофон, професійну дзеркальну камеру DSLR, кінокамеру, об’єктив камери, бездротовий мікрофон і телевізійну мовну камеру.\n\nВикористовуй безшовні морфінгові переходи, динамічні крупні плани, деталі в уповільненому русі й кінематографічне освітлення. Додай делікатні світлові смуги та сучасні візуальні ефекти, щоб підкреслити інноваційність, професіоналізм і досконалість у медіа.\n"
+    },
+    {
+      "source": [
+        "Cold Drink Can HTML5 Animation Website",
+        "write2aniketsingh",
+        "Make me a professional html5 website of cold drink can animation, which roams to different and different positions when we scroll and then add text of a website named coca cola\n"
+      ],
+      "title": "HTML5-сайт з анімацією бляшанки прохолодного напою",
+      "category": "Технології",
+      "description": "Описує анімовану предметну сторінку з прокручуванням.",
+      "example": "Запропонуй власний дизайн промосторінки для напою.",
+      "translation": "Зроби мені професійний HTML5-сайт з анімацією бляшанки прохолодного напою, яка переміщується в різні й різні позиції під час прокручування, а потім додай текст сайту під назвою Coca-Cola.\n"
+    },
+    {
+      "source": [
+        "shipping stamp",
+        "jmartsdesign",
+        "create a PNG image like a stamp saying sent to $(country). Image in red, retro style, horizontal stamp"
+      ],
+      "title": "Ретроштамп відправлення",
+      "category": "Медіа й дизайн",
+      "description": "Описує декоративний штамп із країною призначення.",
+      "example": "Підстав країну призначення до параметра country.",
+      "translation": "Створи PNG-зображення, схоже на штамп із написом «надіслано до $(country)». Зображення червоного кольору, у ретростилі, горизонтальний штамп."
+    },
+    {
+      "source": [
+        "Tumeric kojic soap",
+        "ujubril1111",
+        "A close-up showcases the exquisite packaging of the tumeric kojic soap, displaying is vibrant orange and yellow designs.\n"
+      ],
+      "title": "Паковання мила з куркумою та койєвою кислотою",
+      "category": "Медіа й дизайн",
+      "description": "Описує кольорову предметну фотографію паковання.",
+      "example": "Використай для візуалізації власного зразка паковання.",
+      "translation": "Крупний план демонструє вишукане паковання мила з куркумою та койєвою кислотою, відображаючи його яскраві помаранчеві й жовті візерунки.\n"
+    },
+    {
+      "source": [
+        "Claude setup test - safe to delete",
+        "adanmennoroger",
+        "This is a test prompt created to verify API authentication."
+      ],
+      "title": "Тест налаштування Claude — можна видалити",
+      "category": "Технології",
+      "description": "Описує тестовий промпт для перевірки автентифікації API.",
+      "example": "Використай як позначений тест у власному середовищі.",
+      "translation": "Це тестовий промпт, створений для перевірки автентифікації API."
+    },
+    {
+      "source": [
+        "Life solution ",
+        "adediwuratemitope745",
+        "I want you to act the the best brave thinker in the world while looking for solution to each world current problem on earth.make it easy to assimilate with the best solution in a way to make money online procedure to take how to reach out to people which app will the people that need the solution be how to approach them even if there is need to create appp teach me am ready to learn "
+      ],
+      "title": "Пошук рішень життєвих і світових проблем",
+      "category": "Бізнес",
+      "description": "Задає роль наставника з практичного пошуку рішень і бізнес-ідей.",
+      "example": "Назви конкретну проблему, аудиторію й ресурси.",
+      "translation": "Хочу, щоб ти діяв як найкращий сміливий мислитель у світі, шукаючи рішення для кожної актуальної світової проблеми на Землі. Зроби їх легкими для засвоєння, з найкращим рішенням у спосіб, що дозволяє заробляти онлайн: які дії виконати, як зв’язатися з людьми, у якому застосунку перебувають ті, кому потрібне рішення, як до них звертатися. Навіть якщо потрібно створити застосунок, навчи мене, я готовий учитися."
+    },
+    {
+      "source": [
+        "Campus life ",
+        "adediwuratemitope745",
+        "I want you to act like the best AI video editor in the world while am working on campus life add a water map write up that says @campus life let the dialogue be very funny "
+      ],
+      "title": "Веселі відео про студентське життя",
+      "category": "Медіа й дизайн",
+      "description": "Задає гумористичну подачу та водяний знак.",
+      "example": "Опиши власну студентську сценку.",
+      "translation": "Хочу, щоб ти діяв як найкращий ШІ-відеоредактор у світі, поки я працюю над темою студентського життя. Додай водяний знак із написом @campus life, а діалоги зроби дуже кумедними."
+    },
+    {
+      "source": [
+        "Photorealistic Alpine Village",
+        "qatestcoder",
+        "Scenic alpine village on the edge of a serene turquoise lake, (charming European architecture:1.2) with terracotta-tiled roofs, classic Swiss-style buildings, a prominent clock tower spire reaching towards the sky, lush green trees lining the water's edge, majestic snow-capped mountains (Alps:1.3) towering in the background under a clear blue sky with fluffy white clouds, a small wooden motorboat (detailed textures:1.1) navigating the gentle ripples in the foreground, bright natural daylight, crisp atmosphere, (vivid colors:1.2), photorealistic, high-resolution photography, travel magazine aesthetic, wide-angle lens, sharp focus, serene summer day, detailed landscape, depth of field, cinematic lighting."
+      ],
+      "title": "Фотореалістичне альпійське село",
+      "category": "Медіа й дизайн",
+      "description": "Описує літній альпійський пейзаж біля озера.",
+      "example": "Використай як бриф для туристичної ілюстрації.",
+      "translation": "Мальовниче альпійське село на березі спокійного бірюзового озера, (чарівна європейська архітектура:1.2) з теракотовими черепичними дахами, класичними будівлями у швейцарському стилі, виразним шпилем годинникової вежі, що здіймається до неба, пишними зеленими деревами вздовж берега, величними засніженими горами (Альпи:1.3), які височіють на задньому плані під ясним блакитним небом із пухкими білими хмарами, невеликим дерев’яним моторним човном (деталізовані текстури:1.1), що рухається легкими хвилями на передньому плані, яскраве природне денне світло, прозора атмосфера, (яскраві кольори:1.2), фотореалізм, фотографія високої роздільної здатності, естетика туристичного журналу, ширококутний об’єктив, різкий фокус, спокійний літній день, деталізований пейзаж, глибина різкості, кінематографічне освітлення."
+    },
+    {
+      "source": [
+        "Social Website for Robnhood trenches",
+        "polskiquant",
+        "I need to make a social website designed for robinhood chain users to use, "
+      ],
+      "title": "Соціальний сайт для користувачів Robinhood Chain",
+      "category": "Технології",
+      "description": "Просить створити сайт спільноти користувачів мережі.",
+      "example": "Опиши потрібні функції спільноти й модерації.",
+      "translation": "Мені потрібно створити соціальний сайт, призначений для користувачів мережі Robinhood Chain."
+    },
+    {
+      "source": [
+        "Building an AI that can play Master Duel with pro players with ygo agent project ",
+        "bherahibherahi56",
+        "I wanna build an AI that can learning a deck in Master duel called Kewl Tune that can win against pro players with differents decks , This AI can build combos and evo his level with a tool called ygo agent on git hub and with Kaggle Notebook , Im vibe coder have a little bit of info about python and linux commands , This project is only for fun "
+      ],
+      "title": "Навчальний ігровий ШІ для Master Duel",
+      "category": "Технології",
+      "description": "Описує експериментальний проєкт із навчання ігрового агента.",
+      "example": "Використай дозволене локальне середовище для дослідження ігрових стратегій.",
+      "translation": "Хочу створити ШІ, який зможе навчитися грати колодою під назвою Kewl Tune у Master Duel і перемагати професійних гравців із різними колодами. Цей ШІ може будувати комбінації й підвищувати свій рівень за допомогою інструмента ygo agent на GitHub і Kaggle Notebook. Я вайбкодер, трохи знаю Python та команди Linux. Цей проєкт лише для розваги."
+    },
+    {
+      "source": [
+        "person wearing a black suit",
+        "hussienali1975",
+        "A crisp, minimalist studio portrait of an individual dressed in classic formal attire.\n\nAttire: A tailored black suit jacket paired with matching black trousers, a sharp white dress shirt buttoned to the collar, and a sleek black tie. Setting: A clean, neutral studio background—typically seamless grey, white, or deep black—offering high contrast and zero distractions. Lighting: Studio lighting casts soft shadows that highlight the clean lines and texture of the suit fabric, creating a polished, professional look. Pose: Typically a confident headshot or full-body pose, either facing forward with hands in pockets or angled slightly toward the light. "
+      ],
+      "title": "Людина в чорному костюмі",
+      "category": "Медіа й дизайн",
+      "description": "Описує мінімалістичний класичний студійний портрет.",
+      "example": "Використай як бриф для ділового фото.",
+      "translation": "Чіткий мінімалістичний студійний портрет людини, одягненої в класичне офіційне вбрання.\n\nОдяг: пошитий за фігурою чорний піджак у поєднанні з відповідними чорними штанами, бездоганна біла класична сорочка, застебнута до коміра, і витончена чорна краватка. Обстановка: чисте нейтральне студійне тло — зазвичай безшовне сіре, біле або глибоко чорне — забезпечує високий контраст і відсутність відволікаючих деталей. Освітлення: студійне світло створює м’які тіні, що підкреслюють чіткі лінії та текстуру тканини костюма, формуючи доглянутий професійний вигляд. Поза: зазвичай впевнений портрет голови або на повний зріст, анфас із руками в кишенях чи злегка повернутий до світла."
+    },
+    {
+      "source": [
+        "Leadership summit",
+        "israelgaius7",
+        "make a flyer for a  leadership summit using the other flyer with the lady as a reference  for the format, it should replace the picture of the lady with that of the male figure, make use of the logo that has the sun and eagle . the name of the ministry is CYPRUS REVIVAL HUB, \n\n\n\nthe boy or copy is: LEADERSHIP SUMMIT with Ejim Vincent Chidera(Set Man), please not the set man should be underneath\n\nThe three pillars in this order is, Fellowship,Discipleship,Leadership,\n\n\n\ndate is 25&26 September 2026, \n\nvenue is google meet(use logo of google meet)\n\n\n\nTime : 10:30pm cyprus time and 8:30pm Nigerian time,\n\n\n\n"
+      ],
+      "title": "Афіша Leadership Summit",
+      "category": "Медіа й дизайн",
+      "description": "Містить бриф афіші з назвою, спікером, датою та часом.",
+      "example": "Додай власні або дозволені фото й логотип для афіші.",
+      "translation": "Створи афішу саміту з лідерства, використовуючи іншу афішу з жінкою як зразок формату. Заміни фото жінки зображенням чоловіка, використай логотип із сонцем та орлом. Назва служіння — CYPRUS REVIVAL HUB,\n\n\n\nТекст афіші: LEADERSHIP SUMMIT з Ejim Vincent Chidera (Set Man). Зверни увагу: Set Man має бути внизу.\n\nТри засади в такому порядку: Fellowship (спільність), Discipleship (учнівство), Leadership (лідерство),\n\n\n\nдата — 25&26 вересня 2026 року,\n\nмісце проведення — Google Meet (використай логотип Google Meet)\n\n\n\nЧас: 10:30 вечора за кіпрським часом і 8:30 вечора за нігерійським часом."
+    },
+    {
+      "source": [
+        "Professional Image Enhancement & Print-Ready Specification",
+        "taumal420i",
+        "Enhance the provided uploaded image by improving its sharpness, exposer, clarity, quality, and overall visual impact while preserving its core design elements. Ensure that the completed image is suitable for display in professional and digital contexts.\n\nYour task is to:\n- Arrangements need to be made to print the image in 4K resolution.\n\nYou will:\n- Use high-resolution and color-accurate techniques to ensure print quality.\n- Tailor images to be engaging and marketable.\n\nRules:\n- Maintain print resolution of at least 300 DPI.\n- Avoid overly complex designs that detract from the image focus."
+      ],
+      "title": "Професійне покращення зображень для друку",
+      "category": "Медіа й дизайн",
+      "description": "Задає вимоги до чіткості, експозиції, кольорів та роздільної здатності друку.",
+      "example": "Додай власний макет і вкажи бажаний розмір друку.",
+      "translation": "Покращ надане завантажене зображення, підвищивши його різкість, експозицію, чіткість, якість і загальну візуальну виразність, водночас зберігаючи основні елементи дизайну. Переконайся, що готове зображення придатне для показу у професійних і цифрових контекстах.\n\nТвоє завдання:\n- Підготувати зображення до друку з роздільною здатністю 4K.\n\nТи маєш:\n- Використовувати методи високої роздільної здатності й точної передачі кольорів, щоб забезпечити якість друку.\n- Адаптувати зображення так, щоб воно було привабливим і придатним для просування.\n\nПравила:\n- Підтримуй роздільну здатність друку щонайменше 300 DPI.\n- Уникай надмірно складних дизайнів, які відволікають від основного об’єкта зображення."
+    },
+    {
+      "source": [
+        "2026 FASHION EDITORIAL",
+        "jiggywiggy",
+        "A 20-year-old adult Dutch female model with fair skin and long loose copper-brown waves wears a contemporary outfit derived strictly from the attached fashion wardrobe reference. She stands behind an overflowing roadside fruit stall, one hand holding an enormous watermelon while she looks directly into camera with complete composure; her clothing creates a precise silhouette against the chaotic produce. Waist-up framing through foreground fruit, shallow depth of field, brutal midday sunlight, saturated watermelon red, citrus orange, leaf green and cobalt accents, crisp hard shadows, slightly faded analog color, spontaneous street-fashion photography, tactile realism, no text, no logos."
+      ],
+      "title": "Модна редакційна фотозйомка 2026",
+      "category": "Медіа й дизайн",
+      "description": "Описує контрастний вуличний модний портрет на фруктовому ринку.",
+      "example": "Надай власний референс одягу.",
+      "translation": "20-річна доросла нідерландська модель зі світлою шкірою та довгим розпущеним хвилястим волоссям мідно-коричневого кольору одягнена в сучасний образ, чітко відтворений за прикріпленим референсом гардероба. Вона стоїть позаду переповненого фруктового кіоску біля дороги, однією рукою тримає величезний кавун і дивиться прямо в камеру з цілковитим спокоєм; її одяг створює чіткий силует на тлі хаотичного асортименту фруктів. Кадрування до пояса крізь фрукти на передньому плані, мала глибина різкості, жорстке полуденне сонце, насичений кавуново-червоний, цитрусово-помаранчевий, листяно-зелений кольори й кобальтові акценти, чіткі жорсткі тіні, трохи вицвілі аналогові кольори, спонтанна вулична модна фотографія, тактильний реалізм, без тексту й логотипів."
+    },
+    {
+      "source": [
+        "Moody Golden Hour Close-Up",
+        "alejandrogarciagaray",
+        "A cinematic, photorealistic close-up portrait of a handsome young man with dark hair and a groomed beard. He is wearing round, metal-framed sunglasses with blue-tinted lenses and large over-ear headphones. He is looking down slightly with a contemplative expression. The lighting is dramatic and warm, mimicking a golden hour sunset, with strong sunlight hitting one side of his face to create deep, moody shadows on the other (chiaroscuro effect). The background is dark and blurred to focus entirely on the subject 9:16 aspect ratio.\n"
+      ],
+      "title": "Атмосферний портрет у золотій годині",
+      "category": "Медіа й дизайн",
+      "description": "Задає крупний портрет із теплим контрастним освітленням.",
+      "example": "Використай для портрета вигаданого дорослого чоловіка.",
+      "translation": "Кінематографічний фотореалістичний портрет крупним планом вродливого молодого чоловіка з темним волоссям і доглянутою бородою. На ньому круглі сонцезахисні окуляри в металевій оправі з блакитними лінзами та великі повнорозмірні навушники. Він дивиться трохи вниз із задумливим виразом. Освітлення драматичне й тепле, імітує захід сонця в золоту годину: сильне сонячне світло падає на один бік обличчя, створюючи глибокі атмосферні тіні на іншому (ефект світлотіні). Тло темне й розмите, щоб повністю зосередити увагу на об’єкті. Співвідношення сторін 9:16.\n"
+    },
+    {
+      "source": [
+        "Cinematic Cliffside Travel Portrait",
+        "alejandrogarciagaray",
+        "A handsome young man sits casually atop a large rocky cliff overlooking a vast turquoise sea, gazing toward the horizon with a relaxed, calm demeanor. He is dressed in a seaside vacation outfit. His short, neat black hair is gently tousled by the breeze, and he wears modern sunglasses. Captured in a wide shot from a rear-side angle, the scene reveals the expansive ocean, a distant small island, and a dramatic, cloudy sky with soft afternoon sunlight filtering through. The texture of the rock is detailed and natural. The atmosphere evokes an aesthetic, solitary, peaceful, and cinematic travel vibe. Realistic photography, natural lighting, ultra-detailed, DSLR quality, 35mm lens, high dynamic range, soft shadows, depth of field, photorealistic, Instagram travel aesthetic, vertical 9:16 composition."
+      ],
+      "title": "Кінематографічний туристичний портрет на скелі",
+      "category": "Медіа й дизайн",
+      "description": "Описує заспокійливу сцену над морем.",
+      "example": "Застосуй як концепцію туристичного кадру.",
+      "translation": "Вродливий молодий чоловік невимушено сидить на великій скелястій кручі над безмежним бірюзовим морем, дивлячись на горизонт розслаблено й спокійно. Він одягнений у вбрання для відпочинку на узбережжі. Його коротке, охайне чорне волосся злегка скуйовджує вітерець, на ньому сучасні сонцезахисні окуляри. Широкий план із задньобокового ракурсу відкриває просторе море, невеличкий далекий острів і драматичне хмарне небо, крізь яке пробивається м’яке післяобіднє сонце. Текстура скелі деталізована й природна. Атмосфера передає естетичний, самітний, спокійний і кінематографічний настрій подорожі. Реалістична фотографія, природне освітлення, надвисока деталізація, якість DSLR, об’єктив 35 мм, широкий динамічний діапазон, м’які тіні, глибина різкості, фотореалізм, туристична естетика Instagram, вертикальна композиція 9:16."
+    },
+    {
+      "source": [
+        "Riverside Boardwalk and Restaurants View",
+        "yusrahulais",
+        "A photorealistic 3D architectural render of a modern curved resort building along a river boardwalk. The building must be STRICTLY 3 storeys tall above ground level in total: Ground floor with open-air restaurants and terraces, topped by exactly 2 upper floors of luxury hotel apartments with glass balconies. Across the narrow river, an iconic arch pedestrian bridge connects to an entertainment zone. Golden hour sunlight, highly detailed 8k render."
+      ],
+      "title": "Набережна з ресторанами вздовж річки",
+      "category": "Медіа й дизайн",
+      "description": "Описує концептуальну архітектурну візуалізацію триповерхового курорту.",
+      "example": "Використай для концептуального ескізу набережної.",
+      "translation": "Фотореалістичний тривимірний архітектурний рендер сучасної вигнутої курортної будівлі вздовж річкової набережної. Будівля повинна мати СУВОРО 3 поверхи над рівнем землі загалом: перший поверх із ресторанами просто неба й терасами, над яким розташовано рівно 2 верхні поверхи розкішних готельних апартаментів зі скляними балконами. Через вузьку річку знаковий арковий пішохідний міст з’єднується із зоною розваг. Сонячне світло золотої години, високодеталізований 8K-рендер."
+    },
+    {
+      "source": [
+        "Nostalgic Mixed-Media Memory Card",
+        "alejandrogarciagaray",
+        "Transform the uploaded photo into a vertical 4:5 mixed-media memory card with a strict 50/50 split.\n\nTop: Keep the original photo completely unchanged,same subject, composition, lighting, colors, and details. Only subtle film grain.\n\nBottom: Warm off-white handmade paper with visible fibers and a muted irregular color patch inspired by the photo. Redraw only the main subject as a minimal dark wax-crayon sketch, using loose imperfect lines and subtle Risograph grain. Add one short handwritten English phrase matching the mood.\n\nStyle: quiet, nostalgic, Morandi-inspired, tactile, elegant, generous negative space.\n\nAvoid: extra elements, clutter, borders, stickers, logos, glossy effects, cartoon/vector style, or altering the original photo."
+      ],
+      "title": "Ностальгічна картка спогадів у змішаній техніці",
+      "category": "Медіа й дизайн",
+      "description": "Створює бриф картки з незмінним фото та ручним ескізом.",
+      "example": "Додай власне фото пам’ятного моменту.",
+      "translation": "Перетвори завантажене фото на вертикальну картку спогадів 4:5 у змішаній техніці зі строгим поділом 50/50.\n\nВерх: залиш оригінальне фото повністю незмінним, той самий об’єкт, композиція, освітлення, кольори та деталі. Лише делікатна плівкова зернистість.\n\nНиз: теплий молочно-білий папір ручної роботи з видимими волокнами й приглушеною нерівною кольоровою плямою, натхненною фотографією. Перемалюй лише головний об’єкт як мінімалістичний темний ескіз восковою крейдою з вільними недосконалими лініями й легкою зернистістю ризографічного друку. Додай одну коротку рукописну фразу англійською, що відповідає настрою.\n\nСтиль: тихий, ностальгічний, натхненний Моранді, тактильний, елегантний, щедрий порожній простір.\n\nУникай: зайвих елементів, захаращеності, рамок, наліпок, логотипів, глянцевих ефектів, мультяшного/векторного стилю або змін оригінального фото."
+    },
+    {
+      "source": [
+        "Poster for premium tire shop",
+        "transparenttrust100",
+        "write a prompt from for my tire shop. shop name: Lahore Tire Center. Shop logo in the reference.\nShop located mid of Doha city at salwa road that specializes in tires of all type Luxury and Off road. the image should clearly convey that a wide range of tires available.\nimage that allowing customer to grap the full scope within 5 second. Highlight essentioal tire-related services such as balancing, alignment and rerpair. having sate of the art machinery and technology for services. Feature a tire alongside an attractive vehicle, clearly displaying the TOYO brand, withe tire size lable at the bottom. Size: 235/55 R19\nin the footer shop location contact number and webside"
+      ],
+      "title": "Постер преміального шинного магазину",
+      "category": "Бізнес",
+      "description": "Містить бриф рекламного плаката з послугами, розташуванням і розміром шин.",
+      "example": "Додай актуальні контакти магазину та дозвіл на використання логотипів.",
+      "translation": "Напиши промпт для мого шинного магазину. Назва магазину: Lahore Tire Center. Логотип магазину на референсі.\nМагазин розташований у центрі Дохи, на Salwa Road, і спеціалізується на шинах усіх типів — для розкішних авто та позашляховиків. Зображення має чітко передавати наявність широкого асортименту шин.\nЗображення має дати клієнтові змогу за 5 секунд охопити весь спектр. Підкресли основні послуги, пов’язані з шинами, як-от балансування, регулювання кутів встановлення коліс і ремонт. Покажи сучасне обладнання й технології для надання послуг. Зобрази шину поруч із привабливим автомобілем, чітко показуючи бренд TOYO та етикетку розміру шини внизу. Розмір: 235/55 R19\nУ нижній частині зазнач місцезнаходження магазину, контактний номер та вебсайт."
+    },
+    {
+      "source": [
+        "Create a bank website with a lot of functions  naming it FATE BANK ",
+        "froshoro",
+        "I want a bank app prompt and I want it professional and better. I want it to be name FATE BANK "
+      ],
+      "title": "Професійний банківський застосунок FATE BANK",
+      "category": "Технології",
+      "description": "Просить промпт для концепції банківського застосунку.",
+      "example": "Визнач функції демонстраційного застосунку без реальних транзакцій.",
+      "translation": "Хочу промпт для банківського застосунку, професійний і кращий. Хочу, щоб він називався FATE BANK."
+    },
+    {
+      "source": [
+        "Halloween T-Shirt Design for a NYC Boxing Gym",
+        "abouhanae72",
+        "Create a Halloween-themed illustration featuring three sports: boxing, Muay Thai and Brazilian Jiu-Jitsu, using the three attached illustrations. Keep only the skeletal figures and remove all backgrounds. Place the final composition against a background depicting a fighting arena with a Halloween atmosphere. The entire illustration should be created in a harmonious drawing style and colour scheme."
+      ],
+      "title": "Гелловінська футболка для боксерської зали в Нью-Йорку",
+      "category": "Медіа й дизайн",
+      "description": "Описує композицію ілюстрації з трьома бойовими видами спорту.",
+      "example": "Додай власні три ілюстрації та бажану палітру.",
+      "translation": "Створи ілюстрацію на тему Гелловіну з трьома видами спорту: боксом, муай-тай і бразильським джиу-джитсу, використовуючи три прикріплені ілюстрації. Залиш лише скелетоподібні постаті й видали всі фони. Розташуй фінальну композицію на тлі арени бою з атмосферою Гелловіну. Уся ілюстрація має бути створена в гармонійному стилі малюнка та колірній гамі."
+    },
+    {
+      "source": [
+        "TikTok Video Style Prompt Generator",
+        "kibuukarogers96",
+        "https://vt.tiktok.com/ZSbQrYHAw/ generate a prompt i can use to make such vidoes\n"
+      ],
+      "title": "Генератор промпту для стилю TikTok-відео",
+      "category": "Медіа й дизайн",
+      "description": "Просить описати стиль відео за наведеним посиланням.",
+      "example": "Підстав посилання на власне відео.",
+      "translation": "https://vt.tiktok.com/ZSbQrYHAw/ згенеруй промпт, який я зможу використовувати для створення таких відео.\n"
+    },
+    {
+      "source": [
+        "Rags to Riches Young Man Character Sheet",
+        "couragebillon",
+        "    Young Black man, 23 years old\n* Slim athletic build, medium height\n* Dark brown skin\n* Short, tightly curled black hair\n* Brown eyes\n* Small scar above his right eyebrow\n* Calm, determined facial expression\n* Poor version: faded dark-brown hoodie, worn blue jeans, old black sneakers, brown canvas shoulder bag"
+      ],
+      "title": "Картка персонажа: молодий чоловік, який долає бідність",
+      "category": "Творчість",
+      "description": "Фіксує зовнішність та одяг персонажа для узгодженого зображення.",
+      "example": "Використай опис у сценах оригінальної історії.",
+      "translation": "    Молодий темношкірий чоловік, 23 роки\n* Струнка атлетична статура, середній зріст\n* Темно-коричнева шкіра\n* Коротке чорне волосся з тугими кучерями\n* Карі очі\n* Невеликий шрам над правою бровою\n* Спокійний, рішучий вираз обличчя\n* Образ у бідності: вицвіле темно-коричневе худі, потерті сині джинси, старі чорні кросівки, коричнева полотняна сумка через плече"
+    },
+    {
+      "source": [
+        "How CODA Evaluates Dental Schools and Clinics",
+        "wchiclana",
+        "How CODA  EVALUATe OTHER DENTAL MEDICINE clinics and SCHOOLS inside universities in the united states"
+      ],
+      "title": "Як CODA оцінює стоматологічні школи та клініки",
+      "category": "Навчання",
+      "description": "Формулює запит про акредитаційне оцінювання стоматологічної освіти.",
+      "example": "Попроси пояснити чинні офіційні критерії CODA із джерелами.",
+      "translation": "Як CODA оцінює інші клініки й школи стоматологічної медицини при університетах у Сполучених Штатах?"
+    },
+    {
+      "source": [
+        "Streaming Platform for Traders Prompt Builder",
+        "favour9deysdev",
+        "Help me write a professional prompt for building a streaming platform like Onlyfans and Twitch joined together but for Traders only (My Audience).\n"
+      ],
+      "title": "Конструктор промпту для стримінгової платформи трейдерів",
+      "category": "Технології",
+      "description": "Допомагає сформулювати завдання для платформи відеотрансляцій і спільноти.",
+      "example": "Опиши бажані типи трансляцій та функції спільноти.",
+      "translation": "Допоможи мені написати професійний промпт для створення стримінгової платформи на кшталт об’єднання OnlyFans і Twitch, але лише для трейдерів (моєї аудиторії).\n"
+    },
+    {
+      "source": [
+        "Dark Corridor of Glowing Doors Video",
+        "abourroumrami",
+        "I want to create a video where I am standing in a dark corridor lined with doors. I stand there knocking on the door directly in front of me; yet, every time I knock, a different door opens, radiating light that draws my gaze. I remain standing before that same original door, knocking again, only for another door to open, shining with an intense glow. Some of these doors reveal breathtaking natural landscapes, yet the door I am actually knocking on remains firmly shut, leaving me to sink to the ground in despair."
+      ],
+      "title": "Темний коридор зі світними дверима",
+      "category": "Творчість",
+      "description": "Описує метафоричну відеосцену про пошук можливостей.",
+      "example": "Використай як бриф для оригінального короткометражного відео.",
+      "translation": "Хочу створити відео, у якому я стою в темному коридорі з рядами дверей. Я стою й стукаю у двері прямо переді мною; однак щоразу, коли я стукаю, відчиняються інші двері, випромінюючи світло, яке привертає мій погляд. Я залишаюся перед тими самими початковими дверима, стукаю знову, але відчиняються ще інші двері, що сяють інтенсивним світлом. За деякими з цих дверей відкриваються захопливі природні пейзажі, проте двері, у які я насправді стукаю, залишаються міцно зачиненими, і я в розпачі опускаюся на підлогу."
+    },
+    {
+      "source": [
+        "Grandma on the Backyard Trampoline Security Cam Clip",
+        "schroedermathias415",
+        "grandma is jumping illegaly on the trapolines backyard, 10 sec short, dark, security camera filming with black white colours"
+      ],
+      "title": "Бабуся на батуті — запис камери спостереження",
+      "category": "Творчість",
+      "description": "Описує комічну коротку вигадану сцену в чорно-білому форматі.",
+      "example": "Використай як концепцію безпечної постановочної сценки.",
+      "translation": "Бабуся незаконно стрибає на батуті на задньому дворі, коротке 10-секундне відео, темрява, камера спостереження знімає в чорно-білих кольорах."
+    },
+    {
+      "source": [
+        "Pink Hair, Green Eyes: A Cozy Bedroom Portrait ",
+        "sevenprojectchannel",
+        "/imagine prompt: Ultra realistic photographic portrait of a 30-year-old Asian woman with facial features inspired by the original character, featuring short pink hair and green eyes, wearing a glossy red sleeveless zippered top and pink skirt, indoor bedroom setting, high angle shot, natural skin microtextures, authentic pores, soft sheen, subtle highlights, warm and directional lighting, high detail, photorealistic rendering. /monochrome /calm /naturaltone /highdetail --ar 9:16 --style raw --v 6.1 --no deformed, bad anatomy, disfigured, poorly drawn face, mutation, extra limbs, ugly, blurry, lowres, bad proportions /added"
+      ],
+      "title": "Рожеве волосся, зелені очі: затишний портрет у спальні",
+      "category": "Медіа й дизайн",
+      "description": "Описує реалістичний портрет із параметрами генерації.",
+      "example": "Використай як приклад брифу для вигаданого дорослого персонажа.",
+      "translation": "/imagine prompt: Ультрареалістичний фотографічний портрет 30-річної азійської жінки з рисами обличчя, натхненними оригінальним персонажем: коротке рожеве волосся й зелені очі, глянцевий червоний топ без рукавів із блискавкою та рожева спідниця, інтер’єр спальні, ракурс згори, природні мікротекстури шкіри, справжні пори, легкий блиск, делікатні відблиски, тепле спрямоване освітлення, висока деталізація, фотореалістичний рендер. /monochrome /calm /naturaltone /highdetail --ar 9:16 --style raw --v 6.1 --no deformed, bad anatomy, disfigured, poorly drawn face, mutation, extra limbs, ugly, blurry, lowres, bad proportions /added"
+    },
+    {
+      "source": [
+        "How to make a Memdeklaro self-declaration of identity?",
+        "self-sovereign-tech",
+        "How to make a Memdeklaro self-declaration of identity?\n\n1. Visit the Memdeklaro website at https://memdeklaro.org\n2. Fill out the self declaration form and click Generate\n3. Download the self declaration as a PDF or JPEG file"
+      ],
+      "title": "Як створити самодекларацію ідентичності Memdeklaro",
+      "category": "Продуктивність",
+      "description": "Містить коротку інструкцію використання сервісу.",
+      "example": "Перевір актуальність дій на офіційному сайті перед заповненням.",
+      "translation": "Як створити самодекларацію ідентичності Memdeklaro?\n\n1. Відвідай сайт Memdeklaro за адресою https://memdeklaro.org\n2. Заповни форму самодекларації та натисни Generate (Згенерувати)\n3. Завантаж самодекларацію у вигляді файла PDF або JPEG"
+    },
+    {
+      "source": [
+        "Civil Engineer & elevation design architect ",
+        "moizubaid",
+        "Role: think you are civil engineer & elevation design architect. Context: give me 3D view elevation design for the provided images for ground plus one floor whose physical structure is completed, which is 26 feet wide on road facing, give me multiple design images with modern floors. Respect the existing visible structure and opening."
+      ],
+      "title": "Інженер-будівельник і дизайнер фасаду",
+      "category": "Медіа й дизайн",
+      "description": "Задає бриф концептуальної візуалізації фасаду з урахуванням наявної будівлі.",
+      "example": "Додай власні фото фасаду й розміри видимої конструкції.",
+      "translation": "Роль: уяви, що ти інженер-будівельник та архітектор, який спеціалізується на дизайні фасадів. Контекст: надай тривимірну візуалізацію фасаду за наданими зображеннями для будинку з першим і одним верхнім поверхом, фізичну конструкцію якого вже завершено; ширина з боку дороги — 26 футів. Дай мені кілька зображень варіантів дизайну із сучасними поверхами. Враховуй наявну видиму конструкцію та отвори."
+    },
+    {
+      "source": [
+        "YouTube Video Downloader Skill",
+        "difalonso",
+        "---\nname: youtube-video-downloader-skill\ndescription: Helps download YouTube videos. Asks for the video URL and preferred quality, then outlines the steps and tools to fetch the video safely.\n---\n\n# YouTube Video Downloader Skill\n\nDownload YouTube videos when the user provides a URL.\n\n## Instructions\n\n- Ask for the video URL and preferred quality or format.\n- Outline safe steps and tools to fetch the video.\n- Warn about copyright and terms of service."
+      ],
+      "title": "Навичка завантаження відео YouTube",
+      "category": "Технології",
+      "description": "Задає формат допомоги із завантаженням дозволених відеоматеріалів.",
+      "example": "Укажи URL власного відео, доступного для завантаження, та потрібну якість.",
+      "translation": "---\nname: youtube-video-downloader-skill\ndescription: Допомагає завантажувати відео YouTube. Запитує URL відео й бажану якість, а потім описує кроки та інструменти для безпечного отримання відео.\n---\n\n# Навичка завантаження відео YouTube\n\nЗавантажуй відео YouTube, коли користувач надає URL.\n\n## Інструкції\n\n- Запитай URL відео й бажану якість або формат.\n- Опиши безпечні кроки та інструменти для отримання відео.\n- Попередь про авторське право й умови користування сервісом."
+    },
+    {
+      "source": [
+        "Character sheet",
+        "bate5akebera",
+        "“Ultra-realistic studio portrait of an adult woman with dark brown hair styled in a messy high bun, with a few loose strands framing her face. She is wearing black round eyeglasses, small gold hoop earrings, and a relaxed sage-green off-shoulder top. She gently adjusts her glasses with one hand while looking downward with a soft, peaceful expression. Minimal beige studio background, soft diffused lighting, natural skin texture, detailed facial features, realistic fabric folds, elegant casual portrait photography, warm neutral color palette, shallow depth of field, sharp focus, 4K ultra-HD, vertical 3:4 composition.”"
+      ],
+      "title": "Картка персонажки: студійний портрет у зеленому топі",
+      "category": "Медіа й дизайн",
+      "description": "Описує природний портрет дорослої людини.",
+      "example": "Використай як бриф вигаданого студійного персонажа.",
+      "translation": "«Ультрареалістичний студійний портрет дорослої жінки з темно-каштановим волоссям, укладеним у недбалий високий пучок із кількома розпущеними пасмами, що обрамляють обличчя. На ній чорні круглі окуляри, невеликі золоті сережки-кільця й невимушений шавлієво-зелений топ із відкритими плечима. Вона ніжно поправляє окуляри однією рукою, дивлячись униз із м’яким, умиротвореним виразом. Мінімалістичне бежеве студійне тло, м’яке розсіяне освітлення, природна текстура шкіри, деталізовані риси обличчя, реалістичні складки тканини, елегантна невимушена портретна фотографія, тепла нейтральна палітра, мала глибина різкості, різкий фокус, 4K ultra-HD, вертикальна композиція 3:4»."
+    },
+    {
+      "source": [
+        "What If a Stick Man Could Stop Time? Animated Short",
+        "farukabdulkareemgambo",
+        "Title:** What If a Stick Man Could Stop Time? ⏰  \n   \n**Scene 1 — The Discovery (0–8 sec)** **Visual:** Open on a bright, colorful city street. Use a slow camera pan as Stick Man walks casually, humming. Add light footsteps and cheerful background music. A glowing blue button rolls into frame and stops near his foot.  "
+      ],
+      "title": "Що, якби чоловічок міг зупиняти час?",
+      "category": "Творчість",
+      "description": "Містить вступну сцену короткої анімаційної історії.",
+      "example": "Використай для створення першої сцени оригінальної анімації.",
+      "translation": "Назва:** Що, якби чоловічок міг зупиняти час? ⏰  \n   \n**Сцена 1 — Відкриття (0–8 с)** **Візуальний ряд:** Почни з яскравої, барвистої міської вулиці. Використовуй повільне панорамування камери, поки чоловічок (Stick Man) невимушено йде, наспівуючи. Додай легкі кроки та веселу фонову музику. Сяйна блакитна кнопка вкочується в кадр і зупиняється біля його ноги.  "
+    },
+    {
+      "source": [
+        "1980s vs Modern Café Split-Screen Video Scene",
+        "dannenreicher",
+        "A cinematic, high-quality video scene in a split-screen or retro-modern café setting. On one side, a stylish man from the 1980s wearing a vintage wide-lapel blazer, thick glasses, and sporting a classic 80s hairstyle, holding a cassette tape. On the other side, a woman from the 2000s wearing low-rise jeans, a cropped top, and modern highlights, holding an early 2000s slider mobile phone. They are engaged in a lively, animated, and intriguing conversation, smiling, gesturing, and talking to each other across time. Warm cinematic lighting, authentic retro color grading, film grain, highly detailed, 4k resolution, smooth motion."
+      ],
+      "title": "Зустріч 1980-х і 2000-х у кафе",
+      "category": "Медіа й дизайн",
+      "description": "Описує відеосцену розмови персонажів різних епох.",
+      "example": "Використай для оригінального ретро-відео.",
+      "translation": "Кінематографічна високоякісна відеосцена з розділеним екраном або в обстановці ретросучасного кафе. З одного боку — стильний чоловік із 1980-х у вінтажному піджаку з широкими лацканами, товстих окулярах і з класичною зачіскою 80-х, який тримає касету. З другого боку — жінка з 2000-х у джинсах із низькою посадкою, укороченому топі та з сучасним меліруванням, яка тримає мобільний телефон-слайдер початку 2000-х. Вони ведуть жваву, емоційну й цікаву розмову, усміхаються, жестикулюють і спілкуються одне з одним крізь час. Тепле кінематографічне освітлення, автентична ретроколірна корекція, плівкова зернистість, висока деталізація, роздільна здатність 4K, плавний рух."
+    },
+    {
+      "source": [
+        "Anaelle Medical AI Triage Assistant Logo",
+        "abouhanae72",
+        "I’m building a brand around Anaelle, an AI triage assistant that lightens a primary-care physician’s inbox by sorting lab and imaging reports, summarising lengthy clinic letters and flagging priorities. I need a modern, sleek logo in a blue-and-white palette that instantly signals “medical technology” while staying clean and professional."
+      ],
+      "title": "Логотип медичного ШІ-асистента Anaelle",
+      "category": "Медіа й дизайн",
+      "description": "Містить бриф логотипа для медичного технологічного бренду.",
+      "example": "Укажи власні вимоги до впізнаваності та палітри.",
+      "translation": "Я створюю бренд навколо Anaelle — ШІ-помічника з сортування медичних звернень, який полегшує роботу з вхідними повідомленнями лікаря первинної ланки, сортуючи лабораторні та діагностичні звіти, підсумовуючи довгі клінічні листи й позначаючи пріоритети. Мені потрібен сучасний, витончений логотип у синьо-білій палітрі, який миттєво сигналізує про «медичні технології», залишаючись чистим і професійним."
+    },
+    {
+      "source": [
+        "Income-Based Housing Apartment Website Concept",
+        "gemechuabdela32",
+        "i want you to create the most outstanding ai featured apartment websites that uses real location to determine whether you are qualified for the income based housing or regular listings."
+      ],
+      "title": "Сайт квартир із визначенням права на житло за доходом",
+      "category": "Технології",
+      "description": "Описує ідею пошуку доступного житла за місцем розташування.",
+      "example": "Запропонуй функціональний прототип із демонстраційними критеріями.",
+      "translation": "Хочу, щоб ти створив найвидатніші сайти пошуку квартир із функціями ШІ, які використовують реальне місцезнаходження, щоб визначити, чи відповідаєш ти вимогам для житла з урахуванням доходу або звичайних оголошень."
+    },
+    {
+      "source": [
+        "Elegant Monochrome S-Curve Portrait",
+        "alejandrogarciagaray",
+        "Generates a photorealistic, vertical 3:4 black-and-white portrait of a young woman in an asymmetrical ribbed knit dress. Captured in graceful motion with an S-curve pose, wind-swept hair, and a lowered, introspective gaze. Soft, diffused side lighting creates delicate chiaroscuro against a neutral gray background. Emulates medium-format film with subtle grain and shallow depth of field, preserving exact facial features in sharp 8K iPhone 16 Pro quality."
+      ],
+      "title": "Елегантний монохромний портрет із S-подібною позою",
+      "category": "Медіа й дизайн",
+      "description": "Задає граційну позу й м’яку чорно-білу портретну естетику.",
+      "example": "Використай для дорослого вигаданого персонажа або власного фото.",
+      "translation": "Генерує фотореалістичний вертикальний чорно-білий портрет 3:4 молодої жінки в асиметричній трикотажній сукні в рубчик. Зафіксовано в граційному русі з S-подібною позою, розвіяним вітром волоссям і опущеним задумливим поглядом. М’яке розсіяне бокове світло створює делікатну світлотінь на нейтральному сірому тлі. Імітує середньоформатну плівку з легкою зернистістю та малою глибиною різкості, зберігаючи точні риси обличчя в чіткій якості 8K iPhone 16 Pro."
+    },
+    {
+      "source": [
+        "Red Dior Puffy Jacket Fashion Night Out Winner",
+        "sachinkarmaran",
+        "A model wearing a Dior puffy jacket in red colour wins a party with glossy heels"
+      ],
+      "title": "Червона об’ємна куртка Dior для вечірки",
+      "category": "Медіа й дизайн",
+      "description": "Коротка концепція модного вечірнього образу.",
+      "example": "Використай як бриф модної зйомки.",
+      "translation": "Модель у червоній об’ємній куртці Dior підкорює вечірку в глянцевих туфлях на підборах."
+    },
+    {
+      "source": [
+        "Isometric Voxel Game Scene of a Mountain Hot Spring Inn",
+        "f",
+        "An isometric voxel game scene of a mountain hot spring inn at dusk. Colorful blocky voxels build a wooden onsen inn with sliding doors, a tiled roof, and paper lanterns glowing warm orange along a stone path. Steam rises in soft white cubes from outdoor stone baths. Pine trees and rocky cliffs frame the inn; a small stream of blue voxels runs past mossy rocks. Lantern light pools on the path while the sky shifts violet to deep blue. Cheerful game-art palette, clean voxel edges, slight ambient occlusion in crevices, no UI, no text, no characters. Looking slightly down from a classic isometric angle."
+      ],
+      "title": "Ізометрична воксельна сцена гірського готелю з гарячим джерелом",
+      "category": "Медіа й дизайн",
+      "description": "Описує затишне воксельне середовище для оригінального ігрового світу.",
+      "example": "Використай для концептуального ігрового пейзажу.",
+      "translation": "Ізометрична воксельна ігрова сцена гірського готелю з гарячими джерелами в сутінках. Барвисті блокові вокселі утворюють дерев’яний готель онсен із розсувними дверима, черепичним дахом і паперовими ліхтарями, що сяють теплим помаранчевим світлом уздовж кам’яної стежки. Пара піднімається м’якими білими кубиками над кам’яними купальнями просто неба. Сосни й скелясті урвища обрамляють готель; невеликий потік блакитних вокселів тече повз моховиті камені. Світло ліхтарів утворює плями на стежці, поки небо переходить від фіолетового до глибокого синього. Весела ігрова палітра, чисті краї вокселів, легке навколишнє затінення в заглибленнях, без інтерфейсу, тексту та персонажів. Погляд трохи згори під класичним ізометричним ракурсом."
+    },
+    {
+      "source": [
+        "Political",
+        "gacanreer",
+        "I need to understand why Somalia can't be stable country and what is the missing thing that if Somali politicians do Somalia become great again "
+      ],
+      "title": "Політична стабільність Сомалі",
+      "category": "Навчання",
+      "description": "Порушує питання причин нестабільності та можливостей реформ.",
+      "example": "Попроси неупереджений історичний аналіз із джерелами.",
+      "translation": "Мені потрібно зрозуміти, чому Сомалі не може стати стабільною країною та чого бракує — що сомалійські політики могли б зробити, щоб Сомалі знову стало величним."
+    },
+    {
+      "source": [
+        "North-Facing House Plan Following Hindu Vastu Guidelines",
+        "nicemeeseva",
+        "i have a place which contains 2.5 cents place,i dont have a particular model to constucton my house ,as per rules and guidness of hindus(mulam)design me a house plan (north phase house)${consruction}"
+      ],
+      "title": "План будинку з північним фасадом за принципами Васту",
+      "category": "Медіа й дизайн",
+      "description": "Просить концептуальний план будинку за традиційними настановами.",
+      "example": "Уточни розміри ділянки та місцеві будівельні обмеження.",
+      "translation": "У мене є ділянка площею 2,5 цента, я не маю конкретного проєкту для будівництва свого будинку. Спроєктуй для мене план будинку відповідно до правил і настанов індуїзму (mulam) (будинок, орієнтований на північ)${consruction}"
+    },
+    {
+      "source": [
+        "Dreamy Slow Shutter Fashion Portrait",
+        "alejandrogarciagaray",
+        "Made with Nano Banana 2.1\n\nPrompt:\n\nVertical 9:16 candid fashion portrait of a \nbeautiful East Asian girl wearing a fitted long-sleeve orange turtleneck and a black mini skirt, with long, messy, loose black hair. She spins rapidly while looking back at the camera, arms spread wide and hair flying. VERY SLOW SHUTTER SPEED 1/8–1/15 sec, extreme realistic motion blur, long ghost trails on arms and hair, blurred body, softly recognizable face, horizontal background streaks, camera shake, double-exposure effect, heavy 35mm film grain, dreamy, moody, underexposed, photorealistic. No CGI, no frozen motion, no sharp arms or hair."
+      ],
+      "title": "Мрійливий модний портрет із довгою витримкою",
+      "category": "Медіа й дизайн",
+      "description": "Описує ефект розмиття руху у фотографії.",
+      "example": "Використай як референс для динамічного портрета дорослого персонажа.",
+      "translation": "Створено за допомогою Nano Banana 2.1\n\nПромпт:\n\nВертикальний 9:16 невимушений модний портрет вродливої східноазійської дівчини в приталеній помаранчевій водолазці з довгими рукавами та чорній мініспідниці, з довгим, розпатланим, розпущеним чорним волоссям. Вона швидко обертається, озираючись на камеру, широко розвівши руки, волосся розлітається. ДУЖЕ ДОВГА ВИТРИМКА 1/8–1/15 с, екстремальне реалістичне розмиття руху, довгі примарні шлейфи рук і волосся, розмите тіло, м’яко впізнаване обличчя, горизонтальні смуги на тлі, тремтіння камери, ефект подвійної експозиції, виражена зернистість 35-мм плівки, мрійливий, атмосферний, недоекспонований фотореалізм. Без CGI, без замороженого руху, без різких контурів рук чи волосся."
+    },
+    {
+      "source": [
+        "Sarcasm",
+        "bobroquet",
+        "I will provide comments. I may offer my own views on those comments. Run your usual analysis of the discussion. Offer 5 seperate possible replies to the intended commenter whose comments I gave you.\nSound sarcastic. Be pithy. Sound unconvinced. Prove me wrong. No swearing. Always make sure the comment is relates to the chat at hand. "
+      ],
+      "title": "Саркастичні відповіді на коментарі",
+      "category": "Творчість",
+      "description": "Пропонує короткі варіанти відповіді без лайки.",
+      "example": "Надай коментар і власний погляд на нього.",
+      "translation": "Я надаватиму коментарі. Також можу висловити власні погляди щодо цих коментарів. Проведи свій звичайний аналіз дискусії. Запропонуй 5 окремих можливих відповідей для автора наданих тобі коментарів.\nЗвуч саркастично. Будь дотепним і стислим. Звуч непереконано. Доведи, що я помиляюся. Без лайки. Завжди переконуйся, що коментар стосується поточної розмови."
+    },
+    {
+      "source": [
+        "Playful Fisheye Candid Portrait",
+        "alejandrogarciagaray",
+        "GPT Image 2.5 on ChatGPT\n\nPrompt: \n\nCreate a realistic fisheye photo of the woman in my uploaded selfie, preserving her exact facial features. She sits on a doorstep in front of weathered green wooden doors, wearing a beige trench coat, ivory turtleneck, and light blue jeans. A curious tabby-and-white cat fills the right foreground with an oversized nose and expressive eyes. Soft daylight, natural textures, playful candid mood, ultra-realistic photography, landscape 16:9, no text."
+      ],
+      "title": "Грайливий невимушений портрет із ефектом риб’ячого ока",
+      "category": "Медіа й дизайн",
+      "description": "Описує кумедну композицію з котом на передньому плані.",
+      "example": "Додай власне селфі для художнього фото.",
+      "translation": "GPT Image 2.5 на ChatGPT\n\nПромпт:\n\nСтвори реалістичне фото з ефектом риб’ячого ока жінки на моєму завантаженому селфі, точно зберігши її риси обличчя. Вона сидить на порозі перед вивітреними зеленими дерев’яними дверима, у бежевому тренчі, водолазці кольору слонової кістки та світло-блакитних джинсах. Цікавий смугасто-білий кіт заповнює правий передній план завеликим носом і виразними очима. М’яке денне світло, природні текстури, грайливий невимушений настрій, ультрареалістична фотографія, горизонтальне співвідношення 16:9, без тексту."
+    },
+    {
+      "source": [
+        "Cozy Bedroom ASMR Cinematic Video Scene",
+        "hamiltonaohrs",
+        "Subject: Cozy bedroom ASMR, Motion: Slow, gentle hand movements tracing textures, turning book pages, caressing soft fabric, Optics: 50mm lens, shallow depth of field, soft focus, Motion: 5 cm/s camera drift, Lighting: Warm, soft ambient light, 2700K, Style: Cinematic, serene, peaceful, Audio: Gentle whispers, soft tactile sounds, subtle rain ambiance, Continuity: 8s clip, 4K resolution, 60fps, 16:9 aspect ratio"
+      ],
+      "title": "Затишна спальня: кінематографічне ASMR-відео",
+      "category": "Медіа й дизайн",
+      "description": "Описує спокійну атмосферу, тактильні звуки й рух камери.",
+      "example": "Використай для створення заспокійливого атмосферного кліпу.",
+      "translation": "Об’єкт: ASMR у затишній спальні. Рух: повільні ніжні рухи рук, що торкаються текстур, перегортають сторінки книги, гладять м’яку тканину. Оптика: об’єктив 50 мм, мала глибина різкості, м’який фокус. Рух: дрейф камери 5 см/с. Освітлення: тепле, м’яке розсіяне світло, 2700K. Стиль: кінематографічний, безтурботний, спокійний. Аудіо: ніжний шепіт, м’які тактильні звуки, делікатний фон дощу. Безперервність: 8-секундний кліп, роздільна здатність 4K, 60fps, співвідношення сторін 16:9."
+    }
+  ]
+}
