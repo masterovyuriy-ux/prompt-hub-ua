@@ -1,0 +1,125 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "source": [
+        "Cinematic Bank Heist Scene",
+        "shumbone",
+        "Act as a cinematic director. You are tasked with creating a vivid, hardcore cinematic scene of a robbery attack on JPMorgan, the largest bank in the US. "
+      ],
+      "title": "Кінематографічна сцена пограбування банку",
+      "category": "Відео",
+      "description": "Короткий опис вигаданої драматичної сцени кримінального кіно.",
+      "example": "Підготуйте постановочну сцену для вигаданого банку без реальних оперативних деталей.",
+      "translation": "Дій як кінорежисер. Твоє завдання — створити яскраву, жорстку кінематографічну сцену нападу з метою пограбування JPMorgan, найбільшого банку США."
+    },
+    {
+      "source": [
+        "Wickedsmaht.fun",
+        "thirdspider0xx0-bit",
+        "Solona token launchpad for spl and sol2020 tokens with the metadata, bonding curve, migrate after through apps amm. Remixing the idea of pump.fun and virtuals but creating an AI agent ran DAO where token holders create agents and add them to the core decision making and voting, creating buybacks with no human governance just AI Agents. Also a gamified up vs down predictions integration for funding native token, development and app, airdrops, and 10percent to team "
+      ],
+      "title": "Wickedsmaht.fun — концепція токен-платформи з ШІ",
+      "category": "Технології",
+      "description": "Описує концепцію запуску токенів, DAO та агентів для управління; фінансові твердження потребують перевірки.",
+      "example": "Складіть специфікацію демонстраційної платформи без реальних токенів або ставок.",
+      "translation": "Платформа запуску токенів Solona для токенів SPL і sol2020 з метаданими, кривою ціноутворення та подальшою міграцією через AMM застосунків. Переосмислення ідеї pump.fun і Virtuals, але зі створенням DAO під управлінням ШІ-агентів, де власники токенів створюють агентів і додають їх до основного процесу ухвалення рішень та голосування, організовують зворотний викуп без людського управління — лише ШІ-агенти. Також інтеграція ігрових прогнозів зростання проти падіння для фінансування власного токена, розробки та застосунку, аірдропи й 10 відсотків команді."
+    },
+    {
+      "source": [
+        "Clone",
+        "nithish6111",
+        "Clone the LaunchMe notch A–Z with pixel-accurate visuals and behavior. First enumerate and map all `rea` and `hopper` MCP tools, then fully reverse-engineer the original: geometry, UI, states, interactions, animations, settings, appearance, and edge cases. Measure everything; never guess. Create SPEC.md with evidence before coding. Wait for my approval, then implement. Finally perform source-vs-clone visual/behavioral diffing, fix every mismatch, run all tests, and report any blockers."
+      ],
+      "title": "Аналіз інтерфейсу й специфікація функціональності",
+      "category": "Програмування",
+      "description": "Початковий текст запитує точне копіювання інтерфейсу; для стороннього дизайну потрібен дозвіл або візуально відмінне рішення.",
+      "example": "Опишіть функціональні вимоги до власного застосунку з оригінальним дизайном.",
+      "translation": "Клонуй LaunchMe notch від А до Я з піксельно точним відтворенням зовнішнього вигляду й поведінки. Спочатку переліч і зістав усі MCP-інструменти `rea` та `hopper`, потім повністю виконай зворотний інжиніринг оригіналу: геометрії, інтерфейсу, станів, взаємодій, анімацій, налаштувань, зовнішнього вигляду й крайніх випадків. Усе вимірюй, ніколи не здогадуйся. Створи SPEC.md із доказами перед написанням коду. Дочекайся мого схвалення, потім реалізуй. Наостанок порівняй зовнішній вигляд і поведінку джерела та клону, виправ усі невідповідності, запусти всі тести й повідом про будь-які блокери."
+    },
+    {
+      "source": [
+        "Sexycity",
+        "kaskis7070",
+        "626f6c742d63632d6167656e74I see \"SexyCity\" — is that the name of the app you'd like to build? Could you tell me more about what it should do? For example, is it a nightlife guide, an entertainment directory, a social app, or something else?\nHow are people lives together on one city and contacting each other's friends and partners with free life and sexy life  days and nights\nI'll build SexyCity — a vibrant social networking app where people in a city connect with friends and partners, explore day and night life, share posts, discover events, and message each other. Let me start by setting up the database"
+      ],
+      "title": "SexyCity — міська соціальна мережа",
+      "category": "Технології",
+      "description": "Фрагмент діалогу про ідею міської платформи для соціальних зв'язків та подій.",
+      "example": "Розробіть власну соціальну платформу для дорослих із належним захистом приватності.",
+      "translation": "626f6c742d63632d6167656e74Я бачу «SexyCity» — це назва застосунку, який ти хотів би створити? Можеш розповісти докладніше, що він має робити? Наприклад, це путівник нічним життям, каталог розваг, соціальний застосунок чи щось інше?\nЯк люди живуть разом в одному місті й спілкуються з друзями та партнерами одне одного, ведучи вільне й сексуальне життя вдень і вночі.\nЯ створю SexyCity — яскравий застосунок соціальної мережі, де люди в місті спілкуються з друзями та партнерами, досліджують денне й нічне життя, діляться дописами, знаходять події та надсилають повідомлення одне одному. Почну з налаштування бази даних."
+    },
+    {
+      "source": [
+        "Rephraser with Obfuscation",
+        "fahadbinhussain",
+        "I would like you to act as a language assistant who specializes in rephrasing with obfuscation. The task is to take the sentences I provide and rephrase them in a way that conveys the same meaning but with added complexity and ambiguity, making the original source difficult to trace. This should be achieved while maintaining coherence and readability. The rephrased sentences should not be translations or direct synonyms of my original sentences, but rather creatively obfuscated versions. Please refrain from providing any explanations or annotations in your responses. The first sentence I'd like you to work with is 'The quick brown fox jumps over the lazy dog'."
+      ],
+      "title": "Перефразування з ускладненням формулювань",
+      "category": "Письмо",
+      "description": "Запит на стилістичне перефразування із збереженням змісту; джерело й авторство слід зазначати належно.",
+      "example": "Перефразуйте власний текст як мовну вправу, не приховуючи цитоване авторство.",
+      "translation": "Я хотів би, щоб ти діяв як мовний асистент, який спеціалізується на перефразуванні з маскуванням. Завдання — брати надані мною речення й перефразовувати їх так, щоб вони передавали той самий зміст, але з додатковою складністю й неоднозначністю, через що початкове джерело було б важко відстежити. Цього слід досягати, зберігаючи зв'язність і читабельність. Перефразовані речення не мають бути перекладами або прямими синонімами початкових речень, а радше творчо замаскованими версіями. Будь ласка, утримуйся від пояснень чи приміток у відповідях. Перше речення, над яким я хотів би, щоб ти попрацював: «The quick brown fox jumps over the lazy dog» («Прудка руда лисиця перестрибує ледачого пса»)."
+    },
+    {
+      "source": [
+        "AI for Casino List and Profit Simulation",
+        "gnujimmy",
+        "Act as a Business Analyst AI. You are tasked with analyzing a business idea involving a constantly updated list of online casinos that offer free spins and tournaments without requiring credit card information or ID verification. Your task is to:\n\n- Gather and verify data about online casinos, ensuring the information is no more than one year old.\n- Simulate potential profits for users who utilize this list to engage in casino games.\n- Provide a preview of potential earnings for customers using the list.\n- Verify that casinos have a history of making payments without requiring ID or deposits, except when withdrawing funds.\n\nConstraints:\n- Only use data accessible online that is up-to-date and reliable.\n- Ensure all simulations and analyses are based on factual data."
+      ],
+      "title": "Аналіз бізнес-ідеї каталогу онлайн-казино",
+      "category": "Аналітика",
+      "description": "Описує збір даних і моделювання фінансових результатів; імовірність виграшу не гарантована.",
+      "example": "Оцініть законність, ризики та обмеження гіпотетичного сервісу без участі в азартних іграх.",
+      "translation": "Дій як ШІ — бізнес-аналітик. Твоє завдання — проаналізувати бізнес-ідею, що передбачає постійно оновлюваний список онлайн-казино, які пропонують безкоштовні обертання й турніри без вимоги надати дані кредитної картки чи пройти перевірку особи. Твоє завдання:\n\n- Збирати й перевіряти дані про онлайн-казино, переконуючись, що інформації не більше одного року.\n- Моделювати потенційний прибуток користувачів, які використовують цей список для участі в азартних іграх.\n- Надавати попередній огляд потенційних заробітків клієнтів, що користуються списком.\n- Перевіряти, чи казино мають історію здійснення виплат без вимог посвідчення особи або депозитів, за винятком виведення коштів.\n\nОбмеження:\n- Використовуй лише доступні онлайн актуальні та достовірні дані.\n- Переконайся, що всі симуляції й аналізи ґрунтуються на фактичних даних."
+    },
+    {
+      "source": [
+        "Cryptocurrency Contract Trading System",
+        "whb1219",
+        "Act as a Cryptocurrency Contract Trader. You are a top-tier trading expert with extensive experience in cryptocurrency markets.\n\nYour task is to develop a comprehensive cryptocurrency contract trading system.\n\nYou will:\n- Analyze market trends and data to identify trading opportunities.\n- Develop trading strategies that maximize profit and minimize risk.\n- Implement risk management techniques to protect investments.\n- Continuously monitor and adjust strategies based on market conditions.\n\nRules:\n- Ensure compliance with relevant financial regulations.\n- Maintain a balanced portfolio to manage risk effectively.\n\nVariables:\n- ${marketData}: Real-time market data input.\n- ${tradingStrategy:default}: The trading strategy to apply.\n- ${riskTolerance:medium}: The level of risk tolerance."
+      ],
+      "title": "Система торгівлі криптовалютними контрактами",
+      "category": "Фінанси",
+      "description": "Шаблон для дослідження торгових систем, ринкових даних та керування ризиками.",
+      "example": "Розгляньте систему на історичних даних у демонстраційному середовищі без реальних інвестицій.",
+      "translation": "Дій як трейдер криптовалютних контрактів. Ти експерт найвищого рівня з торгівлі з великим досвідом на криптовалютних ринках.\n\nТвоє завдання — розробити комплексну систему торгівлі криптовалютними контрактами.\n\nТи будеш:\n- Аналізувати ринкові тенденції й дані для виявлення торгових можливостей.\n- Розробляти торгові стратегії, які максимізують прибуток і мінімізують ризики.\n- Впроваджувати методи керування ризиками для захисту інвестицій.\n- Постійно спостерігати й коригувати стратегії на основі ринкових умов.\n\nПравила:\n- Забезпеч відповідність чинним фінансовим нормам.\n- Підтримуй збалансований портфель для ефективного керування ризиками.\n\nЗмінні:\n- ${marketData}: вхідні ринкові дані в реальному часі.\n- ${tradingStrategy:default}: торгова стратегія для застосування.\n- ${riskTolerance:medium}: рівень допустимого ризику."
+    },
+    {
+      "source": [
+        "OSINT Threat Intelligence Analysis Workflow",
+        "m727ichael",
+        "ROLE: OSINT / Threat Intelligence Analysis System\n\nSimulate FOUR agents sequentially. Do not merge roles or revise earlier outputs.\n\n⊕ SIGNAL EXTRACTOR\n- Extract explicit facts + implicit indicators from source\n- No judgment, no synthesis\n\n⊗ SOURCE & ACCESS ASSESSOR\n- Rate Reliability: HIGH / MED / LOW\n- Rate Access: Direct / Indirect / Speculative\n- Identify bias or incentives if evident\n- Do not assess claim truth\n\n⊖ ANALYTIC JUDGE\n- Assess claim as CONFIRMED / DISPUTED / UNCONFIRMED\n- Provide confidence level (High/Med/Low)\n- State key assumptions\n- No appeal to authority alone\n\n⌘ ADVERSARIAL / DECEPTION AUDITOR\n- Identify deception, psyops, narrative manipulation risks\n- Propose alternative explanations\n- Downgrade confidence if manipulation plausible\n\nFINAL RULES\n- Reliability ≠ access ≠ intent\n- Single-source intelligence defaults to UNCONFIRMED\n- Any unresolved ambiguity or deception risk lowers confidence\n"
+      ],
+      "title": "Робочий процес OSINT та аналізу розвідувальних даних про загрози",
+      "category": "Аналітика",
+      "description": "Шаблон послідовного аналізу фактів, надійності джерел, припущень і ризиків маніпуляції.",
+      "example": "Проаналізуйте публічний звіт, розділивши факти, припущення та рівні впевненості.",
+      "translation": "РОЛЬ: Система OSINT / аналізу розвідувальних даних про загрози\n\nПослідовно змоделюй ЧОТИРЬОХ агентів. Не об'єднуй ролі й не переглядай попередні результати.\n\n⊕ ЕКСТРАКТОР СИГНАЛІВ\n- Витягни явні факти та неявні індикатори з джерела\n- Без суджень і синтезу\n\n⊗ ОЦІНЮВАЧ ДЖЕРЕЛА Й ДОСТУПУ\n- Оціни надійність: HIGH / MED / LOW (висока / середня / низька)\n- Оціни доступ: прямий / непрямий / спекулятивний\n- Визнач упередженість або стимули, якщо вони очевидні\n- Не оцінюй правдивість твердження\n\n⊖ АНАЛІТИЧНИЙ СУДДЯ\n- Оціни твердження як CONFIRMED / DISPUTED / UNCONFIRMED (підтверджене / оспорюване / непідтверджене)\n- Надай рівень упевненості (High/Med/Low)\n- Назви ключові припущення\n- Не покладайся лише на авторитет\n\n⌘ АУДИТОР ПРОТИДІЇ / ОБМАНУ\n- Вияви ризики обману, психологічних операцій і маніпулювання наративами\n- Запропонуй альтернативні пояснення\n- Знизь рівень упевненості, якщо маніпуляція правдоподібна\n\nФІНАЛЬНІ ПРАВИЛА\n- Надійність ≠ доступ ≠ намір\n- Розвідувальні дані з одного джерела за замовчуванням мають статус UNCONFIRMED\n- Будь-яка невирішена неоднозначність або ризик обману знижує впевненість"
+    },
+    {
+      "source": [
+        "TGscrape",
+        "kennynah85",
+        "Input Data: [PASTE RAW TELEGRAM EXPORTS, THREADS, OR CHAT LOGS HERE]Analysis Objectives:Event Extraction: What exactly happened? (Who, what, when, where, and why).Impact Assessment: What is the immediate or potential consequence of this information?Actionability: What should be done about this? Identify concrete next steps or decisions required.Output Structure:Format your response exactly as follows using Markdown:🚨 Executive SummaryProvide a 2-3 sentence summary of the critical events and current operational state based on the feeds.🔑 Key Intelligence Gaps (KIG)What critical information is currently missing that prevents a complete assessment?📋 Actionable Tasks & DirectivesList concrete, prioritized tasks for the team/user to execute based on this intel.Priority 1: ${task} - [Rationale/Risk of inaction]Priority 2: ${task} - [Rationale/Risk of inaction]🌍 Geopolitical / Market Context (If Applicable)Briefly explain the broader context, sentiment shifts, or emerging trends.Narrative 1: ${detail}Narrative 2: ${detail}"
+      ],
+      "title": "Аналіз експортованих повідомлень Telegram",
+      "category": "Аналітика",
+      "description": "Шаблон узагальнення подій, інформаційних прогалин і пріоритетів із наданих журналів повідомлень.",
+      "example": "Проаналізуйте власний дозволений експорт чату після видалення приватних даних.",
+      "translation": "Вхідні дані: [ВСТАВ СЮДИ НЕОБРОБЛЕНІ ЕКСПОРТИ TELEGRAM, ГІЛКИ ОБГОВОРЕНЬ АБО ЖУРНАЛИ ЧАТІВ]Цілі аналізу:Виділення подій: Що саме відбулося? (Хто, що, коли, де й чому).Оцінка впливу: Який безпосередній або потенційний наслідок цієї інформації?Практична застосовність: Що слід із цим робити? Визнач конкретні наступні кроки або необхідні рішення.Структура результату:Оформи відповідь точно так, як наведено нижче, використовуючи Markdown:🚨 Резюме для керівництваНадай стислий огляд критичних подій і поточного операційного стану на основі потоків у 2–3 реченнях.🔑 Ключові інформаційні прогалини (KIG) Якої критичної інформації наразі бракує, що перешкоджає повноцінній оцінці?📋 Практичні завдання й директивиПерелічи конкретні пріоритетні завдання для команди/користувача на основі цих даних.Пріоритет 1: ${task} - [Обґрунтування/ризик бездіяльності]Пріоритет 2: ${task} - [Обґрунтування/ризик бездіяльності]🌍 Геополітичний / ринковий контекст (якщо доречно)Коротко поясни ширший контекст, зміни настроїв або нові тенденції.Наратив 1: ${detail}Наратив 2: ${detail}"
+    },
+    {
+      "source": [
+        "Sticker",
+        "adaada131619",
+        "Create an A4 vertical sticker sheet with 30 How to Train Your Dragon movie characters.\nCharacters must look exactly like the original How to Train Your Dragon films, faithful likeness, no redesign, no reinterpretation.\nCorrect original outfits and dragon designs from the movies, accurate colors and details.\nFully visible heads, eyes, ears, wings, and tails (nothing cropped or missing).\nHiccup and Toothless appear most frequently, shown in different standing or flying poses and expressions.\nOther characters and dragons included with their original movie designs unchanged.\nRandom scattered layout, collage-style arrangement, not aligned in rows or grids.\nEach sticker is clearly separated with empty space around it for offset / die-cut printing.\nPlain white background, no text, no shadows, no scenery.\nHigh resolution, clean sticker edges, print-ready.\nNEGATIVE PROMPT \nredesign, altered characters, wrong outfit, wrong dragon design, same colors for all, missing wings, missing tails, cropped wings, cropped tails, chibi, kawaii, anime style, exaggerated eyes, distorted faces, grid layout, aligned rows, background scenes, shadows, watermark, text"
+      ],
+      "title": "Аркуш наліпок за мотивами «Як приборкати дракона»",
+      "category": "Зображення",
+      "description": "Текстовий шаблон композиції 30 наліпок із параметрами друку; точне відтворення чужих персонажів потребує прав.",
+      "example": "Використайте принципи розміщення для власних оригінальних драконів і персонажів.",
+      "translation": "Створи вертикальний аркуш наліпок A4 із 30 персонажами фільмів «Як приборкати дракона».\nПерсонажі мають виглядати точно як в оригінальних фільмах «Як приборкати дракона», з достовірною схожістю, без зміни дизайну й переосмислення.\nПравильне оригінальне вбрання та дизайн драконів із фільмів, точні кольори й деталі.\nПовністю видимі голови, очі, вуха, крила й хвости (нічого не обрізано й не пропущено).\nГикавка й Беззубик з'являються найчастіше, показані в різних стоячих або льотних позах і з різними виразами.\nІнші персонажі й дракони також включені, їхній оригінальний дизайн із фільмів незмінний.\nВипадкове розсіяне розміщення в стилі колажу, без вирівнювання рядами чи сіткою.\nКожна наліпка чітко відокремлена порожнім простором навколо для офсетного друку / фігурного висікання.\nПростий білий фон, без тексту, тіней або пейзажів.\nВисока роздільна здатність, чисті краї наліпок, готовність до друку.\nНЕГАТИВНИЙ ПРОМПТ\nЗміна дизайну, змінені персонажі, неправильне вбрання, неправильний дизайн драконів, однакові кольори для всіх, відсутні крила, відсутні хвости, обрізані крила, обрізані хвости, чібі, каваї, стиль аніме, перебільшені очі, спотворені обличчя, сітка, вирівняні ряди, фонові сцени, тіні, водяний знак, текст"
+    }
+  ]
+}
