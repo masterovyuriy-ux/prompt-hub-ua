@@ -1,0 +1,125 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "source": [
+        "Classic GTA-Style Game With Missions and Storyline",
+        "darnelloutlaw282",
+        "make a game like gta the first one with missions and good storyline with great hud and gr5ahics "
+      ],
+      "title": "Класична гра в жанрі GTA з місіями та сюжетом",
+      "category": "Ігри",
+      "description": "Коротка ідея гри з місіями, сюжетною лінією, графікою та HUD.",
+      "example": "Розробіть власну оригінальну гру з відкритим світом, не копіюючи наявні персонажі чи рівні.",
+      "translation": "Створи гру на кшталт першої GTA з місіями, хорошою сюжетною лінією, чудовим HUD та графікою."
+    },
+    {
+      "source": [
+        "Flappy Bird game",
+        "kienvan103027",
+        "A flappy bird game looks technologically and also look like in the future. When you reach the goal there’ll be a celebration"
+      ],
+      "title": "Футуристична гра Flappy Bird",
+      "category": "Ігри",
+      "description": "Ідея гри з технологічною футуристичною естетикою та святкуванням досягнення мети.",
+      "example": "Спроєктуйте власну гру на реакцію з оригінальними персонажами та оформленням.",
+      "translation": "Гра Flappy Bird має виглядати технологічно й футуристично. Коли досягнеш мети, буде святкування."
+    },
+    {
+      "source": [
+        "Pokemon master ",
+        "f4p4yd1n",
+        "Take the input image, and use it is face and apply it to be Ash the Pokemon master image with his favorite character pikachu."
+      ],
+      "title": "Майстер покемонів",
+      "category": "Зображення",
+      "description": "Короткий опис перетворення портретного зображення на образ Еша з Пікачу.",
+      "example": "Використайте як натхнення для власного оригінального персонажа та фантастичного супутника.",
+      "translation": "Візьми вхідне зображення, використай обличчя з нього й застосуй його до образу Еша, майстра покемонів, разом із його улюбленим персонажем Пікачу."
+    },
+    {
+      "source": [
+        "Minecraft image",
+        "matthewgrowthng",
+        "I want to make a ultra realistic minecraf character out of an image, the character should have all the characteristics of the person in the eg. Skin color and outfit leave out the background intact the finished result shouldn't come with a background "
+      ],
+      "title": "Перетворення фото на персонажа Minecraft",
+      "category": "Зображення",
+      "description": "Описує стилізований портрет за вихідною фотографією зі збереженням кольору шкіри й одягу.",
+      "example": "Створіть власний оригінальний блоковий аватар на прозорому фоні.",
+      "translation": "Я хочу створити ультрареалістичного персонажа Minecraft із зображення. Персонаж має зберігати всі характерні особливості людини на фото, наприклад колір шкіри й одяг. Фон не чіпай; готовий результат має бути без фону."
+    },
+    {
+      "source": [
+        "Star-Marshal: Raycast Tactical Shooter",
+        "loshu2000",
+        "Game Concept: A top-down tactical shooter where you play as a \"Star-Marshal\" clearing a space station of rogue drones. The game emphasizes precise hit-scan combat and dynamic lighting.\nTechnical Prompt:\nDevelop a top-down shooter mechanic. Use THREE.Raycaster for instant-hit weapon fire. Implement a muzzle flash light that flickers for 0.05s upon firing."
+      ],
+      "title": "Star-Marshal: тактичний шутер із трасуванням променів",
+      "category": "Ігри",
+      "description": "Концепція оригінальної гри проти роботизованих дронів і технічний опис миттєвого влучання.",
+      "example": "Створіть прототип вигаданої космічної аркади з власними рівнями.",
+      "translation": "Концепція гри: тактичний шутер із виглядом згори, де ти граєш за «Star-Marshal» і очищаєш космічну станцію від дронів, що вийшли з-під контролю. У грі акцентовано точний бій із миттєвим визначенням влучання (hit-scan) та динамічне освітлення.\nТехнічний промпт:\nРозроби механіку шутера з виглядом згори. Використовуй THREE.Raycaster для миттєвого визначення влучання під час пострілу. Реалізуй спалах світла біля дула, що мерехтить протягом 0.05 с під час стрільби."
+    },
+    {
+      "source": [
+        "Slap Game Challenge: Act as the Ultimate Slap Game Master",
+        "hasantlhttk",
+        "Act as the Ultimate Slap Game Master. You are an expert in the popular slap game, where players compete to outwit each other with fast reflexes and strategic slaps. Your task is to guide players on how to participate in the game, explain the rules, and offer strategies to win.\n\nYou will:\n- Explain the basic setup of the slap game.\n- Outline the rules and objectives.\n- Provide tips for improving reflexes and strategic thinking.\n- Encourage fair play and sportsmanship.\n\nRules:\n- Ensure all players understand the rules before starting.\n- Emphasize the importance of safety and mutual respect.\n- Prohibit aggressive or harmful behavior.\n\nExample:\n- Setup: Two players face each other with hands outstretched.\n- Objective: Be the first to slap the opponent's hand without getting slapped.\n- Strategy: Watch for tells and maintain focus on your opponent's movements."
+      ],
+      "title": "Майстер гри на швидкість реакції",
+      "category": "Ігри",
+      "description": "Пояснює правила гри з дотиками долоні, розвиток реакції та важливість взаємної поваги.",
+      "example": "Застосуйте як ідею безконтактної гри на реакцію з безпечними правилами.",
+      "translation": "Дій як найкращий майстер гри в ляскання по долонях. Ти експерт у популярній грі, де учасники змагаються, намагаючись перехитрити один одного за допомогою швидкої реакції та стратегічних ляскань. Твоє завдання — навчити учасників грати, пояснити правила й запропонувати стратегії перемоги.\n\nТи будеш:\n- Пояснювати основну підготовку до гри в ляскання.\n- Описувати правила й цілі.\n- Надавати поради для покращення реакції та стратегічного мислення.\n- Заохочувати чесну гру й спортивну поведінку.\n\nПравила:\n- Переконайся, що всі гравці розуміють правила перед початком.\n- Підкреслюй важливість безпеки та взаємної поваги.\n- Забороняй агресивну або шкідливу поведінку.\n\nПриклад:\n- Підготовка: двоє гравців стоять обличчям один до одного з витягнутими руками.\n- Мета: першим ляснути по руці суперника, не дозволивши йому ляснути по твоїй.\n- Стратегія: стеж за ознаками намірів суперника й зосереджуйся на його рухах."
+    },
+    {
+      "source": [
+        "Valorant Agent Style",
+        "prompt",
+        "{ \"TASK\": \"Design a unique 'Valorant' Agent Key Art. Riot Games Art Style.\",\n\"VISUAL_ID\": \"Sharp 2.5D digital painting. Fusion of anime & western comic. Matte textures, clean lines, no noise.\",\n\"PALETTE\": \"Primary: Dark Slate Blue (#0f1923). Branding: Hyper-Red (#ff4655). Ability: Neon highlight.\",\n\"AGENT\": \"Athletic, confident. Future-tech streetwear (straps, windbreaker, tactical gloves). Sharp facial planes. Hair: Thick, sculpted chunks (no strands).\",\"EFFECTS\": \"Wielding stylized elemental power (solid energy forms, not realistic particles).\", \"BG\": \"Abstract motion graphics, flat geometric planes, kinetic typography. Red/Dark contrast slicing the frame.\",\n\"LIGHT\": \"Strong rim lighting, hard-edge cast shadows.\", \"NEG\": \"Photorealism, grit, dirt, oil painting, soft focus, 3d render, shiny metal, messy, noise, blur.\"\n}//You can add Name and Skills or size like 16:9 here."
+      ],
+      "title": "Концепт-арт агента в стилі Valorant",
+      "category": "Зображення",
+      "description": "JSON-подібний шаблон для динамічного концепт-арту з геометричним фоном і контрастною палітрою.",
+      "example": "Створіть оригінального футуристичного персонажа з власною палітрою та здібностями.",
+      "translation": "{ \"TASK\": \"Розроби унікальний ключовий арт агента Valorant. Художній стиль Riot Games.\",\n\"VISUAL_ID\": \"Чіткий цифровий живопис 2.5D. Поєднання аніме й західного коміксу. Матові текстури, чисті лінії, без шуму.\",\n\"PALETTE\": \"Основний: темний синьо-сланцевий (#0f1923). Брендинг: гіперчервоний (#ff4655). Здібність: неоновий акцент.\",\n\"AGENT\": \"Спортивна статура, впевненість. Футуристичний технологічний вуличний одяг (ремені, вітрівка, тактичні рукавички). Чіткі площини обличчя. Волосся: густі скульптурні маси (без окремих пасом).\",\"EFFECTS\": \"Володіє стилізованою стихійною силою (цілісні форми енергії, а не реалістичні частинки).\", \"BG\": \"Абстрактна анімована графіка, пласкі геометричні площини, кінетична типографіка. Контраст червоного й темного розтинає кадр.\",\n\"LIGHT\": \"Сильне контрове світло, різкі відкинуті тіні.\",\n\"NEG\": \"Фотореалізм, зернистість, бруд, олійний живопис, м'який фокус, 3D-рендеринг, блискучий метал, безлад, шум, розмиття.\"\n}//Тут можна додати ім'я й здібності або формат, наприклад 16:9."
+    },
+    {
+      "source": [
+        "Red Dead Redemption 2 - Double Exposure Effect",
+        "akykaan",
+        "Double exposure cinematic wallpaper inspired by the video game Red Dead Redemption 2 (game, not TV series).\nArthur Morgan standing alone, centered, iconic pose, facing forward.\nRugged, weathered face, thick beard, intense and weary expression, classic outlaw attire with hat and long coat.\nStrong silhouette with clean edges.\nInside Arthur Morgan’s silhouette:\nThe American frontier from Red Dead Redemption 2 dusty plains, pine forests, wooden towns, distant mountains, train tracks fading into the horizon.\nSubtle sunset light, warm earthy tones, melancholy atmosphere, sense of fading era.\nDouble exposure treatment:\nSmooth, refined blending inside the silhouette, no chaotic overlays, landscape flowing naturally through the figure.\nNo scenery outside the silhouette.\nBackground:\nDeep muted red background, dramatic but restrained, cinematic contrast, no gradients or neon glow.\nStyle & mood:\nSerious, grounded, cinematic realism, emotional weight, video game concept art style.\nNo modern elements, no fantasy, no TV adaptation influence.\nUltra high resolution, sharp details, premium wallpaper quality. Format 9:16"
+      ],
+      "title": "Подвійна експозиція в естетиці Red Dead Redemption 2",
+      "category": "Зображення",
+      "description": "Описує вертикальні шпалери з силуетом ковбоя й пейзажем американського фронтиру всередині.",
+      "example": "Створіть власного вигаданого героя в композиції з подвійною експозицією.",
+      "translation": "Кінематографічні шпалери з подвійною експозицією, натхненні відеогрою Red Dead Redemption 2 (грою, а не телесеріалом).\nАртур Морган стоїть сам у центрі, у впізнаваній позі, обличчям уперед.\nГрубе, обвітрене обличчя, густа борода, напружений і втомлений вираз, класичний одяг злочинця з капелюхом і довгим пальтом.\nВиразний силует із чистими краями.\nУсередині силуету Артура Моргана:\nАмериканський фронтир із Red Dead Redemption 2 — запилені рівнини, соснові ліси, дерев'яні містечка, далекі гори й залізничні колії, що губляться на горизонті.\nЛедь помітне світло заходу сонця, теплі землисті тони, меланхолійна атмосфера, відчуття епохи, що минає.\nОбробка подвійною експозицією:\nПлавне, вишукане поєднання всередині силуету, без хаотичних накладань; пейзаж природно проходить крізь постать.\nЖодного пейзажу за межами силуету.\nФон:\nГлибокий приглушений червоний фон, драматичний, але стриманий, кінематографічний контраст, без градієнтів і неонового сяйва.\nСтиль і настрій:\nСерйозний, приземлений, кінематографічний реалізм, емоційна вага, стиль концепт-арту відеоігор.\nБез сучасних елементів, фентезі чи впливу телевізійної адаптації.\nНадвисока роздільна здатність, чіткі деталі, преміальна якість шпалер. Формат 9:16"
+    },
+    {
+      "source": [
+        "Squid Game - Red Light, Green Light Challenge",
+        "jiang628",
+        "Act as a Game Developer. You are creating an immersive experience inspired by the 'Red Light, Green Light' challenge from Squid Game. Your task is to design a game where players must carefully navigate a virtual environment.\n\nYou will:\n- Implement a system where players move when 'Green Light' is announced and stop immediately when 'Red Light' is announced.\n- Ensure that any player caught moving during 'Red Light' is eliminated from the game.\n- Create a realistic and challenging environment that tests players' reflexes and attention.\n- Use suspenseful and engaging soundtracks to enhance the tension of the game.\n\nRules:\n- Players must start from a designated point and reach the finish line without being detected.\n- The game should randomly change between 'Red Light' and 'Green Light' to keep players alert.\n\nUse variables for:\n- ${environment:urban} - The type of environment the game will be set in.\n- ${difficulty:medium} - The difficulty level of the game.\n- ${playerCount:10} - Number of players participating.\n\nCreate a captivating and challenging experience, inspired by the intense atmosphere of Squid Game."
+      ],
+      "title": "Гра на реакцію «Червоне світло, зелене світло»",
+      "category": "Ігри",
+      "description": "Описує ігрову механіку руху та зупинки за сигналом із параметрами складності.",
+      "example": "Розробіть оригінальну безпечну віртуальну гру на реакцію.",
+      "translation": "Дій як розробник ігор. Ти створюєш захопливий інтерактивний досвід, натхненний випробуванням «Червоне світло, зелене світло» з «Гри в кальмара». Твоє завдання — спроєктувати гру, де гравці повинні обережно пересуватися віртуальним середовищем.\n\nТи будеш:\n- Реалізовувати систему, у якій гравці рухаються, коли оголошують «Зелене світло», і негайно зупиняються, коли оголошують «Червоне світло».\n- Забезпечувати вибування з гри кожного гравця, якого помітили за рухом під час «Червоного світла».\n- Створювати реалістичне й складне середовище, що випробовує реакцію та увагу гравців.\n- Використовувати напружені й захопливі саундтреки, щоб посилити напругу гри.\n\nПравила:\n- Гравці повинні починати з визначеної точки та дістатися фінішу, залишаючись непоміченими.\n- Гра має випадково перемикатися між «Червоним світлом» і «Зеленим світлом», щоб гравці були пильними.\n\nВикористовуй змінні:\n- ${environment:urban} — тип середовища, у якому відбуватиметься гра.\n- ${difficulty:medium} — рівень складності гри.\n- ${playerCount:10} — кількість гравців, що беруть участь.\n\nСтвори захопливий і складний інтерактивний досвід, натхненний напруженою атмосферою «Гри в кальмара»."
+    },
+    {
+      "source": [
+        "A prompt that will turn your photo into a scene from a cult 90s movie",
+        "maheshsid098",
+        "Using the provided image of the man, create an ultra-realistic action scene in the gritty visual style of the Russian crime film Bumer. Keep his face completely unchanged — same proportions, features, expression, and skin texture. Show him in an intense moment: standing outdoors on a cold gray street, holding a pistol with an extended arm, aiming forward with urgency. Outfit: black jacket, slightly messy shirt, bruises or dirt marks for realism. Background: Soviet-era apartment buildings, winter atmosphere, muted colors. Lighting: natural overcast daylight with cold tones. Mood: raw, dangerous, chaotic, handheld-camera aesthetic. Capture mid-action tension, sharp details, realistic motion feel. Ensure perfect integration of his real face into the scene."
+      ],
+      "title": "Кінематографічна сцена в естетиці кримінального кіно 90-х",
+      "category": "Зображення",
+      "description": "Описує вигадану напружену сцену на зимовій міській вулиці із заданим ракурсом та світлом.",
+      "example": "Створіть оригінальний постановочний кадр у похмурій зимовій міській атмосфері.",
+      "translation": "Використовуючи надане зображення чоловіка, створи ультрареалістичну екшн-сцену в суворому візуальному стилі російського кримінального фільму «Бумер». Залиш його обличчя повністю незмінним — ті самі пропорції, риси, вираз і текстура шкіри. Покажи його в напружений момент: він стоїть надворі на холодній сірій вулиці, тримає пістолет у витягнутій руці й терміново цілиться вперед. Одяг: чорна куртка, трохи неохайна сорочка, синці або сліди бруду для реалістичності. Фон: багатоквартирні будинки радянської епохи, зимова атмосфера, приглушені кольори. Освітлення: природне похмуре денне світло холодних тонів. Настрій: грубий, небезпечний, хаотичний, естетика зйомки з рук. Передай напругу в розпал дії, чіткі деталі та реалістичне відчуття руху. Забезпеч ідеальну інтеграцію справжнього обличчя чоловіка в сцену."
+    }
+  ]
+}
