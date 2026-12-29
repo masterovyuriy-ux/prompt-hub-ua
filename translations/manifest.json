@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "entryCount": 2660,
+  "entryCount": 2670,
   "parts": [
     {
       "path": "translations/uk.json",
@@ -676,6 +676,10 @@
     },
     {
       "path": "translations/uk-169.json",
+      "count": 10
+    },
+    {
+      "path": "translations/uk-170.json",
       "count": 10
     }
   ]
