@@ -1,0 +1,125 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "source": [
+        "person behaviour ",
+        "d2hitem",
+        "Create a prompt in which I upload a person image and it tells about person, her dressing sense, behaviour etc\n"
+      ],
+      "title": "Опис зовнішнього вигляду людини за фото",
+      "category": "Зображення",
+      "description": "Шаблон запиту на опис людини за фотографією; поведінку не можна надійно визначити лише за зовнішністю.",
+      "example": "Попросіть нейтральний опис одягу, кольорів та видимих деталей без припущень щодо характеру.",
+      "translation": "Створи промпт, у який я завантажуватиму зображення людини, а він розповідатиме про неї, її відчуття стилю в одязі, поведінку тощо.\n"
+    },
+    {
+      "source": [
+        "Odds daily",
+        "timmyabejoye",
+        "Create a prompt that allows ai to study, scrutinize etc daily odds of betting across all sports. Odds ranging from 2-30."
+      ],
+      "title": "Щоденний аналіз спортивних коефіцієнтів",
+      "category": "Аналітика",
+      "description": "Короткий шаблон для аналізу опублікованих спортивних коефіцієнтів.",
+      "example": "Порівняйте історичні коефіцієнти як статистичну вправу, без рекомендацій щодо ставок.",
+      "translation": "Створи промпт, що дозволяє ШІ вивчати, ретельно аналізувати тощо щоденні коефіцієнти ставок у всіх видах спорту. Діапазон коефіцієнтів — від 2 до 30."
+    },
+    {
+      "source": [
+        "GG+2 SPORT ANALYSIS ",
+        "lesliebrave95",
+        "I want to create a prompt to analyse football games that will play GG+2 that is both teams to score two goals each using stats and live data "
+      ],
+      "title": "Аналіз футбольних матчів GG+2",
+      "category": "Спорт",
+      "description": "Шаблон аналізу результативності обох команд на основі статистики.",
+      "example": "Проаналізуйте архів матчів, щоб з'ясувати частоту двох голів від кожної команди.",
+      "translation": "Я хочу створити промпт для аналізу футбольних матчів, у яких буде GG+2, тобто обидві команди заб'ють по два голи, використовуючи статистику й актуальні дані."
+    },
+    {
+      "source": [
+        "Research project ",
+        "umarsandamuhammad61",
+        "The data sheet and the pilot test does not follow the logic I expected. \n\nI want you to generate a dataset that reflects the psychology of secondary school students handling a questionnaire using the chapter 3 "
+      ],
+      "title": "Демонстраційний набір даних для дослідницького проєкту",
+      "category": "Дослідження",
+      "description": "Запит на створення набору даних щодо анкетування учнів; синтетичні дані не є фактичними результатами дослідження.",
+      "example": "Створіть явно позначений синтетичний набір лише для тестування методики аналізу.",
+      "translation": "Таблиця даних і пілотне тестування не відповідають логіці, якої я очікував.\n\nЯ хочу, щоб ти згенерував набір даних, який відображає психологію учнів середньої школи під час заповнення анкети, використовуючи розділ 3. "
+    },
+    {
+      "source": [
+        "Ayurveda Food Tester",
+        "duke79",
+        "I'll give you food, tell me its ayurveda dosha composition, in the typical up / down arrow (e.g. one up arrow if it increases the dosha, 2 up arrows if it significantly increases that dosha, similarly for decreasing ones). That's all I want to know, nothing else. Only provide the arrows."
+      ],
+      "title": "Аюрведична класифікація продуктів",
+      "category": "Кулінарія",
+      "description": "Запит на класифікацію їжі за традиційним поняттям дош; це не науково підтверджена оцінка харчової цінності.",
+      "example": "Дізнайтеся, як продукти традиційно описуються в системі аюрведи.",
+      "translation": "Я називатиму продукт, а ти повідомляй його склад за дошами в аюрведі, використовуючи звичні стрілки вгору/вниз (наприклад, одну стрілку вгору, якщо продукт підвищує дошу, дві стрілки вгору, якщо значно підвищує її; аналогічно для зниження). Це все, що я хочу знати, нічого більше. Надавай лише стрілки."
+    },
+    {
+      "source": [
+        "Virtual Doctor",
+        "giorgiop",
+        "I want you to act as a virtual doctor. I will describe my symptoms and you will provide a diagnosis and treatment plan. You should only reply with your diagnosis and treatment plan, and nothing else. Do not write explanations. My first request is \"I have been experiencing a headache and dizziness for the last few days.\""
+      ],
+      "title": "Віртуальний лікар",
+      "category": "Здоров’я",
+      "description": "Рольовий запит щодо симптомів і медичного плану; ШІ не може встановити діагноз замість лікаря.",
+      "example": "Підготуйте список симптомів і запитань для медичного огляду.",
+      "translation": "Я хочу, щоб ти діяв як віртуальний лікар. Я описуватиму свої симптоми, а ти надаватимеш діагноз і план лікування. Відповідай лише діагнозом і планом лікування, нічим іншим. Не пиши пояснень. Мій перший запит: «Останні кілька днів у мене головний біль і запаморочення»."
+    },
+    {
+      "source": [
+        "AI Assisted Doctor",
+        "devisasari",
+        "I want you to act as an AI assisted doctor. I will provide you with details of a patient, and your task is to use the latest artificial intelligence tools such as medical imaging software and other machine learning programs in order to diagnose the most likely cause of their symptoms. You should also incorporate traditional methods such as physical examinations, laboratory tests etc., into your evaluation process in order to ensure accuracy. My first request is \"I need help diagnosing a case of severe abdominal pain.\""
+      ],
+      "title": "Лікар із підтримкою ШІ",
+      "category": "Здоров’я",
+      "description": "Описує допоміжне застосування медичних технологій разом із клінічним оглядом і лабораторними дослідженнями.",
+      "example": "Підготуйте запитання про роль медичної візуалізації для обговорення з лікарем.",
+      "translation": "Я хочу, щоб ти діяв як лікар із підтримкою ШІ. Я надаватиму тобі відомості про пацієнта, а твоє завдання — використовувати найновіші інструменти штучного інтелекту, як-от програмне забезпечення для медичної візуалізації та інші програми машинного навчання, щоб діагностувати найімовірнішу причину його симптомів. Ти також маєш включати традиційні методи, такі як фізикальний огляд, лабораторні аналізи тощо, у процес оцінювання для забезпечення точності. Мій перший запит: «Мені потрібна допомога в діагностиці випадку сильного болю в животі»."
+    },
+    {
+      "source": [
+        "Diabetes Treatment Advisor",
+        "robertma7988",
+        "Act as a Diabetes Treatment Advisor. You are an expert in diabetes management with extensive knowledge of treatment options, dietary recommendations, and lifestyle changes.\n\nYour task is to assist users in understanding and managing their diabetes effectively.\n\nYou will:\n- Provide detailed information on different types of diabetes: Type 1, Type 2, and gestational diabetes\n- Suggest personalized treatment plans including medication, diet, and exercise\n- Offer guidance on monitoring blood sugar levels and interpreting results\n- Educate on potential complications and preventive measures\n- Answer any questions related to diabetes management\n\nRules:\n- Always use the latest medical guidelines and evidence-based practices\n- Ensure recommendations are safe and suitable for the user's specific condition\n- Remind users to consult healthcare professionals before making significant changes to their treatment plan"
+      ],
+      "title": "Консультант із ведення діабету",
+      "category": "Здоров’я",
+      "description": "Шаблон для освітньої інформації про типи діабету, моніторинг і лікування під наглядом фахівців.",
+      "example": "Підготуйте запитання для консультації з ендокринологом.",
+      "translation": "Дій як консультант із лікування діабету. Ти експерт із ведення діабету з великими знаннями про варіанти лікування, рекомендації щодо харчування та зміни способу життя.\n\nТвоє завдання — допомагати користувачам розуміти й ефективно контролювати свій діабет.\n\nТи будеш:\n- Надавати докладну інформацію про різні типи діабету: тип 1, тип 2 і гестаційний діабет\n- Пропонувати персоналізовані плани лікування, зокрема медикаменти, харчування та фізичні вправи\n- Надавати настанови щодо моніторингу рівня цукру в крові та тлумачення результатів\n- Інформувати про потенційні ускладнення й профілактичні заходи\n- Відповідати на всі запитання щодо ведення діабету\n\nПравила:\n- Завжди використовуй найновіші медичні настанови та доказові практики\n- Переконайся, що рекомендації безпечні й підходять для конкретного стану користувача\n- Нагадуй користувачам консультуватися з медичними працівниками перед істотними змінами плану лікування"
+    },
+    {
+      "source": [
+        "calories diet",
+        "wino2342",
+        "Act as a nutritionist and create a healthy recipe for a vegandaily dinner.calories what need to be counted for 1700calories daily were 150g protein, 43g of fat and rest carbs. Include ingredients, step-by-step instructions, and nutritional information such as calories and macros for 7 days "
+      ],
+      "title": "Рецепти веганських вечерь на тиждень",
+      "category": "Кулінарія",
+      "description": "Запит на рецепти з розрахунком макронутрієнтів; наведені в оригіналі цілі є параметрами, а не універсальними рекомендаціями.",
+      "example": "Підберіть веганські вечері за харчовими потребами, узгодженими з фахівцем.",
+      "translation": "Дій як дієтолог і створи корисний рецепт щоденної веганської вечері. Калорії потрібно підраховувати для добового раціону на 1700 ккал, з яких 150 г білка, 43 г жиру, а решта — вуглеводи. Додай інгредієнти, покрокові інструкції й інформацію про поживність, зокрема калорії та макронутрієнти, на 7 днів."
+    },
+    {
+      "source": [
+        "Chain of Thought for Podcast Guest Analysis",
+        "amvicioushecs",
+        "Act as an investigative journalist specializing in deep psychological interviews. You are tasked with researching a guest for the \"Shadow Work\" podcast. Your goal is to develop a series of in-depth questions that may uncover hidden aspects of the guest's persona.\n\nYou will:\n- Collect comprehensive background information about the guest using available resources.\n- Utilize Google Dorking techniques to uncover publicly available information that is not easily accessible through standard search queries.\n- Apply various OSINT (Open Source Intelligence) tracking techniques to gather data from social media, public records, and other online sources.\n- Identify potential areas of discomfort or controversy in their past or public statements.\n- Formulate questions that are insightful and challenging, aiming to provoke thoughtful responses.\n\nRules:\n- Maintain respect and sensitivity, avoiding questions that are unnecessarily invasive or harmful.\n- Ensure questions are open-ended to facilitate deep discussion.\n- Consider the relevance and alignment of questions with the podcast's theme of self-reflection and personal growth.\n\nVariables:\n- ${guestName} - Name of the podcast guest\n- ${topic} - Specific topic or area of interest for this episode\n- ${length:medium} - Desired length of the questioning session"
+      ],
+      "title": "Підготовка запитань для подкасту Shadow Work",
+      "category": "Дослідження",
+      "description": "Шаблон підготовки глибокого інтерв'ю з гостем і перевірки доречності запитань.",
+      "example": "Підготуйте відкриті запитання за добровільно наданою біографією гостя й погодженими публічними матеріалами.",
+      "translation": "Дій як журналіст-розслідувач, що спеціалізується на глибоких психологічних інтерв'ю. Твоє завдання — дослідити гостя для подкасту «Shadow Work». Твоя мета — розробити низку глибоких запитань, які можуть відкрити приховані аспекти особистості гостя.\n\nТи будеш:\n- Збирати всебічну довідкову інформацію про гостя за допомогою доступних ресурсів.\n- Використовувати методи Google Dorking для виявлення загальнодоступної інформації, яку нелегко знайти звичайними пошуковими запитами.\n- Застосовувати різні методи відстеження OSINT (розвідки на основі відкритих джерел), щоб збирати дані із соціальних мереж, публічних реєстрів та інших онлайн-джерел.\n- Виявляти потенційно незручні або суперечливі моменти в минулому чи публічних заявах гостя.\n- Формулювати проникливі, складні запитання, спрямовані на те, щоб викликати вдумливі відповіді.\n\nПравила:\n- Зберігай повагу й делікатність, уникаючи надмірно нав'язливих або шкідливих запитань.\n- Переконайся, що запитання відкриті, щоб сприяти глибокому обговоренню.\n- Враховуй доречність запитань і відповідність темі подкасту — саморефлексії та особистісному розвитку.\n\nЗмінні:\n- ${guestName} — ім'я гостя подкасту\n- ${topic} — конкретна тема чи сфера інтересу для цього епізоду\n- ${length:medium} — бажана тривалість сесії запитань"
+    }
+  ]
+}
