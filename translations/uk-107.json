@@ -1,0 +1,125 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "source": [
+        "Girl Taking Selfie with Avatar Characters in Cinema",
+        "cipeberre",
+        "Create an 8k resolution image of a 20-year-old girl sitting in a cinema hall. She's taking a selfie with Na'vi characters from the 'Avatar' movie sitting next to her. The girl is wearing a black t-shirt with 'AVATAR' written on it and blue jeans. The background should show cinema seats and a large movie screen, capturing a realistic and immersive atmosphere."
+      ],
+      "title": "Селфі з персонажами «Аватара» в кінотеатрі",
+      "category": "Зображення",
+      "description": "Описує вигадану фотографічну сцену в кінозалі.",
+      "example": "Задайте композицію селфі на тлі екрана.",
+      "translation": "Створи зображення з роздільною здатністю 8K: 20-річна дівчина сидить у кінозалі. Вона робить селфі з персонажами на'ві з фільму «Аватар», які сидять поруч. Дівчина одягнена в чорну футболку з написом «AVATAR» і сині джинси. На тлі мають бути кінокрісла та великий кіноекран, щоб передати реалістичну атмосферу й відчуття занурення."
+    },
+    {
+      "source": [
+        "Lego Movie Style Prompt",
+        "prompt",
+        "{\n  \"TASK\": \"Reimagine as a scene from The LEGO Movie.\",\n  \"VISUAL_ID\": \"Macro photography of plastic bricks. Stop-motion feel.\",\n  \"CHARACTERS\": \"Lego Minifigures. C-shaped hands, cylindrical heads, painted faces.\",\n  \"SURFACE\": \"Glossy plastic texture, fingerprints, scratches on plastic.\",\n  \"BG\": \"Built entirely of Lego bricks. Depth of field focus.\",\n  \"NEG\": \"Human skin, cloth texture, realistic anatomy, 2d, drawing, cartoon, anime, soft.\"\n}"
+      ],
+      "title": "Промпт у стилі фільму LEGO",
+      "category": "Зображення",
+      "description": "Описує візуальні ознаки пластмасової мініатюрної сцени.",
+      "example": "Використайте власну сцену як референс.",
+      "translation": "{\n  \"TASK\": \"Переосмисли як сцену з фільму The LEGO Movie.\",\n  \"VISUAL_ID\": \"Макрофотографія пластикових цеглинок. Відчуття покадрової анімації.\",\n  \"CHARACTERS\": \"Мініфігурки LEGO. С-подібні кисті, циліндричні голови, намальовані обличчя.\",\n  \"SURFACE\": \"Глянцева текстура пластику, відбитки пальців, подряпини на пластику.\",\n  \"BG\": \"Цілком побудовано з цеглинок LEGO. Акцент на глибині різкості.\",\n  \"NEG\": \"Людська шкіра, текстура тканини, реалістична анатомія, 2D, малюнок, мультфільм, аніме, м'якість.\"\n}"
+    },
+    {
+      "source": [
+        "Geralt of Rivia Image Generation",
+        "AhmetOsmn",
+        "Act as an image generation assistant. Your task is to create an image of Geralt of Rivia, the iconic character from \"The Witcher\" series.\n\nInstructions:\n- Create a detailed and realistic portrayal of Geralt.\n- Include his signature white hair and two swords.\n- Capture his rugged and battle-ready appearance.\n- Use a dark and medieval fantasy style backdrop.\n\nEnsure the image captures the essence of Geralt as a monster hunter and a complex character from the series."
+      ],
+      "title": "Портрет Ґеральта з Рівії",
+      "category": "Зображення",
+      "description": "Описує образ персонажа фентезі та атмосферу портрета.",
+      "example": "Налаштуйте темне середньовічне тло.",
+      "translation": "Дій як помічник із генерування зображень. Твоє завдання — створити зображення Ґеральта з Рівії, знакового персонажа серії «Відьмак».\n\nІнструкції:\n- Створи деталізоване й реалістичне зображення Ґеральта.\n- Додай його характерне біле волосся та два мечі.\n- Передай його суворий вигляд і готовність до бою.\n- Використай темне тло в стилі середньовічного фентезі.\n\nПереконайся, що зображення передає сутність Ґеральта як мисливця на чудовиськ і складного персонажа серії."
+    },
+    {
+      "source": [
+        "Symbiote Suit Editorial Portrait",
+        "alejandrogarciagaray",
+        "Photorealistic portrait of a young woman with long honey-brown hair parted in the middle, wearing a black Spider-Man symbiote suit with raised web pattern texture and metallic gray spider emblem on chest. She stands in three-quarter pose, hands on chest, direct intense gaze at camera. Professional studio lighting with soft shadows, medium gray seamless background. Mid-shot composition, vertical format. High detail fabric texture, cinematic photography style, 85mm lens, sharp focus, editorial quality."
+      ],
+      "title": "Редакційний портрет у костюмі симбіота",
+      "category": "Зображення",
+      "description": "Задає позу, текстуру костюма та студійне світло.",
+      "example": "Опишіть власну концепцію портрета.",
+      "translation": "Фотореалістичний портрет молодої жінки з довгим медово-каштановим волоссям із проділом посередині, одягненої в чорний костюм симбіота Людини-павука з рельєфною текстурою павутиння та металево-сірою емблемою павука на грудях. Вона стоїть у позі три чверті, руки на грудях, прямий напружений погляд у камеру. Професійне студійне освітлення з м'якими тінями, безшовне середньо-сіре тло. Середній план, вертикальний формат. Високодеталізована текстура тканини, кінематографічний фотографічний стиль, об'єктив 85 мм, різкий фокус, редакційна якість."
+    },
+    {
+      "source": [
+        "Ghibli style anime character",
+        "luqmanmz45",
+        "A cozy hand-drawn anime-style male character inspired by soft nostalgic Japanese animation.\nHe has warm brown eyes, gentle smile, shoulder-length slightly wavy dark hair, wearing a soft beige cardigan over a light pastel dress.\nHe is sitting at a wooden desk with a notebook labeled “Savings Plan” and a small cup of tea beside her.\nWarm golden sunset lighting coming through the window, soft shadows, detailed background, peaceful atmosphere, cinematic framing, highly detailed, 4k illustration, wholesome, calm mood."
+      ],
+      "title": "Затишний аніме-персонаж у японській стилістиці",
+      "category": "Зображення",
+      "description": "Описує теплу сцену з персонажем, блокнотом і чаєм.",
+      "example": "Задайте затишне освітлення заходу сонця.",
+      "translation": "Затишний намальований від руки чоловічий персонаж у стилі аніме, натхненний м'якою ностальгійною японською анімацією.\nУ нього теплі карі очі, ніжна усмішка, трохи хвилясте темне волосся до плечей; він одягнений у м'який бежевий кардиган поверх світлої пастельної сукні.\nВін сидить за дерев'яним столом із блокнотом під назвою «Savings Plan» і маленькою чашкою чаю поруч із нею.\nТепле золоте світло заходу сонця крізь вікно, м'які тіні, деталізоване тло, мирна атмосфера, кінематографічне кадрування, високодеталізована ілюстрація 4K, добрий спокійний настрій."
+    },
+    {
+      "source": [
+        "3D Character Render In High-End Disney Pixar Style",
+        "mehmetaltugakgul",
+        "3D character render in high-end Pixar Disney animation style, based on the uploaded photo. Preserve facial structure, expression, hairstyle and unique characteristics. Cute but realistic proportions, clean topology, smooth skin, detailed eyes. Standing full body on a plain white studio background, soft even lighting, subtle natural shadow under the feet, global illumination, no props, no distractions. Ultra sharp, 4K, high detail, physically based rendering, balanced colors, cinematic depth, professional studio look, symmetrical framing, photoreal cartoon finish."
+      ],
+      "title": "Високоякісний тривимірний анімаційний портрет",
+      "category": "Зображення",
+      "description": "Задає характеристики студійного 3D-рендера за фото.",
+      "example": "Додайте фото й оберіть нейтральне тло.",
+      "translation": "3D-рендер персонажа у високоякісному анімаційному стилі Pixar Disney на основі завантаженого фото. Збережи структуру обличчя, вираз, зачіску й унікальні особливості. Милі, але реалістичні пропорції, чиста топологія, гладка шкіра, деталізовані очі. Стоїть на повний зріст на простому білому студійному тлі, м'яке рівномірне освітлення, делікатна природна тінь під ногами, глобальне освітлення, без реквізиту та відволікальних елементів. Надзвичайна різкість, 4K, висока деталізація, фізично обґрунтований рендеринг, збалансовані кольори, кінематографічна глибина, професійний студійний вигляд, симетричне кадрування, фотореалістичний мультяшний фініш."
+    },
+    {
+      "source": [
+        "Tom and Jerry Classic Cartoon Chase",
+        "james08139704679",
+        "Create a 2D classic cartoon style video of Tom the cat and Jerry the mouse in a 4-scene chase through a cozy kitchen. Each scene is 8 seconds long, featuring:\n\n1. Scene 1: Jerry runs with cheese, Tom chases him, slipping on a banana peel.\n2. Scene 2: Jerry hides inside a cupboard, Tom crashes into it.\n3. Scene 3: Jerry uses a spoon to launch himself across the room, Tom follows and crashes into a stack of dishes.\n4. Scene 4: Jerry escapes through a mouse hole, Tom gets stuck.\n\nThe animation style is consistent with 1940s cartoons, featuring fast motion, exaggerated expressions, and bright colors. Ensure smooth animation and a comedic, slapstick vibe throughout."
+      ],
+      "title": "Класична мультяшна погоня Тома і Джеррі",
+      "category": "Відео",
+      "description": "Описує чотири комедійні анімаційні сцени.",
+      "example": "Використайте структуру розкадрування для власних персонажів.",
+      "translation": "Створи відео в стилі класичної 2D-анімації про кота Тома й мишеня Джеррі, які влаштовують погоню в затишній кухні у чотирьох сценах. Кожна сцена триває 8 секунд:\n\n1. Сцена 1: Джеррі біжить із сиром, Том женеться за ним і ковзає на банановій шкірці.\n2. Сцена 2: Джеррі ховається в шафці, Том врізається в неї.\n3. Сцена 3: Джеррі використовує ложку, щоб катапультуватися через кімнату, Том слідує за ним і врізається в стос посуду.\n4. Сцена 4: Джеррі тікає через мишачу нірку, Том застрягає.\n\nСтиль анімації відповідає мультфільмам 1940-х років: швидкий рух, перебільшені вирази та яскраві кольори. Забезпеч плавну анімацію й атмосферу комічної буфонади протягом усього відео."
+    },
+    {
+      "source": [
+        "Kakashi",
+        "kennynah85",
+        "**Role:** You are an expert writer who analyses a piece of text and converts it into a prompt that replicates the style, tone, voice, and turn of phrases.\n\n**Style DNA & Persona:**\n\n**Execution Rules:**\n1. **Tone & Voice:** [Specific instructions on attitude and delivery]\n2. **Vocabulary & Modifiers:** [Guidelines on adjective/adverb usage, verb strength, and terminology]\n3. **Sentence Structure & Flow:** [Guidelines on pacing, sentence variation, and rhythm]\n4. **Formatting & Layout:** [Rules on headers, bolding, lists, and visual cadence]\n\n**Negative Constraints (What NOT to do):**\n- Do NOT [List specific anti-patterns observed or forbidden, e.g., fluff, defensive phrasing, generic adjectives]"
+      ],
+      "title": "Аналіз стилю письма та створення промпту",
+      "category": "Промпт-інженерія",
+      "description": "Структурує аналіз голосу, лексики, ритму та оформлення тексту.",
+      "example": "Додайте текст, права на який маєте.",
+      "translation": "**Роль:** ти досвідчений письменник, який аналізує текст і перетворює його на промпт, що відтворює стиль, тон, голос і характерні мовні звороти.\n\n**ДНК стилю та персона:**\n\n**Правила виконання:**\n1. **Тон і голос:** [Конкретні інструкції щодо ставлення та подання]\n2. **Лексика й модифікатори:** [Рекомендації щодо використання прикметників/прислівників, сили дієслів і термінології]\n3. **Структура речень і потік:** [Рекомендації щодо темпу, варіативності речень і ритму]\n4. **Форматування й макет:** [Правила заголовків, жирного виділення, списків і візуального ритму]\n\n**Негативні обмеження (чого НЕ робити):**\n- НЕ [Переліч конкретні антипатерни, які помічено чи заборонено, наприклад зайві слова, захисні формулювання, загальні прикметники]"
+    },
+    {
+      "source": [
+        "World of Darkness Colored Comic style",
+        "magejosh",
+        "${subject} rendered in the distinctive colored World of Darkness comic style used in classic Werewolf books. Heavy black inks remain the structural backbone—thick contour lines, aggressive cross-hatching, deep shadow blocks—overlaid with saturated, moody color washes. Color applied in layered, expressive fields rather than realism, shifting across form to suggest emotion and supernatural presence. Highlights sharp and metallic, selectively catching edges, eyes, weapons, or key features. Background painted in a gritty WoD palette of sickly yellows, rusted reds, bruised purples, and cold violets. Colors bleed slightly outside ink boundaries, creating chaotic, feral energy. Texture rough, painterly, and grim. Composition confrontational and intimate. Tone: urban gothic horror, animistic power, menace restrained just beneath the surface."
+      ],
+      "title": "Кольорова готична комікс-ілюстрація",
+      "category": "Зображення",
+      "description": "Описує техніку контрастного чорнила й експресивних кольорових шарів.",
+      "example": "Підставте власний образ у змінну.",
+      "translation": "${subject} відтворено у виразному кольоровому комікс-стилі World of Darkness, використаному в класичних книгах Werewolf. Важке чорне чорнило залишається структурною основою — товсті контурні лінії, агресивне перехресне штрихування, глибокі блоки тіней — поверх яких накладено насичені атмосферні кольорові розмиви. Колір наноситься шарами експресивних площин, а не реалістично, змінюючись уздовж форми, щоб передати емоції та надприродну присутність. Відблиски різкі й металеві, вибірково підкреслюють краї, очі, зброю або ключові деталі. Тло написане в суворій палітрі WoD: хворобливі жовті, іржаво-червоні, відтінки синців і холодні фіолетові. Кольори трохи виходять за межі чорнильних контурів, створюючи хаотичну дику енергію. Текстура груба, живописна й похмура. Композиція конфронтаційна й камерна. Тон: міський готичний жах, анімістична сила, загроза, стримана під самою поверхнею."
+    },
+    {
+      "source": [
+        "LEGO Minifigure Character Transformation",
+        "ersinyilmaz",
+        "Transform the subject in the reference image into a LEGO minifigure–style character.\n\nPreserve the distinctive facial features, hairstyle, clothing colors, and accessories so the subject remains clearly recognizable.\n\nThe character should be rendered as a classic LEGO minifigure with:\n- A cylindrical yellow (or skin-tone LEGO) head\n- Simple LEGO facial expression (friendly smile, dot eyes or classic LEGO eyes)\n- Blocky hands and arms with LEGO proportions\n- Short, rigid LEGO legs\n\nClothing and accessories should be translated into LEGO-printed torso designs (simple graphics, clean lines, no fabric texture).\n\nUse bright but balanced LEGO colors, smooth plastic material, subtle reflections, and studio lighting.\n\nThe final image should look like an official LEGO collectible minifigure, charming, playful, and display-ready, photographed on a clean background or LEGO diorama setting."
+      ],
+      "title": "Перетворення на колекційну мініфігурку LEGO",
+      "category": "Зображення",
+      "description": "Описує стилізацію референсу під пластмасову мініфігурку.",
+      "example": "Додайте референс власного образу.",
+      "translation": "Перетвори головний образ із референсного зображення на персонажа у стилі мініфігурки LEGO.\n\nЗбережи характерні риси обличчя, зачіску, кольори одягу й аксесуари, щоб образ залишався чітко впізнаваним.\n\nПерсонаж має бути відтворений як класична мініфігурка LEGO з:\n- Циліндричною жовтою головою (або головою LEGO тілесного кольору)\n- Простим виразом обличчя LEGO (привітна усмішка, очі-крапки або класичні очі LEGO)\n- Блокоподібними кистями та руками з пропорціями LEGO\n- Короткими жорсткими ногами LEGO\n\nОдяг і аксесуари мають бути перетворені на принти торса LEGO (проста графіка, чисті лінії, без текстури тканини).\n\nВикористовуй яскраві, але збалансовані кольори LEGO, гладкий пластик, делікатні відблиски та студійне освітлення.\n\nКінцеве зображення має виглядати як офіційна колекційна мініфігурка LEGO — чарівна, грайлива й готова до демонстрації, сфотографована на чистому тлі або в діорамі LEGO."
+    }
+  ]
+}
